@@ -203,7 +203,7 @@ faqs:
 
 <p><strong>AI mention tracking tools.</strong> Tools such as Otterly.ai, Peec AI, and Profound automate mention tracking across AI platforms, often with competitor comparisons. They save time once manual tracking becomes impractical, but manual checks with a query list are fine for smaller budgets.</p>
 
-<p><strong>Google Search Console.</strong> Google includes traffic from AI Overviews and AI Mode in the Search Console Performance report, within the Web search type. It is not reported as a separate line, so watch the pages and queries you target for changes in impressions and clicks.</p>
+<p><strong>Google Search Console.</strong> The <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports">Generative AI performance report</a> (added June 2026) shows how often your pages appear in AI Overviews and AI Mode, by page, country, device, and date. It shows impressions only. Clicks from these features are counted in the normal Performance report under the Web search type, so watch the pages and queries you target for changes in clicks there.</p>
 
 <p><strong>Referral traffic.</strong> In your analytics, look for referrals from <code>chatgpt.com</code>, <code>perplexity.ai</code>, <code>gemini.google.com</code>, <code>copilot.microsoft.com</code>, and similar domains. Track volume and conversions. In my experience, AI referral visitors tend to engage more than average organic visitors, because they arrive with a specific need and a recommendation in mind. Note that some AI apps do not pass a referrer, so this traffic is undercounted.</p>
 

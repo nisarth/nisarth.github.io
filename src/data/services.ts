@@ -242,7 +242,7 @@ export const services: ServiceRecord[] = [
         heading: 'Schema that supports AEO',
         body: [
           'Schema markup labels the parts of a page for machines. FAQPage marks questions and answers, Article marks who wrote a piece and when, and Organization or LocalBusiness marks who is behind the site.',
-          'One honest note: since 2023 Google shows FAQ rich results for only a small set of sites. Schema is still worth adding because it makes the page easier for search engines and AI tools to understand, but it does not promise a special look in the results.',
+          'One honest note: Google stopped showing FAQ rich results in May 2026, so FAQ markup no longer changes how a result looks. Schema is still worth adding because it makes the page easier for search engines and AI tools to understand, but it does not promise a special look in the results.',
         ],
       },
       {

@@ -174,7 +174,7 @@ export const hubs: Hub[] = [
         heading: 'Schema for answers',
         body: [
           'Schema markup is code that labels what is on a page. FAQPage marks a set of questions and answers. Article marks the author and date. Organization marks who runs the site.',
-          'Markup does not force a search engine to show anything. Since 2023 Google shows FAQ rich results for only a small group of sites. It is still worth adding, because it removes guesswork about what the page contains, for search engines and AI tools alike.',
+          'Markup does not force a search engine to show anything. Google no longer shows FAQ rich results at all (they stopped in May 2026), and HowTo results went in 2023. It is still worth adding, because it removes guesswork about what the page contains, for search engines and AI tools alike.',
         ],
         posts: ['faq-schema-optimization', 'schema-markup-guide'],
       },

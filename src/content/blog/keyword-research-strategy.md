@@ -1,150 +1,150 @@
 ---
-title: 'Keyword Research in 2026: Finding Opportunities Your Competitors Miss'
-description: 'A practical keyword research guide for 2026 covering seed keywords, long-tail strategy, search intent mapping, competitor gap analysis, keyword clustering, and AI-era keyword strategy.'
-heading: 'Keyword Research in 2026: Finding Opportunities Your Competitors Miss'
+title: 'Keyword Research: How to Find and Choose the Right Search Terms'
+description: 'A practical keyword research process: find seed terms, dig out long-tail queries, run a competitor gap check, cluster keywords into pages, and pick the right free and paid tools.'
+heading: 'Keyword Research: How to Find and Choose the Right Search Terms'
 category: 'SEO'
 categorySlug: 'seo'
 published: 2026-03-10
-modified: 2026-03-12
-readingTime: '14 min read'
-excerpt: 'Learn intent mapping, competitor gap analysis, and keyword clustering techniques that surface untapped ranking opportunities in the AI search era.'
+modified: 2026-12-01
+readingTime: '6 min read'
+excerpt: 'Find seed terms, long-tail queries, and competitor gaps, then group keywords into clusters so each page has a clear target.'
 emoji: '🔍'
 displayDate: 'March 10, 2026'
 related:
+  - 'search-intent-optimization'
   - 'on-page-seo-guide'
   - 'content-silo-structure'
-  - 'search-intent-optimization'
 speakable:
   - '.article-intro'
 toc:
   - id: 'seed-keyword-discovery'
-    text: 'Seed Keyword Discovery: Starting Your Research'
+    text: 'Where do you start? Seed keywords'
   - id: 'long-tail-keyword-strategy'
-    text: 'Long-Tail Keyword Strategy'
+    text: 'Why long-tail keywords matter'
   - id: 'search-intent-mapping'
-    text: 'Search Intent Mapping'
+    text: 'Check the intent before you choose'
   - id: 'competitor-gap-analysis'
-    text: 'Competitor Gap Analysis'
+    text: 'Competitor gap analysis'
   - id: 'keyword-clustering'
-    text: 'Keyword Clustering and Topic Modeling'
+    text: 'How to group keywords into pages'
   - id: 'keyword-research-tools'
-    text: 'Keyword Research Tools: What I Actually Use'
+    text: 'Keyword research tools I actually use'
   - id: 'ai-era-keyword-strategy'
-    text: 'Keyword Strategy in the AI Era'
+    text: 'Does keyword research still matter with AI search?'
   - id: 'frequently-asked-questions'
     text: 'Frequently Asked Questions'
 faqs:
   - q: 'How long does keyword research take for a new website?'
-    a: 'For a new website, initial keyword research typically takes one to two full working days to do properly. This includes seed keyword brainstorming, competitor analysis, search volume and difficulty assessment, intent mapping, and keyword clustering. However, keyword research is never truly done. I revisit and expand keyword lists monthly using Google Search Console data to find queries the site is beginning to rank for, and quarterly with a deeper dive into competitor gaps and emerging topics. The initial research sets the foundation, but ongoing refinement is what keeps you ahead.'
+    a: 'For a new website, the first round of keyword research usually takes me one to two working days. That covers seed terms, competitor checks, volume and difficulty, intent, and clustering. After that I revisit the list monthly using Google Search Console data, and do a deeper competitor check each quarter.'
   - q: 'What is the best free keyword research tool?'
-    a: 'Google Search Console is the best free keyword research tool because it shows you the actual queries people use to find your site, along with impressions, clicks, and average position. For new sites without existing data, Google Keyword Planner provides search volume estimates, though the ranges are broad unless you are running ads. Google Trends is excellent for comparing keyword popularity over time and identifying seasonal patterns. AnswerThePublic generates question-based keyword ideas from autocomplete data. Together, these free tools cover the fundamentals of keyword research without requiring a paid subscription.'
+    a: 'Google Search Console is the best free tool if your site already gets traffic, because it shows the real queries people used to find you, with impressions, clicks, CTR, and average position. For new sites, Google Keyword Planner gives volume figures, but accounts with little or no ad spend often see broad ranges instead of exact numbers. Google Trends shows seasonality and whether interest is rising or falling.'
   - q: 'Should I target high-volume or low-volume keywords?'
-    a: 'The answer depends on your site''s authority and competitive position. New and smaller sites should focus on low-volume, low-competition long-tail keywords where they can realistically rank on page one. These keywords individually drive modest traffic, but collectively they add up significantly and convert at higher rates because the search intent is more specific. As your site builds authority through consistent content and backlinks, gradually target higher-volume keywords. Even established sites should maintain a mix of both: high-volume keywords for traffic and low-volume keywords for conversions and topical depth.'
+    a: 'New and smaller sites should start with low-volume, specific keywords they can realistically rank for. These bring less traffic each, but the intent is clearer and they tend to convert better. As the site earns links and trust, add harder, higher-volume terms. Most sites keep a mix of both.'
   - q: 'How many keywords should I target per page?'
-    a: 'Each page should target one primary keyword and two to five closely related secondary keywords that share the same search intent. Trying to target too many unrelated keywords on a single page dilutes its focus and makes it less likely to rank well for any of them. If your keyword research reveals groups of keywords with different intents, those groups need separate pages. For example, ''keyword research tools'' and ''how to do keyword research'' are related but have different intents: one is looking for tool recommendations and the other wants a process guide. These should be separate pages.'
+    a: 'One primary keyword plus a few close variations that share the same intent. If two keywords need different kinds of pages, such as "keyword research tools" (a tool list) and "how to do keyword research" (a process guide), give each its own page.'
   - q: 'Is keyword research still relevant with AI search?'
-    a: 'Absolutely. AI search tools like Google AI Overviews, ChatGPT, and Perplexity still rely on web content to generate their responses. Understanding what people search for and why tells you what content to create. The keywords themselves may evolve, people are using more conversational and question-based queries with AI, but the underlying need to understand search demand and intent remains essential. What has changed is that you now need to think about how your content gets cited by AI tools, not just how it ranks in traditional search results. This means creating clear, factual, well-structured content that AI can easily reference.'
+    a: 'Yes. AI Overviews, ChatGPT, and Perplexity still draw on web pages, and keyword research tells you what people want to know. Queries are getting longer and more conversational, so add question-style terms to your list. Google says no special markup is needed to appear in AI Overviews or AI Mode; clear, accurate, well-structured pages are what count.'
 ---
 
-<p class="article-intro">Keyword research is the foundation of every successful SEO campaign. It tells you what your potential customers are actually searching for, how competitive those queries are, and what kind of content you need to create to capture that demand. Get keyword research wrong and you will spend months creating content that nobody searches for, or targeting terms so competitive that you have no realistic chance of ranking. Get it right and you build a content roadmap that drives qualified traffic and revenue for years.</p>
+<p class="article-intro">Keyword research is the process of finding the words people type into search engines and choosing which of them your pages should target. A good choice is a term your customers really search, that matches what you offer, and that your site can realistically rank for. The process below covers finding terms, checking competitors, grouping keywords into pages, and the tools that help.</p>
 
-<p>I have done keyword research for dozens of projects over the past two and a half years, from local businesses in Ahmedabad competing for service-area keywords to SaaS companies targeting global informational queries. The process has evolved significantly. Search volumes for individual keywords are less reliable than they used to be because Google groups similar terms together. AI-powered search is changing how people phrase queries. And the sheer volume of content competing for every keyword means you need to be smarter about where you invest your effort.</p>
+<p>I have done keyword research for dozens of projects over the past two and a half years, from local businesses in Ahmedabad competing for service-area terms to SaaS companies going after global informational queries. Choosing terms is one half of the job. The other half is building the right kind of page for each term, which I cover in my guide to <a href="/blog/search-intent-optimization.html">search intent</a>. Both sit inside the wider <a href="/guides/seo.html">SEO guide</a>.</p>
 
-<p>This guide walks through my complete keyword research process, from initial seed keyword discovery through clustering and content mapping. I will cover the tools I use, the mistakes I see most often, and the strategies that consistently uncover opportunities that competitors overlook.</p>
+<h2 id="seed-keyword-discovery">Where do you start? Seed keywords</h2>
 
-<h2 id="seed-keyword-discovery">Seed Keyword Discovery: Starting Your Research</h2>
+<p>Seed keywords are the broad, obvious terms that describe your business. They are not your final targets. They are starting points for finding longer, more specific terms.</p>
 
-<p>Every keyword research project starts with seed keywords: the broad, obvious terms that describe your business, products, or services. These are not your final targets. They are your starting points for discovering the longer, more specific keywords that will actually drive your strategy.</p>
+<ul>
+<li><strong>Brainstorm from the customer's problem.</strong> An SEO consultant might list "SEO services" and "SEO consultant", but a customer may search "why is my website not showing on Google". Problem-style queries are often less competitive.</li>
+<li><strong>Mine Search Console.</strong> If the site has traffic, open the Performance report in Google Search Console, sort queries by impressions, and look at what you already appear for. Many of these you never targeted on purpose, and they show how real people describe your topic.</li>
+<li><strong>Mine competitors.</strong> Put competitor domains into Ahrefs or Semrush and export their top organic keywords. Include industry blogs and forums in your niche, not only direct competitors.</li>
+<li><strong>Use customer language.</strong> Read reviews, Reddit and Quora threads, support tickets, and sales call notes. Customers often say "how to get more people to buy from my website" where a marketer says "conversion rate optimization".</li>
+</ul>
 
-<p><strong>Brainstorming from your business.</strong> Start by listing every way a potential customer might describe what you offer. If you run an SEO consultancy, your seed keywords might include "SEO services," "SEO consultant," "search engine optimization," "website ranking," "organic traffic," and "Google ranking help." Think about the problems your customers have, not just the solutions you sell. Someone who needs SEO might search "why is my website not showing on Google" or "how to get more customers from the internet." These problem-aware queries are often lower competition and higher intent than solution-aware queries.</p>
+<h2 id="long-tail-keyword-strategy">Why long-tail keywords matter</h2>
 
-<p><strong>Mining your existing data.</strong> If your site already has some traffic, Google Search Console is a goldmine of seed keywords. Go to the Performance report, sort by impressions, and look at the queries your site is already appearing for. Many of these will be queries you did not intentionally target, and that is the point. These organic discoveries reveal how real people think about your topic. I also check Google Analytics landing page reports to see which pages attract the most organic sessions and reverse-engineer the keywords driving that traffic.</p>
+<p>Long-tail keywords are specific queries with low search volume each. Most searches look like this: Ahrefs reports that <a href="https://ahrefs.com/blog/long-tail-keywords/">almost 95 percent of the keywords in its US database get fewer than 10 searches a month</a>. Ahrefs also notes that "long-tail" is about low volume, not about word count.</p>
 
-<p><strong>Competitor seed mining.</strong> Enter your competitors' domains into Ahrefs or SEMrush and export their top organic keywords. This immediately gives you hundreds or thousands of seed keywords that are relevant to your space and already proven to drive traffic. I do not limit this to direct competitors. I also check adjacent businesses, industry publications, and forums in the niche. A competitor might not rank for a term that an industry blog does, and that term could be a perfect target for you.</p>
+<p>Long-tail terms usually have less competition and clearer intent. Someone searching "shoes" could want anything. Someone searching "best running shoes for flat feet under $100" knows what they want and is close to buying.</p>
 
-<p><strong>Customer language research.</strong> The words your customers use are often different from the words you use internally. Read customer reviews on Google, Yelp, and industry-specific platforms. Browse forums like Reddit and Quora for threads about your topic. Look at the language in support tickets and sales call transcripts. This research reveals the exact phrases real people use, which are often more conversational and specific than industry jargon. A digital marketing agency might use the term "conversion rate optimization," but their potential clients search for "how to get more people to buy from my website."</p>
+<p>Ways to find them:</p>
 
-<h2 id="long-tail-keyword-strategy">Long-Tail Keyword Strategy</h2>
+<ul>
+<li>Google autocomplete, People Also Ask, and the related searches at the bottom of the results page.</li>
+<li>AnswerThePublic and AlsoAsked for question-style variations.</li>
+<li>Ahrefs Keywords Explorer or the Semrush Keyword Magic Tool, filtered by word count, difficulty, and volume.</li>
+</ul>
 
-<p>Long-tail keywords are longer, more specific search queries that individually have lower search volume but collectively represent the majority of all searches. They are the foundation of a smart keyword strategy, especially for newer or less authoritative sites that cannot yet compete for high-volume head terms.</p>
+<p>I keep question keywords in a separate list. "How to do keyword research for a new website" suits a guide. "Why is keyword research important" suits a short explainer. The same questions also feed FAQ sections and subheadings.</p>
 
-<p><strong>Why long-tail keywords matter.</strong> Long-tail keywords typically have three advantages over head terms: lower competition, higher conversion rates, and clearer search intent. Someone searching "shoes" could want anything. Someone searching "best running shoes for flat feet under 5000 rupees" knows exactly what they want and is close to making a purchase. The specificity of long-tail queries means the people searching them are further along in their decision-making process, which makes them more valuable per visitor than broad head terms.</p>
+<p>One well-written page often ranks for many long-tail variations at once, and a group of related pages adds up further. That is how a small site builds traffic without ranking for any single big term.</p>
 
-<p><strong>Finding long-tail variations.</strong> I use several methods to discover long-tail keywords from my seed terms. Google autocomplete suggestions appear when you start typing a query and reveal what people commonly search for. The "People Also Ask" boxes in search results surface related questions. The "Related Searches" section at the bottom of the results page shows thematically connected queries. AnswerThePublic generates question-based, preposition-based, and comparison-based variations of any seed keyword. And keyword tools like Ahrefs Keywords Explorer and SEMrush Keyword Magic Tool let you filter by word count, difficulty, and search volume to find the sweet spot of achievable long-tail opportunities.</p>
+<h2 id="search-intent-mapping">Check the intent before you choose</h2>
 
-<p><strong>Question-based keywords.</strong> Questions represent some of the most valuable long-tail keywords because they signal clear informational intent and map directly to content you can create. "How to do keyword research for a new website" is a perfect target for a detailed guide. "What is the best keyword research tool in 2026" maps to a comparison review. "Why is keyword research important for SEO" calls for an educational explainer. I collect all question-based keywords into a separate list and use them to plan FAQ sections, dedicated guides, and supporting content pieces.</p>
+<p>Before a keyword goes on the target list, I check what the searcher wants. Search the term and look at what ranks. If the top results are all guides, the searcher wants to learn. If they are product or service pages, the searcher wants to buy or hire. If your page type cannot match what ranks, drop the keyword or pick a variation.</p>
 
-<p><strong>Building a long-tail content strategy.</strong> The power of long-tail keywords comes from volume, not the volume of any individual keyword, but the sheer number of keywords you can target across multiple pieces of content. A single comprehensive guide about keyword research might rank for 200 to 500 different long-tail variations. A cluster of ten related articles about different aspects of keyword research might collectively rank for 2,000 to 5,000 terms. This compound effect is how smaller sites build significant organic traffic without needing to rank for any single high-volume term.</p>
+<p>I record intent in a column next to every keyword, then prioritize: terms that lead to sales or enquiries first, supporting informational terms second, and terms I cannot build a fitting page for get removed. The detail of matching page type to intent, including mixed-intent queries and how intent shifts, is in my <a href="/blog/search-intent-optimization.html">search intent guide</a>.</p>
 
-<h2 id="search-intent-mapping">Search Intent Mapping</h2>
+<h2 id="competitor-gap-analysis">Competitor gap analysis</h2>
 
-<p>Understanding search intent, the reason behind a query, is the most important skill in modern keyword research. Google has become remarkably good at identifying intent and matching it to the right content format. If your content does not match the intent behind a keyword, it will not rank, regardless of how well optimized it is.</p>
+<p>A gap analysis finds keywords your competitors rank for and you do not. These are proven terms: they get searches and they fit your space.</p>
 
-<p><strong>The four intent categories.</strong> Informational intent means the searcher wants to learn something, "what is keyword research" or "how to find long-tail keywords." Navigational intent means they want to find a specific website or page, "Ahrefs keyword explorer" or "Google Search Console login." Commercial investigation intent means they are researching before a purchase, "best keyword research tools 2026" or "Ahrefs vs SEMrush." Transactional intent means they are ready to take action, "buy Ahrefs subscription" or "hire SEO consultant Ahmedabad."</p>
+<p><strong>Pick the right competitors.</strong> Your search competitors are not always your business competitors. A local accounting firm may compete for clients with other local firms, but for informational queries it competes with national accounting sites, finance publications, and software companies. Search your main terms and note which domains keep showing up in the top ten.</p>
 
-<p><strong>How to determine intent.</strong> The most reliable way to determine intent is to search the keyword yourself and look at the results Google serves. If the top ten results are all blog posts and guides, the intent is informational and you need educational content. If the results are product pages and pricing comparisons, the intent is commercial or transactional. If the results mix formats, the intent may be ambiguous or Google may be testing different content types. I record the intent for every keyword in my research spreadsheet because it directly determines what kind of content I will create for that keyword.</p>
+<p><strong>Run the gap report.</strong> Ahrefs has a Content Gap report and Semrush has a Keyword Gap tool. Both list keywords where competitors rank and you do not. Filter by volume, difficulty, and intent. I often run both and merge the lists.</p>
 
-<p><strong>Intent-content format mapping.</strong> Each intent type maps to specific content formats. Informational keywords call for in-depth guides, how-to articles, tutorials, and explainer content. Commercial investigation keywords need comparison pages, review roundups, and detailed feature breakdowns. Transactional keywords require optimized landing pages, service pages, or product pages with clear calls to action. Navigational keywords usually do not require new content: they indicate people are already looking for you specifically. Mismatching intent and format is one of the most common keyword research mistakes I see. A business trying to rank for "best SEO tools" with a generic blog post about SEO will not outrank dedicated comparison pages.</p>
+<p><strong>Judge what ranks now.</strong> If the top results are thin or out of date, the chance is good. If they are strong pages on trusted sites, you need a clear angle, more depth, or a different format. Do not publish something that is only as good as what is already there.</p>
 
-<p><strong>Intent as a filtering mechanism.</strong> When I have a large keyword list, I use intent as my primary filtering mechanism. I sort keywords by intent type, then prioritize based on business value. Transactional and commercial investigation keywords with direct revenue potential come first. Informational keywords that support the buyer journey come second. Keywords where the intent does not align with any content I can reasonably create get deprioritized or removed entirely. This keeps the strategy focused on outcomes rather than vanity metrics like total keyword count.</p>
+<p><strong>Look for striking-distance terms.</strong> In Search Console, filter for queries with an average position between eight and twenty. These pages are close. Better <a href="/blog/on-page-seo-guide.html">on-page optimization</a>, more depth, or stronger internal links often move them up, and updating an existing page is usually faster than writing a new one.</p>
 
-<h2 id="competitor-gap-analysis">Competitor Gap Analysis</h2>
+<h2 id="keyword-clustering">How to group keywords into pages</h2>
 
-<p>Competitor gap analysis reveals the keywords your competitors rank for that you do not. These are proven opportunities: keywords with confirmed search volume that are relevant to your space, where you have a clear content gap to fill.</p>
+<p>Keyword clustering means grouping keywords that one page can serve. Google treats many differently worded queries as the same need, so one solid page beats several thin pages that each chase one variation.</p>
 
-<p><strong>Identifying the right competitors.</strong> Your SEO competitors are not always your business competitors. A local accounting firm in Ahmedabad might compete for clients with other local firms, but their organic search competitors are national accounting websites, financial publications, and software companies that rank for accounting-related informational queries. I identify SEO competitors by searching my target keywords and noting which domains consistently appear in the top ten results. These are the sites I need to analyze.</p>
+<p><strong>Why it matters.</strong> Without clustering you risk keyword cannibalization: several of your own pages compete for the same query, and none of them ranks well. Separate pages for "keyword research tips", "how to do keyword research", and "keyword research guide" is a common example.</p>
 
-<p><strong>Running a content gap analysis.</strong> In Ahrefs, the Content Gap tool lets you enter your domain and up to ten competitor domains, then shows keywords where at least one competitor ranks in the top ten but you do not appear at all. I filter this output by minimum search volume, maximum keyword difficulty, and intent type. The resulting list is a prioritized roadmap of content opportunities. In SEMrush, the Keyword Gap tool provides similar functionality with slightly different filtering options. I typically run both and merge the results to get the most complete picture.</p>
+<p><strong>My process.</strong> I put every keyword in a spreadsheet with volume, difficulty, intent, and the top-ranking URLs. When three or more of the same URLs rank in the top ten for two keywords, they go in the same cluster. When the top results are entirely different, they get separate pages.</p>
 
-<p><strong>Analyzing competitor content quality.</strong> Finding gap keywords is only half the work. For each opportunity, I evaluate the content that is currently ranking. If the top results are thin, outdated, or poorly structured, the opportunity is stronger because I can create something significantly better. If the top results are comprehensive, well-written, and from high-authority domains, I need to bring a unique angle, additional depth, or a different content format to compete. I never create content that is merely equivalent to what already exists: it needs to be demonstrably better or different in a way that serves the searcher.</p>
+<p><strong>From clusters to topics.</strong> Clusters then roll up into topics: a pillar page for the broad subject and supporting pages for the subtopics, such as keyword research, on-page SEO, <a href="/blog/link-building-strategies.html">link building</a>, and technical SEO. Each supporting page links back to the pillar. I explain the structure in my post on <a href="/blog/content-silo-structure.html">content silos and topic clusters</a>.</p>
 
-<p><strong>Striking distance keywords.</strong> Some of the most valuable keyword opportunities are terms where you already rank on page two or the bottom of page one. These "striking distance" keywords need relatively small improvements to move into positions that actually drive clicks. I filter Google Search Console data for queries where the average position is between eight and twenty, then check whether the ranking page could be improved with better <a href="/blog/on-page-seo-guide.html">on-page optimization</a>, additional content depth, or stronger internal linking. Often a targeted update to an existing page is more effective than creating a new page from scratch.</p>
+<p><strong>Tools.</strong> Manual clustering is fine for a few hundred keywords. For bigger lists I use Keyword Insights, which groups terms by overlap in the search results. Semrush's Keyword Manager also clusters. Always review the automated groups by hand.</p>
 
-<h2 id="keyword-clustering">Keyword Clustering and Topic Modeling</h2>
+<h2 id="keyword-research-tools">Keyword research tools I actually use</h2>
 
-<p>Keyword clustering is the process of grouping related keywords that can be targeted by a single page. In 2026, Google understands that many different search queries have the same underlying intent and expects a single comprehensive page to serve them all, rather than creating separate thin pages for every keyword variation.</p>
+<p>You can do good keyword research with free tools. Paid tools save time and add competitor data.</p>
 
-<p><strong>Why clustering matters.</strong> Without clustering, you risk creating multiple pages that compete with each other for the same queries: a problem called keyword cannibalization. If you have three different pages targeting "keyword research tips," "how to do keyword research," and "keyword research guide," Google has to choose which one to rank, and it often picks the wrong one or refuses to rank any of them highly. Clustering prevents this by identifying which keywords belong together on a single page and which ones deserve their own dedicated content.</p>
+<table>
+<thead>
+<tr><th>Tool</th><th>Cost</th><th>What I use it for</th></tr>
+</thead>
+<tbody>
+<tr><td>Google Search Console</td><td>Free</td><td>Real queries for your own site, with impressions, clicks, CTR, and average position. Best for striking-distance terms.</td></tr>
+<tr><td>Google Keyword Planner</td><td>Free with a Google Ads account</td><td>Volume and related terms. Accounts with little or no ad spend often see <a href="https://searchengineland.com/google-officially-throttling-keyword-planner-data-low-spending-adwords-accounts-255795">broad ranges such as 1K to 10K</a> instead of exact numbers, which is still enough to compare terms.</td></tr>
+<tr><td>Google Trends</td><td>Free</td><td>Seasonality, and whether interest is rising or falling before I commit to a term.</td></tr>
+<tr><td>AnswerThePublic, AlsoAsked</td><td>Free tiers</td><td>Question-style ideas for subheadings and FAQs.</td></tr>
+<tr><td>Ahrefs Keywords Explorer</td><td>Paid</td><td>My main paid tool: volume estimates, keyword difficulty, question reports, and the parent topic, which hints at which terms belong together.</td></tr>
+<tr><td>Semrush Keyword Magic Tool</td><td>Paid</td><td>Filtering by question type, SERP feature, and word count, plus the Keyword Gap tool.</td></tr>
+</tbody>
+</table>
 
-<p><strong>My clustering process.</strong> I start by exporting all keywords from my research into a spreadsheet with columns for search volume, difficulty, intent, and the current top-ranking URL for each keyword. Then I group keywords where three or more of the same URLs appear in the top ten results. If the same pages rank for "keyword research strategy," "how to find keywords for SEO," and "keyword research process," those keywords belong in the same cluster because Google considers them closely related. Keywords where the top results are entirely different pages belong in separate clusters.</p>
+<p>Search Console has one limit worth knowing: Google leaves out very rare queries to protect privacy, so the query list does not add up to all your clicks. Volume figures in every third-party tool are estimates, so use them to compare terms, not as exact counts.</p>
 
-<p><strong>Topic modeling for content planning.</strong> Once keywords are clustered, I organize clusters into topic models: hierarchical groups where a pillar page covers the broad topic and supporting pages address specific subtopics in depth. For an SEO topic model, the pillar might be a comprehensive SEO guide, with supporting pages covering keyword research, on-page optimization, <a href="/blog/link-building-strategies.html">link building</a>, technical SEO, and local SEO. Each supporting page targets its own keyword cluster and links back to the pillar page, creating a <a href="/blog/content-silo-structure.html">content silo structure</a> that reinforces topical authority across the entire cluster.</p>
+<h2 id="ai-era-keyword-strategy">Does keyword research still matter with AI search?</h2>
 
-<p><strong>Tools for keyword clustering.</strong> Manual clustering works well for smaller keyword sets of a few hundred terms, but it becomes impractical at scale. I use Keyword Insights for automated clustering on larger projects: it checks the SERPs for each keyword and groups them based on URL overlap. SEMrush's Keyword Manager also offers clustering functionality. The automated results always need manual review and adjustment, but they save hours compared to doing it entirely by hand.</p>
+<p>Yes, but a few things change.</p>
 
-<h2 id="keyword-research-tools">Keyword Research Tools: What I Actually Use</h2>
+<ul>
+<li><strong>Longer, conversational queries.</strong> People ask things like "what is the best keyword research tool for a small business with no budget". Each version gets tiny volume in tools, but together they add up. Add question-style terms to your list.</li>
+<li><strong>Check for zero-click answers.</strong> Before writing for a term, search it. If an AI Overview or featured snippet already answers it fully, target a more specific variation that needs a deeper page, or aim to be one of the cited sources.</li>
+<li><strong>Think in entities.</strong> Name the people, products, places, and concepts your page is about clearly and consistently. It helps both search engines and AI tools understand the page.</li>
+<li><strong>No special markup.</strong> <a href="https://developers.google.com/search/docs/appearance/ai-features">Google says</a> there are no extra requirements or special schema needed to appear in AI Overviews or AI Mode. Clear, accurate, well-structured pages are what work everywhere.</li>
+</ul>
 
-<p>People often ask me what tools they need for keyword research. The honest answer is that you can do effective keyword research with free tools, but paid tools save significant time and provide data that free tools cannot match.</p>
-
-<p><strong>Google Search Console.</strong> This is my starting point for any site that already has traffic. It shows you the exact queries people use to find your site, along with impressions, clicks, click-through rate, and average position for each query. No other tool gives you this data directly from Google. I use it to find striking distance keywords, discover unexpected query opportunities, and validate that my target keywords are driving the expected traffic patterns.</p>
-
-<p><strong>Ahrefs Keywords Explorer.</strong> This is my primary paid keyword research tool. It provides accurate search volume estimates, keyword difficulty scores based on backlink data from ranking pages, click-through rate data that accounts for featured snippets and SERP features, and a massive keyword database covering millions of queries. The "Also Rank For" and "Questions" reports are particularly valuable for discovering related keywords and building content outlines. The parent topic feature helps you understand which keywords should be clustered together.</p>
-
-<p><strong>SEMrush Keyword Magic Tool.</strong> I use SEMrush as a complement to Ahrefs, especially for its Keyword Gap analysis and the Keyword Magic Tool's filtering capabilities. The ability to filter keywords by question type, SERP feature, word count, and difficulty simultaneously is excellent for finding very specific opportunities. The topic groups within the Keyword Magic Tool also provide a form of automated clustering that is useful for initial exploration.</p>
-
-<p><strong>Google Keyword Planner.</strong> Despite being designed for Google Ads, the Keyword Planner is still useful for SEO keyword research. It provides search volume ranges for any keyword, suggests related terms, and shows competitive data. The volume ranges are broad unless you are running active ad campaigns, but even the ranges are useful for comparing relative popularity between keywords. I use it primarily as a validation tool and for discovering keyword variations that the other tools might miss.</p>
-
-<p><strong>Google Trends.</strong> Trends is invaluable for understanding keyword seasonality and long-term trajectory. It shows whether a keyword is growing in popularity, declining, or stable, and it reveals seasonal peaks that can inform your content publishing schedule. I always check Google Trends before committing to a keyword to make sure I am not targeting a term that peaked two years ago and is now in decline.</p>
-
-<p><strong>AnswerThePublic and AlsoAsked.</strong> Both tools generate question-based keywords from autocomplete and People Also Ask data. I use them early in the research process to understand how people think about a topic and what questions they need answered. The output maps directly to FAQ sections, subheadings, and supporting content ideas.</p>
-
-<h2 id="ai-era-keyword-strategy">Keyword Strategy in the AI Era</h2>
-
-<p>AI-powered search is changing keyword research in several important ways. People are asking longer, more conversational questions because they know AI can handle natural language. Google's AI Overviews are answering some queries directly in the search results, reducing clicks to websites for certain keyword types. And new AI search platforms like Perplexity and ChatGPT search are creating entirely new surfaces where your content needs to be visible.</p>
-
-<p><strong>Conversational query patterns.</strong> AI search has shifted user behavior toward longer, more specific queries. Instead of "keyword research tools," someone might ask "what is the best keyword research tool for a small business with no budget." Instead of "SEO tips," they might ask "how should I approach SEO if I just launched my website last month." Your keyword research needs to account for these conversational patterns by including longer, question-format queries in your target list. These queries often have minimal search volume in traditional keyword tools because each variation is unique, but collectively they represent significant traffic.</p>
-
-<p><strong>Zero-click keyword assessment.</strong> Some keywords now receive AI-generated answers directly in the search results, reducing or eliminating clicks to individual websites. Before investing in content for a keyword, I search it and check whether an AI Overview or featured snippet provides a complete answer without requiring the user to click through. For keywords with strong zero-click potential, I either target a more specific variation that requires deeper content, or I optimize for being the source that the AI Overview cites rather than targeting the click itself.</p>
-
-<p><strong>Entity-based keyword thinking.</strong> AI systems understand entities (named people, organizations, products, locations, and concepts) rather than just matching keywords. When I plan keyword strategy, I think about which entities my content establishes authority around. An article about keyword research should establish the author as a knowledgeable entity in the SEO space and reference established entities like Google, Ahrefs, SEMrush, and specific SEO concepts. This entity richness helps AI tools identify your content as authoritative and increases the likelihood of citation.</p>
-
-<p><strong>Building for multi-surface visibility.</strong> Your keyword strategy in 2026 needs to account for visibility across traditional Google search, AI Overviews, Perplexity, ChatGPT search, and voice assistants. The content that performs best across all these surfaces is well-structured, factual, comprehensive, and clearly attributed to a credible author. This aligns naturally with good SEO practice, but it reinforces the importance of creating genuinely valuable content rather than optimizing thin pages for specific keyword variations.</p>
-
-
+<p>If you want to check how well your current pages are set up before you add new ones, my free <a href="/seo-audit-checklist.html">SEO audit checklist</a> walks through it step by step.</p>
 
 <div class="article-callout" role="complementary" aria-label="Key takeaway">
 <div class="article-callout-icon" aria-hidden="true">&#x1F4A1;</div>
 <div>
-<strong>The bottom line:</strong> Keyword research is not about finding the highest volume keywords. It is about finding the right keywords for your business: terms where you can realistically compete, where the search intent matches what you offer, and where ranking translates into revenue. The process I have outlined here, from seed discovery through clustering and intent mapping, is what I use for every client project. It works for local businesses targeting a single city and for SaaS companies targeting global audiences. If you want help building a keyword strategy for your specific situation, <a href="/contact.html">get in touch</a> and I will walk you through it.
+<strong>The bottom line:</strong> Keyword research is not about finding the biggest numbers. It is about finding terms you can realistically win, where the intent fits what you offer, and where ranking leads to enquiries or sales. I use this process on every client project. If you want help building a keyword plan, see my <a href="/services/seo.html">SEO service</a> or <a href="/contact.html">get in touch</a>.
 </div>
 </div>

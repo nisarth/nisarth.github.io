@@ -51,7 +51,7 @@ faqs:
   - q: 'Does ranking first guarantee a place in AI Overviews?'
     a: 'No. Google often cites several pages, and the cited pages are not always the top organic results. Pages that answer the exact question clearly, show real experience, and are easy to quote have a better chance. Ranking well still helps, because AI Overviews are built on top of Google''s normal search systems.'
   - q: 'How do I track AI Overview appearances in Google Search Console?'
-    a: 'Google includes AI Overviews and AI Mode traffic in the normal Performance report under the Web search type. There is no separate AI Overview filter, so you cannot split those clicks out directly. Track your priority queries by hand or with a rank tracker that records AI Overview citations (Semrush and Ahrefs both do), then compare that list with query-level impressions and clicks in Search Console.'
+    a: 'Search Console has a Generative AI performance report (added in June 2026) that shows impressions from AI Overviews and AI Mode by page, country, device, and date. It shows no clicks: clicks from AI features are counted in the normal Performance report under the Web search type, mixed with other results. Track your priority queries by hand or with a rank tracker that records AI Overview citations (Semrush and Ahrefs both do), then compare that list with query-level impressions and clicks in Search Console.'
 ---
 
 <p class="article-intro">To get your content into Google AI Overviews and AI Mode, you do not need special code or files. Google says a page only has to be indexed and eligible to show a snippet in normal Search. After that, the pages that get cited are the ones that answer the question directly, show real experience, and are easy to quote. I have spent the past year studying which content earns AI Overview citations, running tests on client sites and tracking the patterns. This guide sets out what I have learned and what Google itself says.</p>
@@ -128,7 +128,7 @@ faqs:
 
 <p><strong>Article markup with author details.</strong> Include the headline, datePublished, dateModified, and an author with name, URL, and sameAs links. Keep dateModified honest: change it only when the content really changes.</p>
 
-<p><strong>FAQPage markup.</strong> Since 2023, Google shows FAQ rich results only for well-known government and health sites (<a href="https://developers.google.com/search/blog/2023/08/howto-faq-changes">Google's announcement</a>). The markup is harmless, and the question-and-answer format on the page is still useful because it is easy to quote. When I add FAQ sections with proper schema to client content, I frequently see those question-and-answer pairs reflected in AI Overviews. The clear format is the more likely reason than the markup.</p>
+<p><strong>FAQPage markup.</strong> Google stopped showing FAQ rich results for all sites from 7 May 2026 (<a href="https://developers.google.com/search/updates" rel="noopener">Search Central changelog</a>), after limiting them to government and health sites in 2023. The markup is harmless, and the question-and-answer format on the page is still useful because it is easy to quote. When I add FAQ sections with proper schema to client content, I frequently see those question-and-answer pairs reflected in AI Overviews. The clear format is the more likely reason than the markup.</p>
 
 <p><strong>HowTo markup.</strong> Google no longer shows How-to rich results. Write clear numbered steps on the page instead. That is what gets quoted.</p>
 
@@ -168,7 +168,7 @@ faqs:
 
 <p>Use Search Console for totals and other tools to see where you are cited.</p>
 
-<p><strong>Google Search Console.</strong> Google counts AI Overviews and AI Mode traffic in the normal Performance report, under the Web search type. There is no separate AI Overview filter, so you see these impressions and clicks mixed with regular results. Watch query-level impressions, clicks, and click-through rate for the queries where you know an overview appears. I check this weekly for all client sites and track trends monthly.</p>
+<p><strong>Google Search Console.</strong> The <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports">Generative AI performance report</a>, added in June 2026 and open to all sites since 31 August 2026, shows how often your pages appear in AI Overviews and AI Mode, by page, country, device, and date. It shows impressions only. Clicks from AI features are counted in the normal Performance report under the Web search type, mixed with regular results. Watch query-level impressions, clicks, and click-through rate for the queries where you know an overview appears. I check this weekly for all client sites and track trends monthly.</p>
 
 <p><strong>Rank tracking tools.</strong> Semrush, Ahrefs, and similar tools record which keywords show AI Overviews and which sites they cite. I use Semrush's SERP Features report to see which of my target keywords trigger AI Overviews, whether my content is cited, and which competitors are cited instead. That shows exactly which competitor pages to study.</p>
 
@@ -182,7 +182,7 @@ faqs:
 
 <p><strong>Cited versus not cited.</strong> When an overview appears, the clicks that remain are spread over fewer winners. Being one of the cited sources gives you a share of them. Not being cited means you compete below the overview for less attention.</p>
 
-<p><strong>Separating AI Overview traffic.</strong> In Google Analytics 4, clicks from AI Overviews and AI Mode show up as normal Google organic traffic. Search Console does not split them out either. The workaround I use is to list the queries where I know an AI Overview cites a page, then compare Search Console clicks and impressions for those queries and pages with GA4 traffic over the same period. Changes that line up with gaining or losing a citation suggest the AI Overview effect.</p>
+<p><strong>Separating AI Overview traffic.</strong> In Google Analytics 4, clicks from AI Overviews and AI Mode show up as normal Google organic traffic. Search Console reports AI impressions separately but not AI clicks. The workaround I use is to list the queries where I know an AI Overview cites a page, then compare Search Console clicks and impressions for those queries and pages with GA4 traffic over the same period. Changes that line up with gaining or losing a citation suggest the AI Overview effect.</p>
 
 <p><strong>Engagement quality.</strong> Google says clicks from results pages with AI Overviews tend to be higher quality, with people more likely to spend more time on the site. I have seen a similar pattern. Visitors from AI Overview citations have already read a summary, so they arrive looking for depth. For a client in the project management space, AI Overview traffic had an average session duration 40 percent higher than standard organic traffic to the same pages.</p>
 
