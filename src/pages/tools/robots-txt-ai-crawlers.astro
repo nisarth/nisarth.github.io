@@ -1,0 +1,267 @@
+---
+import ToolShell from '../../components/ToolShell.astro';
+
+const path = '/tools/robots-txt-ai-crawlers.html';
+
+// Each name and purpose was checked against the vendor's own docs on
+// 2026-12-02. Bytespider was left out: no official ByteDance page could be found.
+const groups = [
+  {
+    id: 'search',
+    name: 'AI search and answer crawlers',
+    intro:
+      'These fetch pages so an AI tool can show and link to them in its answers. Blocking them can stop your site appearing in that tool.',
+    bots: [
+      { ua: 'OAI-SearchBot', owner: 'OpenAI', what: 'Finds pages to show and link in ChatGPT search.' },
+      {
+        ua: 'ChatGPT-User',
+        owner: 'OpenAI',
+        what: 'Opens a page when a ChatGPT user asks about it. OpenAI says robots.txt rules may not apply, because a person asked for the visit.',
+      },
+      { ua: 'PerplexityBot', owner: 'Perplexity', what: 'Finds pages to show and link in Perplexity search results. Perplexity says it is not used to train AI models.' },
+      {
+        ua: 'Perplexity-User',
+        owner: 'Perplexity',
+        what: 'Opens a page when a Perplexity user asks a question. Perplexity says it generally ignores robots.txt, because a person asked for the visit.',
+      },
+      { ua: 'Claude-SearchBot', owner: 'Anthropic', what: 'Crawls pages to improve the search results Claude gives.' },
+      { ua: 'Claude-User', owner: 'Anthropic', what: 'Opens a page when a Claude user asks a question that needs it.' },
+    ],
+  },
+  {
+    id: 'training',
+    name: 'AI training crawlers',
+    intro:
+      'These collect content that may be used to train AI models. Blocking them does not remove you from the search tools above.',
+    bots: [
+      { ua: 'GPTBot', owner: 'OpenAI', what: 'Collects content that may be used to train OpenAI models.' },
+      { ua: 'ClaudeBot', owner: 'Anthropic', what: 'Collects content for training Anthropic models.' },
+      {
+        ua: 'Google-Extended',
+        owner: 'Google',
+        what: 'Not a separate crawler. It controls whether Google may use your pages to train Gemini and to ground Gemini answers. It does not affect Google Search.',
+      },
+      {
+        ua: 'Applebot-Extended',
+        owner: 'Apple',
+        what: 'Not a separate crawler. It controls whether pages Applebot already crawled may train Apple models. It does not affect Apple search ranking.',
+      },
+      { ua: 'CCBot', owner: 'Common Crawl', what: 'Builds an open archive of the web that anyone can use, including AI developers.' },
+      {
+        ua: 'meta-externalagent',
+        owner: 'Meta',
+        what: 'Crawls the web for uses such as training AI models and indexing content for Meta products.',
+      },
+    ],
+  },
+];
+
+const faqs = [
+  {
+    q: 'Will blocking GPTBot remove my site from ChatGPT search?',
+    a: 'No. OpenAI treats each crawler on its own. GPTBot is for training and OAI-SearchBot is for ChatGPT search, so you can block one and allow the other.',
+  },
+  {
+    q: 'Does blocking Google-Extended hurt my Google rankings?',
+    a: 'No. Google says Google-Extended does not affect inclusion in Google Search and is not a ranking signal. It only controls Gemini training and grounding use.',
+  },
+  {
+    q: 'Does robots.txt actually stop a crawler?',
+    a: 'Not by force. robots.txt is a request. Well-behaved crawlers follow it, but it does not lock anything. Some fetchers that act for a user, such as ChatGPT-User and Perplexity-User, may not follow it at all.',
+  },
+  {
+    q: 'Is anything I choose saved or sent?',
+    a: 'No. The tool runs in your browser. Nothing is stored, and nothing is sent to any server.',
+  },
+];
+---
+
+<ToolShell
+  path={path}
+  title="robots.txt AI Crawler Rules Generator: Allow or Block AI Bots"
+  description="Choose which AI crawlers may read your site, such as GPTBot, OAI-SearchBot, ClaudeBot, and PerplexityBot, and get robots.txt rules to copy or download. Free, runs in your browser."
+  name="robots.txt AI crawler rules"
+  h1="robots.txt rules for AI crawlers"
+  lead="This tool writes robots.txt rules that tell AI crawlers whether they may read your site. Pick allow or block for each crawler below. The safe default for most businesses is to allow the search crawlers, so AI tools can find and cite you, and then decide on the training crawlers."
+  faqs={faqs}
+  service={{ href: '/services/geo.html', label: 'how I do GEO' }}
+  post={{ href: '/blog/get-mentioned-by-chatgpt.html', label: 'how to get mentioned by ChatGPT' }}
+>
+  <div class="tool-notice" slot="notice">
+    <p>Three things to know before you block anything:</p>
+    <ul class="notice-list">
+      <li>Blocking a search crawler can stop your site appearing in that tool's answers.</li>
+      <li>Google-Extended controls Gemini training and grounding use. It does not control Google Search.</li>
+      <li>robots.txt is a request. Well-behaved crawlers follow it, but it does not lock anything.</li>
+    </ul>
+  </div>
+
+  <div class="tool" data-tool data-robots>
+    {
+      groups.map((g) => (
+        <section aria-labelledby={`${g.id}-heading`} class="bot-group">
+          <h2 id={`${g.id}-heading`}>{g.name}</h2>
+          <p class="hint">{g.intro}</p>
+          <div class="bots">
+            {g.bots.map((b) => (
+              <fieldset class="bot" aria-describedby={`bot-${b.ua}-what`}>
+                <legend>
+                  <code>{b.ua}</code> <span class="owner">({b.owner})</span>
+                </legend>
+                <p class="hint" id={`bot-${b.ua}-what`}>{b.what}</p>
+                <div class="choices">
+                  <label>
+                    <input type="radio" name={`bot-${b.ua}`} value="allow" data-ua={b.ua} checked /> Allow
+                  </label>
+                  <label>
+                    <input type="radio" name={`bot-${b.ua}`} value="block" data-ua={b.ua} /> Block
+                  </label>
+                  <label>
+                    <input type="radio" name={`bot-${b.ua}`} value="skip" data-ua={b.ua} /> Leave out
+                  </label>
+                </div>
+              </fieldset>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
+    <div class="actions">
+      <button type="button" class="btn btn-ghost btn-small" data-preset="search">Allow search, block training</button>
+      <button type="button" class="btn btn-ghost btn-small" data-preset="allow">Allow all</button>
+    </div>
+
+    <div class="field">
+      <label for="robots-sitemap">Sitemap URL (optional)</label>
+      <input id="robots-sitemap" type="url" placeholder="https://www.example.com/sitemap.xml" />
+    </div>
+
+    <div class="field">
+      <label for="robots-output">Your robots.txt rules</label>
+      <textarea id="robots-output" class="output" rows="16" readonly spellcheck="false"></textarea>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary btn-small" data-copy="robots-output">Copy</button>
+      <button type="button" class="btn btn-ghost btn-small" data-download="robots-output" data-filename="robots.txt">
+        Download robots.txt
+      </button>
+    </div>
+    <p class="status" role="status" aria-live="polite" data-tool-status></p>
+  </div>
+
+  <Fragment slot="how">
+    <ol>
+      <li>Choose allow, block, or leave out for each crawler. Leave out writes no rule for it.</li>
+      <li>Add your sitemap URL if your robots.txt does not list it yet.</li>
+      <li>Copy the rules and paste them into your existing robots.txt, at yourdomain.com/robots.txt. Keep the rules you already have.</li>
+      <li>Check the live file opens in a browser after you upload it.</li>
+    </ol>
+    <p>
+      One thing to watch: a crawler follows only the group that names it. If you add a
+      group for GPTBot, your <code>User-agent: *</code> rules no longer apply to GPTBot,
+      so copy any paths you want it to skip into its own group.
+    </p>
+    <p>
+      Sources: <a href="https://developers.openai.com/api/docs/bots" rel="noopener noreferrer" target="_blank">OpenAI</a>,
+      <a href="https://docs.perplexity.ai/guides/bots" rel="noopener noreferrer" target="_blank">Perplexity</a>,
+      <a href="https://support.claude.com/en/articles/8896518" rel="noopener noreferrer" target="_blank">Anthropic</a>,
+      <a href="https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers" rel="noopener noreferrer" target="_blank">Google</a>,
+      <a href="https://support.apple.com/en-us/119829" rel="noopener noreferrer" target="_blank">Apple</a>,
+      <a href="https://commoncrawl.org/ccbot" rel="noopener noreferrer" target="_blank">Common Crawl</a>, and
+      <a href="https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/" rel="noopener noreferrer" target="_blank">Meta</a>.
+    </p>
+  </Fragment>
+</ToolShell>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-robots]');
+  if (root) {
+    const radios = Array.from(root.querySelectorAll<HTMLInputElement>('input[type="radio"]'));
+    const out = root.querySelector<HTMLTextAreaElement>('#robots-output')!;
+    const sitemap = root.querySelector<HTMLInputElement>('#robots-sitemap')!;
+    const status = root.querySelector<HTMLElement>('[data-tool-status]')!;
+    const searchBots = new Set(
+      Array.from(root.querySelectorAll<HTMLInputElement>('#search-heading ~ .bots input')).map(
+        (r) => r.dataset.ua
+      )
+    );
+
+    const render = () => {
+      const lines = ['# AI crawler rules'];
+      radios
+        .filter((r) => r.checked && r.value !== 'skip')
+        .forEach((r) => {
+          lines.push('', `User-agent: ${r.dataset.ua}`, r.value === 'block' ? 'Disallow: /' : 'Allow: /');
+        });
+      const map = sitemap.value.trim();
+      if (map) lines.push('', `Sitemap: ${map}`);
+      out.value = lines.join('\n') + '\n';
+    };
+
+    root.querySelectorAll<HTMLButtonElement>('[data-preset]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const allowAll = btn.dataset.preset === 'allow';
+        radios.forEach((r) => {
+          const want = allowAll || searchBots.has(r.dataset.ua) ? 'allow' : 'block';
+          r.checked = r.value === want;
+        });
+        render();
+        status.textContent = allowAll ? 'All crawlers set to allow.' : 'Search crawlers allowed, training crawlers blocked.';
+      });
+    });
+
+    root.addEventListener('change', render);
+    sitemap.addEventListener('input', render);
+    render();
+  }
+</script>
+
+<style>
+  .notice-list {
+    list-style: disc;
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .bot-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .bots {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .bot {
+    gap: 0.5rem;
+  }
+  .bot legend code {
+    font-size: 0.95rem;
+  }
+  .owner {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+  }
+  .choices label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+  }
+  .choices input {
+    width: 1.1rem;
+    height: 1.1rem;
+    accent-color: var(--accent);
+  }
+</style>

@@ -1,0 +1,192 @@
+---
+import ToolShell from '../../components/ToolShell.astro';
+
+const path = '/tools/llms-txt-generator.html';
+
+const faqs = [
+  {
+    q: 'What is an llms.txt file?',
+    a: 'An llms.txt file is a short Markdown file at the root of a website, at /llms.txt. It gives AI tools a plain summary of the site and a list of its most useful pages, so they do not have to dig through menus and scripts to find them.',
+  },
+  {
+    q: 'Does Google or ChatGPT use llms.txt?',
+    a: 'Not as far as anyone has confirmed. llms.txt is a proposal, and neither Google nor OpenAI has said they read it. It is not a ranking factor and it does not get you cited. It is cheap to add, so some sites add it in case tools start to use it.',
+  },
+  {
+    q: 'Where do I put the file?',
+    a: 'Upload it to the root of your site so it opens at yourdomain.com/llms.txt, the same place as robots.txt. Keep the file name in lower case.',
+  },
+  {
+    q: 'Is anything I type saved or sent?',
+    a: 'No. The tool runs in your browser. Nothing is stored, and nothing is sent to any server.',
+  },
+];
+---
+
+<ToolShell
+  path={path}
+  title="llms.txt Generator: Build an llms.txt File for Free"
+  description="A free llms.txt generator. Add your site name, a summary, and your key pages, and get a file in the llmstxt.org format to copy or download. Runs in your browser."
+  name="llms.txt generator"
+  h1="llms.txt generator"
+  lead="An llms.txt file is a short Markdown file that tells AI tools what your site is and which pages matter most. Fill in the form below and this tool writes the file in the format the llmstxt.org proposal describes."
+  faqs={faqs}
+  service={{ href: '/services/geo.html', label: 'how I do GEO' }}
+  post={{ href: '/blog/llms-txt-ai-optimization.html', label: 'the full guide to llms.txt' }}
+>
+  <p class="tool-notice" slot="notice">
+    Be clear about what this file does. llms.txt is a
+    <a href="https://llmstxt.org/" rel="noopener noreferrer" target="_blank">proposal</a>,
+    not a standard. Google and OpenAI have not confirmed that they use it. It is cheap to
+    add, but it is not a ranking factor and it will not get you cited on its own.
+  </p>
+
+  <div class="tool" data-tool data-llms>
+    <h2>Your site</h2>
+    <div class="field">
+      <label for="llms-name">Site or business name</label>
+      <input id="llms-name" type="text" autocomplete="organization" />
+    </div>
+    <div class="field">
+      <label for="llms-summary">One-line summary</label>
+      <input id="llms-summary" type="text" aria-describedby="llms-summary-hint" />
+      <span class="hint" id="llms-summary-hint">What the site is and who it is for, in one sentence.</span>
+    </div>
+    <div class="field">
+      <label for="llms-details">Longer description (optional)</label>
+      <textarea id="llms-details" rows="3" aria-describedby="llms-details-hint"></textarea>
+      <span class="hint" id="llms-details-hint">Any extra notes an AI tool should know. Leave a blank line between paragraphs.</span>
+    </div>
+
+    <h2>Sections</h2>
+    <p class="hint">
+      Put one page per line as <code>Page title | URL | short note</code>. The note is optional.
+    </p>
+    <div class="sections" data-sections></div>
+    <div class="actions">
+      <button type="button" class="btn btn-ghost btn-small" data-add-section>Add a section</button>
+    </div>
+
+    <template data-section-template>
+      <fieldset class="llms-section">
+        <legend>Section</legend>
+        <div class="field">
+          <label data-for="title">Section title</label>
+          <input type="text" data-id="title" />
+        </div>
+        <div class="field">
+          <label data-for="lines">Pages, one per line</label>
+          <textarea rows="4" data-id="lines" spellcheck="false"></textarea>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-ghost btn-small" data-remove>Remove this section</button>
+        </div>
+      </fieldset>
+    </template>
+
+    <div class="field">
+      <label for="llms-output">Your llms.txt</label>
+      <textarea id="llms-output" class="output" rows="14" readonly spellcheck="false"></textarea>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary btn-small" data-copy="llms-output">Copy</button>
+      <button type="button" class="btn btn-ghost btn-small" data-download="llms-output" data-filename="llms.txt">
+        Download llms.txt
+      </button>
+    </div>
+    <p class="status" role="status" aria-live="polite" data-tool-status></p>
+  </div>
+
+  <Fragment slot="how">
+    <ol>
+      <li>Enter your site name and a one-line summary. These become the title and the quote line.</li>
+      <li>Add a section for each group of pages, such as Services, Guides, or Policies.</li>
+      <li>List the pages that best explain your business. Ten to thirty good pages beat a full sitemap.</li>
+      <li>Copy or download the file and upload it to the root of your site as <code>llms.txt</code>.</li>
+    </ol>
+    <p>
+      The proposal gives one section name a special meaning: a section called
+      <code>Optional</code> holds pages a tool can skip when it is short on space.
+      Read the <a href="https://llmstxt.org/" rel="noopener noreferrer" target="_blank">llmstxt.org proposal</a>
+      for the full format.
+    </p>
+  </Fragment>
+</ToolShell>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-llms]');
+  if (root) {
+    const list = root.querySelector<HTMLElement>('[data-sections]')!;
+    const tpl = root.querySelector<HTMLTemplateElement>('[data-section-template]')!;
+    const out = root.querySelector<HTMLTextAreaElement>('#llms-output')!;
+    const status = root.querySelector<HTMLElement>('[data-tool-status]')!;
+    const val = (id: string) => (root.querySelector<HTMLInputElement>('#' + id)?.value || '').trim();
+    let count = 0;
+
+    const render = () => {
+      const lines: string[] = [];
+      lines.push(`# ${val('llms-name') || 'Your site name'}`, '');
+      const summary = val('llms-summary');
+      if (summary) lines.push(`> ${summary}`, '');
+      const details = val('llms-details');
+      if (details) lines.push(details.replace(/\n{3,}/g, '\n\n'), '');
+
+      list.querySelectorAll<HTMLElement>('.llms-section').forEach((sec) => {
+        const title = sec.querySelector<HTMLInputElement>('[data-id="title"]')!.value.trim();
+        const rows = sec
+          .querySelector<HTMLTextAreaElement>('[data-id="lines"]')!
+          .value.split('\n')
+          .map((l) => l.trim())
+          .filter(Boolean);
+        if (!title && rows.length === 0) return;
+        lines.push(`## ${title || 'Pages'}`, '');
+        rows.forEach((row) => {
+          const [name = '', url = '', ...rest] = row.split('|').map((p) => p.trim());
+          const note = rest.join(' | ').trim();
+          const link = url ? `[${name || url}](${url})` : name;
+          lines.push(`- ${link}${note ? `: ${note}` : ''}`);
+        });
+        lines.push('');
+      });
+      out.value = lines.join('\n').trimEnd() + '\n';
+    };
+
+    const addSection = (focus: boolean) => {
+      count++;
+      const frag = tpl.content.cloneNode(true) as DocumentFragment;
+      const sec = frag.querySelector<HTMLElement>('.llms-section')!;
+      sec.querySelector('legend')!.textContent = `Section ${count}`;
+      sec.querySelectorAll<HTMLElement>('[data-id]').forEach((el) => {
+        el.id = `llms-${el.dataset.id}-${count}`;
+      });
+      sec.querySelectorAll<HTMLLabelElement>('[data-for]').forEach((el) => {
+        el.htmlFor = `llms-${el.dataset.for}-${count}`;
+      });
+      const remove = sec.querySelector<HTMLButtonElement>('[data-remove]')!;
+      remove.setAttribute('aria-label', `Remove section ${count}`);
+      remove.addEventListener('click', () => {
+        sec.remove();
+        render();
+        status.textContent = 'Section removed.';
+        root.querySelector<HTMLButtonElement>('[data-add-section]')!.focus();
+      });
+      list.appendChild(frag);
+      if (focus) sec.querySelector<HTMLInputElement>('input')!.focus();
+      render();
+    };
+
+    root.addEventListener('input', (e) => {
+      if ((e.target as HTMLElement) !== out) render();
+    });
+    root.querySelector('[data-add-section]')!.addEventListener('click', () => addSection(true));
+    addSection(false);
+  }
+</script>
+
+<style>
+  .sections {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+</style>
