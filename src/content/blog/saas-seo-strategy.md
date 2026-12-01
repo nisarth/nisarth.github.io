@@ -1,6 +1,6 @@
 ---
 title: 'SaaS SEO Strategy: Building Organic Growth for Software Companies'
-description: 'A practical SaaS SEO strategy: keyword research by buyer stage, comparison and alternative pages, feature and use case pages, content hubs, link building, technical SEO for web apps, and measuring signups.'
+description: 'A practical SaaS SEO strategy: keywords by buyer stage, comparison and alternative pages, use case pages, content hubs, links, and technical SEO.'
 heading: 'SaaS SEO Strategy: Building Organic Growth for Software Companies'
 category: 'SaaS'
 categorySlug: 'ecommerce-saas'

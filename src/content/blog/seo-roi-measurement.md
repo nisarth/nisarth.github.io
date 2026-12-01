@@ -1,6 +1,6 @@
 ---
 title: 'Measuring SEO ROI: Metrics That Actually Matter to Your Business'
-description: 'How to measure SEO ROI with Google Analytics 4 and Search Console: key events, non-brand traffic, organic leads and revenue, AI search data, true costs, and a simple monthly report.'
+description: 'How to measure SEO ROI with GA4 and Search Console: key events, non-brand traffic, organic leads and revenue, true costs, and a simple monthly report.'
 heading: 'Measuring SEO ROI: Metrics That Actually Matter to Your Business'
 category: 'SEO'
 categorySlug: 'seo'

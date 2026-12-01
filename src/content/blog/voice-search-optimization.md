@@ -1,6 +1,6 @@
 ---
 title: 'Voice Search Optimization: Preparing Content for Spoken Queries'
-description: 'A short, practical guide to voice search optimization: write answer-first content, keep local listings accurate, and make pages fast. Covers how voice queries differ, featured snippets, speakable markup, and how to measure results.'
+description: 'A practical guide to voice search optimization: answer-first content, accurate local listings, fast pages, featured snippets, and measuring results.'
 heading: 'Voice Search Optimization: Preparing Content for Spoken Queries'
 category: 'AEO'
 categorySlug: 'aeo'

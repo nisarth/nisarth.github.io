@@ -1,6 +1,6 @@
 ---
 title: 'Landing Page Design for Conversions: Principles That Work'
-description: 'How to design landing pages that turn visitors into leads and customers. Covers page structure, headlines, trust signals, forms, CTAs, mobile, speed, and A/B testing.'
+description: 'How to design landing pages that turn visitors into leads. Covers page structure, headlines, trust signals, forms, CTAs, mobile, speed, and A/B testing.'
 heading: 'Landing Page Design for Conversions: Principles That Work'
 category: 'Web Development'
 categorySlug: 'web-development'

@@ -144,6 +144,20 @@ const toolLink =
               {record.slug === 'local-seo' ? 'SEO' : record.name} guide
             </a>
             or look up a term in the <a href="/glossary.html">glossary</a>.
+            {
+              record.slug === 'geo' ? (
+                <>
+                  To set up the basics, try the free{' '}
+                  <a href="/tools/robots-txt-ai-crawlers.html">robots.txt AI crawler rules</a> and{' '}
+                  <a href="/tools/llms-txt-generator.html">llms.txt generator</a>.
+                </>
+              ) : (
+                <>
+                  To add structured data, try the free{' '}
+                  <a href="/tools/schema-generator.html">schema generator</a>.
+                </>
+              )
+            }
           </p>
         )
       }

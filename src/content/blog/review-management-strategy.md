@@ -1,6 +1,6 @@
 ---
 title: 'Online Review Management: Turning Reviews into Revenue'
-description: 'A plain guide to online review management: asking for reviews, replying to good and bad ones, handling fake reviews, and staying within Google policy and fake review laws like the US FTC rule.'
+description: 'A plain guide to online review management: asking for reviews, replying to good and bad ones, handling fake reviews, and staying within Google policy.'
 heading: 'Online Review Management: Turning Reviews into Revenue'
 category: 'Local Business'
 categorySlug: 'local-business'

@@ -1,6 +1,6 @@
 ---
 title: 'What Is GEO and Why Businesses Cannot Ignore It'
-description: 'Learn what Generative Engine Optimization (GEO) is, how AI search tools like ChatGPT, Perplexity, and Google AI Overviews pick sources, and the steps that help your business get cited.'
+description: 'What Generative Engine Optimization (GEO) is, how ChatGPT, Perplexity, and Google AI Overviews pick sources, and steps that help your business get cited.'
 heading: 'What Is GEO and Why Businesses Cannot Ignore It'
 category: 'GEO'
 categorySlug: 'geo'

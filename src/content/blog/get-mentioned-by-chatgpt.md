@@ -1,6 +1,6 @@
 ---
 title: 'How to Get Your Business Mentioned by ChatGPT and Perplexity'
-description: 'Practical tactics to get your business named in ChatGPT, Perplexity, and Gemini answers: crawler access, Bing indexing, clear entity details, citable content, and third-party mentions.'
+description: 'How to get your business named in ChatGPT, Perplexity, and Gemini answers: crawler access, Bing indexing, clear entity details, and third-party mentions.'
 heading: 'How to Get Your Business Mentioned by ChatGPT and Perplexity'
 category: 'GEO'
 categorySlug: 'geo'
@@ -57,6 +57,8 @@ faqs:
 ---
 
 <p class="article-intro">To get your business mentioned by ChatGPT, Perplexity, and Gemini, make sure their search crawlers can reach your site, get indexed by both Google and Bing, keep your business details the same everywhere, publish pages that answer specific questions plainly, and earn mentions on other trusted sites such as reviews, Reddit threads, LinkedIn, and industry publications. There is no trick and no way to pay for it. AI tools name businesses they can find, understand, and confirm from more than one source.</p>
+
+<p>To set which AI crawlers may read your site, use the free <a href="/tools/robots-txt-ai-crawlers.html">robots.txt AI crawler rules</a> tool. It explains each crawler and writes the rules for you.</p>
 
 <p>This post covers the tactics. If you want the definition of Generative Engine Optimization first, read <a href="/blog/what-is-geo.html">what GEO is</a>. For the full picture, see my <a href="/guides/geo.html">GEO guide</a>.</p>
 

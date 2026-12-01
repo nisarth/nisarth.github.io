@@ -1,6 +1,6 @@
 ---
 title: 'Local Citation Building: Where to List Your Business and Why'
-description: 'A plain guide to local citations: the main directories in the US, UK, Australia, and India, how to keep your name, address, and phone consistent, how to fix duplicates, and how to track results.'
+description: 'A plain guide to local citations: main directories in the US, UK, Australia, and India, keeping name, address, and phone consistent, and fixing duplicates.'
 heading: 'Local Citation Building: Where to List Your Business and Why'
 category: 'Local Business'
 categorySlug: 'local-business'

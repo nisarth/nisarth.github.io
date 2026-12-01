@@ -1,6 +1,6 @@
 ---
 title: 'Make.com Automation: Visual Workflows for Non-Technical Teams'
-description: 'A practical guide to Make.com for non-technical teams: the visual builder, key integrations, AI Agents and AI modules, common automations, credit-based pricing, and advanced patterns.'
+description: 'A practical guide to Make.com for non-technical teams: the visual builder, key integrations, AI Agents, common automations, and credit-based pricing.'
 heading: 'Make.com Automation: Visual Workflows for Non-Technical Teams'
 category: 'AI Automation'
 categorySlug: 'ai-automation'

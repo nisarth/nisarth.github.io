@@ -1,6 +1,6 @@
 ---
 title: 'GEO for Local Businesses: Getting AI to Recommend You'
-description: 'How local businesses get named by AI tools like ChatGPT, Perplexity, and Google AI Overviews: a complete Business Profile, steady genuine reviews, consistent listings, and useful local pages. A practical plan with international examples.'
+description: 'How local businesses get named by ChatGPT, Perplexity, and AI Overviews: a full Business Profile, genuine reviews, consistent listings, and local pages.'
 heading: 'GEO for Local Businesses: Getting AI to Recommend You'
 category: 'GEO'
 categorySlug: 'geo'

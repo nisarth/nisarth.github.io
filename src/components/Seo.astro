@@ -19,13 +19,19 @@ const {
   noindex = false,
 } = Astro.props;
 
+// Search results cut titles at roughly 60 characters. When the page's own
+// title is already long, drop the " | Nisarth Patel" suffix so the words that
+// describe the page are the ones that show. The name stays in og:site_name,
+// the author meta, and the structured data.
+const SUFFIX = ` | ${SITE.name}`;
+const pageTitle = title.length > 65 && title.endsWith(SUFFIX) ? title.slice(0, -SUFFIX.length) : title;
 const canonical = new URL(path, SITE.url).href;
 const imageUrl = new URL(ogImage, SITE.url).href;
 ---
 
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>{title}</title>
+<title>{pageTitle}</title>
 <meta name="description" content={description} />
 <meta name="author" content={SITE.name} />
 <!-- Send the full URL to our own pages, origin only to other sites, and
@@ -48,7 +54,7 @@ const imageUrl = new URL(ogImage, SITE.url).href;
 
 <!-- Open Graph -->
 <meta property="og:type" content={ogType} />
-<meta property="og:title" content={title} />
+<meta property="og:title" content={pageTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={imageUrl} />
@@ -59,7 +65,7 @@ const imageUrl = new URL(ogImage, SITE.url).href;
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content={title} />
+<meta name="twitter:title" content={pageTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={imageUrl} />
 

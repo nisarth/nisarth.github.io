@@ -1,6 +1,6 @@
 ---
 title: 'FAQ Schema and People Also Ask: What Still Works'
-description: 'An honest guide to FAQ schema and People Also Ask. Google stopped showing FAQ rich results in May 2026, but clear Q&A content and FAQPage markup still help machines read your answers. Learn how to write, mark up, and test them.'
+description: 'An honest guide to FAQ schema. Google no longer shows FAQ rich results, but clear Q&A content and FAQPage markup still help machines read your answers.'
 heading: 'FAQ Schema and People Also Ask: What Still Works'
 category: 'AEO'
 categorySlug: 'aeo'

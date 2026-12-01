@@ -1,6 +1,6 @@
 ---
 title: 'How to Win Featured Snippets: Paragraph, List, and Table Formats'
-description: 'A plain guide to winning featured snippets in Google. Learn the paragraph, list, and table formats, how to find snippet chances, how AI Overviews now sit above many results, and how to keep a snippet once you win it.'
+description: 'A plain guide to winning featured snippets in Google: paragraph, list, and table formats, finding snippet chances, AI Overviews, and keeping a snippet.'
 heading: 'How to Win Featured Snippets'
 category: 'AEO'
 categorySlug: 'aeo'

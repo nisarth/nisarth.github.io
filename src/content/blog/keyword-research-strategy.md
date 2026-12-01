@@ -1,6 +1,6 @@
 ---
 title: 'Keyword Research: How to Find and Choose the Right Search Terms'
-description: 'A practical keyword research process: find seed terms, dig out long-tail queries, run a competitor gap check, cluster keywords into pages, and pick the right free and paid tools.'
+description: 'A practical keyword research process: find seed terms and long-tail queries, run a competitor gap check, cluster keywords into pages, and pick tools.'
 heading: 'Keyword Research: How to Find and Choose the Right Search Terms'
 category: 'SEO'
 categorySlug: 'seo'

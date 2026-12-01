@@ -1,6 +1,6 @@
 ---
 title: 'llms.txt Explained: What It Does and What It Does Not'
-description: 'An honest guide to llms.txt: what the proposal is, how to write the file, and why it is not a ranking or AI citation factor. Cheap to add, but no major AI search engine has confirmed using it.'
+description: 'An honest guide to llms.txt: what it is, how to write the file, and why it is not a ranking or AI citation factor. No major AI engine has confirmed it.'
 heading: 'llms.txt Explained: What It Does and What It Does Not'
 category: 'GEO'
 categorySlug: 'geo'
@@ -55,6 +55,8 @@ faqs:
 ---
 
 <p class="article-intro">llms.txt is a proposed file, placed at <code>yoursite.com/llms.txt</code>, that gives AI tools a short Markdown summary of your site and links to its most useful pages. It is a proposal from <a href="https://llmstxt.org/">llmstxt.org</a>, not an adopted standard. As of late 2026, neither Google nor OpenAI has confirmed using it for search, and it is not a ranking or AI citation factor. It is cheap to add, so adding one is fine, but it will not get you mentioned by AI tools on its own.</p>
+
+<p>Want one for your own site? The free <a href="/tools/llms-txt-generator.html">llms.txt generator</a> builds the file in your browser in a few minutes.</p>
 
 <p>I first paid attention to llms.txt when I noticed AI tools describing some of my clients accurately and others poorly. The difference was not content quality. It was how easy each site was to read and understand: clear structure and consistent names on one side, heavy JavaScript and scattered information on the other. That led me into <a href="/blog/what-is-geo.html">Generative Engine Optimization (GEO)</a>, and llms.txt became part of the setup I recommend to every client. This post explains what the file is, how to write one, and why it sits near the bottom of the priority list.</p>
 

@@ -1,6 +1,6 @@
 ---
 title: 'SaaS Lead Generation: Strategies That Scale Without Paid Ads'
-description: 'How SaaS companies generate leads without paid ads: search and content-led growth, comparison and use case pages, free tools, product-led signups, integrations, community, referrals, nurture emails, and CAC tracking.'
+description: 'How SaaS companies generate leads without paid ads: content-led growth, comparison pages, free tools, product-led signups, referrals, and nurture emails.'
 heading: 'SaaS Lead Generation: Strategies That Scale Without Paid Ads'
 category: 'SaaS'
 categorySlug: 'ecommerce-saas'

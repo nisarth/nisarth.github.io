@@ -36,17 +36,17 @@ Nisarth Patel is a freelance digital growth specialist based in Ahmedabad, Gujar
 ## Service pages
 
 - AEO Services: Get Cited by AI Answers: https://nisarth.github.io/services/aeo.html
-  AEO services (answer engine optimization) that get your business quoted in featured snippets, voice search, and AI answers. Direct-answer content and FAQ schema that win the answer.
+  AEO services (answer engine optimization) that get your business quoted in featured snippets, voice search, and AI answers, with direct-answer content.
 - AI Automation Services (n8n, Make, Zapier): https://nisarth.github.io/services/ai-automation.html
-  AI automation services that connect your apps so routine work runs on its own. Custom n8n, Make, and Zapier workflows, AI chatbots, and lead pipelines that save hours each week.
+  AI automation services that connect your apps so routine work runs on its own: custom n8n, Make, and Zapier workflows, AI chatbots, and lead pipelines.
 - GEO Services: Get Cited by ChatGPT and AI Search: https://nisarth.github.io/services/geo.html
-  GEO services (generative engine optimization) that get your business mentioned and cited by ChatGPT, Perplexity, Gemini, and Google AI Overviews. Content built for AI retrieval.
+  GEO services (generative engine optimization) that get you cited by ChatGPT, Perplexity, Gemini, and Google AI Overviews, with content built for AI.
 - Local SEO Services: Rank on Google Maps: https://nisarth.github.io/services/local-seo.html
-  Local SEO services that get your business found on Google Maps and in local search. Google Business Profile optimization, local citations, and reviews that bring nearby customers.
+  Local SEO services that get your business found on Google Maps and in local search: Google Business Profile optimization, local citations, and reviews.
 - SEO Services for Businesses: https://nisarth.github.io/services/seo.html
-  SEO services that help your business rank in Google for the searches your buyers actually type. Technical audits, content, and on-page work that drives organic leads.
+  SEO services that help your business rank in Google for the searches your buyers type. Technical audits, content, and on-page work for organic leads.
 - Web Development Services: Fast, SEO-Ready Sites: https://nisarth.github.io/services/web-development.html
-  Web development services for fast, accessible, SEO-ready websites built to pass Core Web Vitals. Clean static builds, strong Core Web Vitals, and structured data search engines can read.
+  Web development services for fast, accessible, SEO-ready websites: static builds that pass Core Web Vitals, with structured data search engines can read.
 
 ## Guides and reference
 
@@ -63,9 +63,9 @@ Nisarth Patel is a freelance digital growth specialist based in Ahmedabad, Gujar
 - SEO Audit Checklist: 49 Checks You Can Tick Off: https://nisarth.github.io/seo-audit-checklist.html
   A free SEO audit checklist with 49 checks across crawling, on-page SEO, speed, structured data, AI answers, and local search. Tick them off and see your score.
 - AEO Checklist: 30 Checks for Answer-Ready Pages: https://nisarth.github.io/aeo-checklist.html
-  A free AEO checklist with 30 checks. See if a page is ready to be shown as a featured snippet, a People Also Ask answer, or a voice reply. Tick them off and see your score.
+  A free AEO checklist with 30 checks. See if a page is ready to be a featured snippet, a People Also Ask answer, or a voice reply, and get a score.
 - GEO Checklist: 30 Checks for AI Visibility: https://nisarth.github.io/geo-checklist.html
-  A free GEO checklist with 30 checks. See if AI tools like ChatGPT, Perplexity, and Google AI Overviews can find, read, and cite your business. Tick them off and see your score.
+  A free GEO checklist with 30 checks. See if ChatGPT, Perplexity, and Google AI Overviews can find, read, and cite your business, and get a score.
 
 ## Articles
 

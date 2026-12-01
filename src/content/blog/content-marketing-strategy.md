@@ -1,6 +1,6 @@
 ---
 title: 'Content Marketing Strategy for SEO: Building a System That Compounds'
-description: 'How to plan content that earns search traffic and citations: buyer research, topic clusters, a steady calendar, content types that rank and get cited, updating old posts, and measurement.'
+description: 'How to plan content that earns search traffic and citations: buyer research, topic clusters, a steady calendar, updating old posts, and measurement.'
 heading: 'Content Marketing Strategy for SEO: Building a System That Compounds'
 category: 'SEO'
 categorySlug: 'seo'

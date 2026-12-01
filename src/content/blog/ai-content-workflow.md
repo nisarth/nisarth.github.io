@@ -1,6 +1,6 @@
 ---
 title: 'Building an AI Content Workflow: From Ideation to Publishing'
-description: 'A step-by-step AI content workflow for research, outlines, drafts, editing, SEO, images, and distribution, with human review and fact checking built in and aligned with Google''s guidance.'
+description: 'A step-by-step AI content workflow for research, outlines, drafts, editing, SEO, images, and distribution, with human review and fact checking built in.'
 heading: 'Building an AI Content Workflow: From Ideation to Publishing'
 category: 'AI Automation'
 categorySlug: 'ai-automation'

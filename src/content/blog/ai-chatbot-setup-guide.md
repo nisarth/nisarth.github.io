@@ -1,6 +1,6 @@
 ---
 title: 'How to Set Up an AI Chatbot for Your Business Website'
-description: 'A practical guide to setting up an AI chatbot on your business website: scope, knowledge source, human handoff, privacy and data handling, testing, and measuring results.'
+description: 'How to set up an AI chatbot on your business website: scope, knowledge source, human handoff, privacy and data handling, testing, and measuring results.'
 heading: 'How to Set Up an AI Chatbot for Your Business Website'
 category: 'AI Automation'
 categorySlug: 'ai-automation'
