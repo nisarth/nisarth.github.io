@@ -90,7 +90,7 @@ https://nisarth.github.io/blog/category/ai-automation.html
 - CRM Automation: Workflows That Save Hours Every Week: https://nisarth.github.io/blog/crm-automation-workflows.html
 - How to Set Up an AI Chatbot for Your Business Website: https://nisarth.github.io/blog/ai-chatbot-setup-guide.html
 - Make.com Automation: Visual Workflows for Non-Technical Teams: https://nisarth.github.io/blog/make-com-automation-guide.html
-- n8n vs Zapier: Which Automation Tool Is Right for Your Business: https://nisarth.github.io/blog/n8n-vs-zapier.html
+- n8n vs Make vs Zapier: Which Automation Tool Fits Your Business: https://nisarth.github.io/blog/n8n-vs-zapier.html
 - n8n Automation: The Complete Guide for Business Workflows: https://nisarth.github.io/blog/n8n-automation-guide.html
 
 ### E-commerce & SaaS Articles - SEO, Conversions & Growth
@@ -126,7 +126,7 @@ https://nisarth.github.io/blog/category/seo.html
 
 - 15 SEO Mistakes Businesses Make and How to Fix Each One: https://nisarth.github.io/blog/seo-mistakes-businesses-make.html
 - Content Marketing Strategy: Building a System That Compounds: https://nisarth.github.io/blog/content-marketing-strategy.html
-- Core Web Vitals Explained: What They Are and How to Fix Them: https://nisarth.github.io/blog/core-web-vitals-guide.html
+- Core Web Vitals and Page Speed: What They Measure and How to Fix Them: https://nisarth.github.io/blog/core-web-vitals-guide.html
 - Image SEO: How to Optimize Visual Content for Search Engines: https://nisarth.github.io/blog/image-seo-optimization.html
 - Link Building Strategies That Actually Work in 2026: https://nisarth.github.io/blog/link-building-strategies.html
 - Measuring SEO ROI: Metrics That Actually Matter to Your Business: https://nisarth.github.io/blog/seo-roi-measurement.html
@@ -142,7 +142,6 @@ https://nisarth.github.io/blog/category/seo.html
 https://nisarth.github.io/blog/category/web-development.html
 
 - Landing Page Design for Conversions: Principles That Work: https://nisarth.github.io/blog/landing-page-conversion.html
-- Mobile-First Web Design: Building for the 70% on Phones: https://nisarth.github.io/blog/mobile-first-web-design.html
+- Mobile-First Web Design: Building for Phone Visitors First: https://nisarth.github.io/blog/mobile-first-web-design.html
 - Web Accessibility: Building Sites That Work for Everyone: https://nisarth.github.io/blog/web-accessibility-guide.html
 - Why Static Sites Win: Performance, Security, and SEO Benefits: https://nisarth.github.io/blog/static-site-performance.html
-- Website Speed Optimization: A Guide to Sub-2-Second Load Times: https://nisarth.github.io/blog/website-speed-optimization.html

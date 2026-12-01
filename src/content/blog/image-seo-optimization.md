@@ -13,7 +13,6 @@ displayDate: 'April 10, 2026'
 related:
   - 'core-web-vitals-guide'
   - 'on-page-seo-guide'
-  - 'website-speed-optimization'
 speakable:
   - '.article-intro'
 toc:

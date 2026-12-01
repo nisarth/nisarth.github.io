@@ -14,7 +14,7 @@ noindex: true
 related:
   - 'static-site-performance'
   - 'mobile-first-web-design'
-  - 'website-speed-optimization'
+  - 'core-web-vitals-guide'
 speakable:
   - '.article-intro'
 toc:
@@ -155,7 +155,7 @@ faqs:
 
 <p><strong>First visit vs repeat visit performance.</strong> On the first visit, a PWA performs similarly to any well-optimized website. The service worker installs and caches resources, but the user does not benefit from caching until subsequent visits. It is on the second visit and beyond that the magic happens. Repeat visits load dramatically faster because the service worker serves cached resources immediately, bypassing the network entirely for static assets. I have measured repeat visit load times dropping from three seconds to under five hundred milliseconds across multiple projects. This near-instant loading fundamentally changes how users perceive and interact with your site.</p>
 
-<p><strong>Core Web Vitals impact.</strong> PWAs directly improve Core Web Vitals scores. Largest Contentful Paint improves because cached images and CSS load instantly. Interaction to Next Paint improves because cached JavaScript bundles parse faster and the app shell is immediately available. Cumulative Layout Shift improves because the entire UI structure is cached and renders predictably. For a <a href="/blog/website-speed-optimization.html">client site where speed was critical</a>, implementing PWA caching alongside standard optimization techniques brought their LCP from 3.8 seconds to 0.9 seconds on repeat visits and improved their overall Core Web Vitals pass rate from fifty-two percent to ninety-one percent.</p>
+<p><strong>Core Web Vitals impact.</strong> PWAs directly improve Core Web Vitals scores. Largest Contentful Paint improves because cached images and CSS load instantly. Interaction to Next Paint improves because cached JavaScript bundles parse faster and the app shell is immediately available. Cumulative Layout Shift improves because the entire UI structure is cached and renders predictably. For a <a href="/blog/core-web-vitals-guide.html">client site where speed was critical</a>, implementing PWA caching alongside standard optimization techniques brought their LCP from 3.8 seconds to 0.9 seconds on repeat visits and improved their overall Core Web Vitals pass rate from fifty-two percent to ninety-one percent.</p>
 
 <p><strong>Data usage reduction.</strong> Because service workers cache resources locally, repeat visits consume significantly less data. I have measured data usage reductions of sixty to eighty percent for repeat visitors. This matters enormously in markets like India where users are often on prepaid data plans with limited allowances. Reducing data consumption is not just a technical metric: it directly affects whether users are willing to visit your site regularly. If every visit costs them noticeable data, they will visit less often.</p>
 
@@ -203,7 +203,7 @@ faqs:
 
 <p><strong>Requesting notification permissions too early.</strong> Nothing kills user trust faster than a notification permission request before the user has even seen your content. I have audited PWAs where the notification prompt appeared within three seconds of the first page load, and the permission denial rate was over ninety percent. Once a user denies notification permission, you cannot ask again: the browser blocks subsequent requests. Wait for meaningful engagement before asking, and always explain the value first.</p>
 
-<p><strong>Neglecting the first visit experience.</strong> Since PWA benefits primarily kick in on repeat visits, some developers neglect optimizing the first visit. But the first visit is what determines whether there will be a repeat visit. Apply all standard <a href="/blog/website-speed-optimization.html">web performance optimization techniques</a> to ensure the first visit is fast and compelling enough that users return.</p>
+<p><strong>Neglecting the first visit experience.</strong> Since PWA benefits primarily kick in on repeat visits, some developers neglect optimizing the first visit. But the first visit is what determines whether there will be a repeat visit. Apply all standard <a href="/blog/core-web-vitals-guide.html">web performance optimization techniques</a> to ensure the first visit is fast and compelling enough that users return.</p>
 
 <p><strong>Forgetting about analytics.</strong> Service workers can interfere with analytics tracking if you are not careful. Make sure your analytics script is not aggressively cached, and consider implementing analytics that work offline by queuing events in IndexedDB and sending them when connectivity is restored. Without proper analytics, you are flying blind about how your PWA is actually being used.</p>
 

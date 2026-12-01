@@ -10,6 +10,8 @@ readingTime: '13 min read'
 excerpt: 'Actionable techniques for image optimization, code splitting, CDN configuration, and caching strategies that deliver sub-2-second page loads.'
 emoji: '🏎'
 displayDate: 'March 15, 2026'
+noindex: true
+supersededBy: 'core-web-vitals-guide'
 related:
   - 'core-web-vitals-guide'
   - 'static-site-performance'
