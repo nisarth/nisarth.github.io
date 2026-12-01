@@ -244,7 +244,7 @@ export const hubs: Hub[] = [
           'A generative engine is an AI tool that writes an answer instead of listing links. ChatGPT, Perplexity, Gemini, and Google AI Overviews are the main ones. GEO is the work of being named or linked in those answers.',
           'It overlaps with SEO and AEO but is not the same. SEO earns a place in a list. AEO earns the answer box in a search engine. GEO earns a mention inside an answer the AI writes in its own words.',
         ],
-        posts: ['what-is-geo', 'geo-strategy-guide'],
+        posts: ['what-is-geo'],
       },
       {
         id: 'sources',

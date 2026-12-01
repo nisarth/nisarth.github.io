@@ -1,198 +1,210 @@
 ---
-title: 'Google AI Overviews: How to Get Your Content Featured'
-description: 'Learn how Google selects sources for AI Overviews, what content requirements matter, how E-E-A-T signals influence selection, and practical strategies to get your pages featured.'
-heading: 'Google AI Overviews: How to Get Your Content Featured'
+title: 'Google AI Overviews and AI Mode: How to Get Your Content Cited'
+description: 'How Google picks sources for AI Overviews and AI Mode, what content gets cited, what structured data does and does not do, and how to track results in Search Console.'
+heading: 'Google AI Overviews and AI Mode: How to Get Your Content Cited'
 category: 'GEO'
 categorySlug: 'geo'
 published: 2026-04-10
-modified: 2026-04-12
-readingTime: '14 min read'
-excerpt: 'Understand how Google selects sources for AI Overviews and apply content formatting strategies that increase your chances of being featured.'
+modified: 2026-12-01
+readingTime: '12 min read'
+excerpt: 'How Google picks sources for AI Overviews and AI Mode, and the content and formatting habits that give your pages a better chance of being cited.'
 emoji: '✨'
 displayDate: 'April 10, 2026'
 related:
   - 'what-is-geo'
   - 'schema-markup-guide'
-  - 'geo-strategy-guide'
+  - 'featured-snippets-guide'
 speakable:
   - '.article-intro'
 toc:
   - id: 'what-ai-overviews-are'
-    text: 'What Google AI Overviews Actually Are'
+    text: 'What Are Google AI Overviews and AI Mode?'
+  - id: 'how-ai-mode-works'
+    text: 'How Is AI Mode Different From AI Overviews?'
   - id: 'how-google-selects-sources'
-    text: 'How Google Selects Sources for AI Overviews'
+    text: 'How Does Google Choose Sources?'
   - id: 'content-requirements-for-ai-overviews'
-    text: 'Content Requirements That Drive AI Overview Inclusion'
+    text: 'What Kind of Content Gets Cited?'
   - id: 'eeat-signals-for-ai-overviews'
-    text: 'E-E-A-T Signals and Their Role in AI Overview Selection'
+    text: 'Does E-E-A-T Matter for AI Overviews?'
   - id: 'structured-data-role'
-    text: 'The Role of Structured Data in AI Overview Selection'
+    text: 'Does Structured Data Help?'
   - id: 'topics-that-trigger-ai-overviews'
-    text: 'Topics and Query Types That Trigger AI Overviews'
+    text: 'Which Searches Show AI Overviews?'
   - id: 'content-formatting-best-practices'
-    text: 'Content Formatting Best Practices for AI Overviews'
+    text: 'How Should You Format Your Content?'
   - id: 'monitoring-aio-appearances'
-    text: 'Monitoring Your AI Overview Appearances'
+    text: 'How Do You Track AI Overview Appearances?'
   - id: 'measuring-impact-on-traffic'
-    text: 'Measuring the Impact of AI Overviews on Your Traffic'
+    text: 'How Do AI Overviews Affect Your Traffic?'
   - id: 'advanced-optimisation-strategies'
-    text: 'Advanced Optimization Strategies'
+    text: 'What Else Improves Your Chances?'
   - id: 'frequently-asked-questions'
     text: 'Frequently Asked Questions'
 faqs:
-  - q: 'What percentage of Google searches trigger AI Overviews?'
-    a: 'As of early 2026, Google AI Overviews appear for approximately 25 to 35 percent of informational queries in markets where the feature has fully launched. The percentage varies significantly by query type - educational and how-to queries trigger AI Overviews at higher rates (40 to 50 percent), while navigational and transactional queries trigger them far less frequently. Google continues to expand the feature, so these percentages are increasing steadily. YMYL topics like health and finance see AI Overviews less frequently due to the higher accuracy standards Google applies.'
+  - q: 'How often do Google searches show an AI Overview?'
+    a: 'It depends on the query. AI Overviews show up most often for informational, how-to, and comparison searches, where a summary of several sources helps. They show up less often for navigational searches (a brand or website name), simple lookups that a Knowledge Panel already answers, and some sensitive health, finance, and legal topics. Google keeps changing where the feature appears, so check your own target queries instead of relying on one industry-wide percentage.'
   - q: 'Do AI Overviews reduce organic traffic to websites?'
-    a: 'The impact on traffic depends heavily on the query type and your position in results. For simple factual queries where the AI Overview provides a complete answer, click-through rates to websites have decreased by 15 to 30 percent based on early data. However, for complex queries where the AI Overview serves as a starting point for deeper research, sites cited in the overview often see increased click-through rates compared to standard organic results. The key is being cited as a source within the AI Overview rather than having your content summarized without attribution, which is why optimization matters.'
+    a: 'Often, yes, for the queries where they appear. A Pew Research Center study of US browsing data found that people who saw an AI summary clicked a traditional result in 8 percent of visits, compared with 15 percent when no summary appeared. The effect is strongest on simple factual questions. Being one of the cited sources inside the overview gives you a better chance of the clicks that remain, which is why it is worth optimizing for.'
   - q: 'Can I opt out of Google AI Overviews?'
-    a: 'Currently, there is no specific meta tag or robots directive to opt out of AI Overviews specifically while remaining in standard Google search results. The nosnippet meta tag prevents your content from appearing in featured snippets and AI Overviews, but it also removes your snippet from standard search results, which significantly hurts click-through rates. Google has indicated they are considering more granular controls, but as of April 2026, the only options are the broad nosnippet tag or the max-snippet directive to limit snippet length, which may reduce AI Overview inclusion.'
-  - q: 'Does ranking position 1 guarantee inclusion in AI Overviews?'
-    a: 'No, ranking first in standard organic results does not guarantee inclusion in AI Overviews. Google''s AI Overview sources often pull from multiple pages across different ranking positions, and sometimes includes sources that rank on page two or even page three of standard results. Research from multiple SEO platforms shows that approximately 60 percent of AI Overview citations come from pages ranking in positions 1 through 5, but 40 percent come from lower-ranking pages. Content quality, relevance to the specific question, and E-E-A-T signals play a larger role than ranking position alone.'
-  - q: 'How do I track my AI Overview appearances in Google Search Console?'
-    a: 'In Google Search Console, navigate to the Performance report and click on Search Appearance. Look for the AI Overview filter, which shows impressions and clicks specifically from AI Overview results. You can combine this with query, page, country, and device filters to understand which content is appearing in AI Overviews and for which queries. Note that this data has a processing delay of roughly 48 to 72 hours. For more granular tracking, I use third-party tools like Semrush or Ahrefs that track AI Overview appearances for specific target keywords daily.'
+    a: 'There is no separate switch for AI Overviews alone. Google says you can limit what appears in Search, including AI features, with the nosnippet, data-nosnippet, max-snippet, and noindex controls. The trade-off is that nosnippet and a short max-snippet also limit your normal search snippets, which can lower clicks. data-nosnippet is the most precise option because it hides only the parts of a page you mark.'
+  - q: 'Does ranking first guarantee a place in AI Overviews?'
+    a: 'No. Google often cites several pages, and the cited pages are not always the top organic results. Pages that answer the exact question clearly, show real experience, and are easy to quote have a better chance. Ranking well still helps, because AI Overviews are built on top of Google''s normal search systems.'
+  - q: 'How do I track AI Overview appearances in Google Search Console?'
+    a: 'Google includes AI Overviews and AI Mode traffic in the normal Performance report under the Web search type. There is no separate AI Overview filter, so you cannot split those clicks out directly. Track your priority queries by hand or with a rank tracker that records AI Overview citations (Semrush and Ahrefs both do), then compare that list with query-level impressions and clicks in Search Console.'
 ---
 
-<p class="article-intro">Google AI Overviews, the AI-generated summaries that appear at the top of search results for an increasing number of queries, have fundamentally changed what it means to rank on Google. Being in the top three organic results used to be the goal. Now, the real prize is being cited as a source in the AI Overview that sits above everything else. I have spent the past year analyzing which content earns AI Overview citations, running experiments across client sites, and tracking the patterns that predict inclusion. This guide distils everything I have learned into an actionable strategy for getting your content featured.</p>
+<p class="article-intro">To get your content into Google AI Overviews and AI Mode, you do not need special code or files. Google says a page only has to be indexed and eligible to show a snippet in normal Search. After that, the pages that get cited are the ones that answer the question directly, show real experience, and are easy to quote. I have spent the past year studying which content earns AI Overview citations, running tests on client sites and tracking the patterns. This guide sets out what I have learned and what Google itself says.</p>
 
-<p>Let me frame the opportunity clearly. When an AI Overview appears, it occupies a massive portion of screen real estate, often pushing standard organic results below the fold on mobile. Research from multiple SEO platforms estimates that AI Overviews receive 35 to 45 percent of all clicks on the search results page when they appear. If your content is cited as a source within that overview, you are capturing attention that previously went to the number one organic result. If you are not cited, you are competing for a shrinking share of remaining clicks. This is not a theoretical future concern: it is happening right now for roughly a third of informational queries.</p>
+<p>When an AI Overview appears, it sits above the normal results and often pushes them below the fold on mobile. If your page is cited inside it, you are visible at the top of the page. If not, you compete for fewer clicks further down. This article covers Google's AI features only. For other AI platforms such as ChatGPT and Perplexity, see my guide to <a href="/blog/what-is-geo.html">generative engine optimization (GEO)</a> and the wider <a href="/guides/geo.html">GEO guide</a>.</p>
 
-<p>I should note that AI Overviews and <a href="/blog/what-is-geo.html">broader GEO strategy</a> are related but distinct topics. This article focuses specifically on Google's AI Overviews feature. For the complete picture of optimizing for all AI search platforms, see my <a href="/blog/geo-strategy-guide.html">comprehensive GEO strategy guide</a>.</p>
+<h2 id="what-ai-overviews-are">What Are Google AI Overviews and AI Mode?</h2>
 
-<h2 id="what-ai-overviews-are">What Google AI Overviews Actually Are</h2>
+<p>Google AI Overviews are AI-written summaries that appear at the top of some search results. They were called Search Generative Experience (SGE) while in testing. Each overview combines information from several web pages into one answer and shows links to the pages it used.</p>
 
-<p>Google AI Overviews (formerly called Search Generative Experience or SGE during the experimental phase) are AI-generated summaries that appear at the top of Google search results for qualifying queries. They synthesize information from multiple web sources into a cohesive answer, with expandable citations showing which pages the information was drawn from.</p>
+<p>A featured snippet quotes one passage from one page. An AI Overview mixes several sources: a definition from one page, a figure from another, a tip from a third. Each source appears as a link.</p>
 
-<p>What makes AI Overviews different from featured snippets is the synthesis. A featured snippet pulls a specific passage from a single source. An AI Overview combines information from multiple sources, adds context, and presents a more comprehensive answer. It might draw a definition from one source, supporting statistics from another, and a practical recommendation from a third. The sources are cited as clickable links, typically showing three to six sources per overview.</p>
+<p>AI Mode is a separate, chat-style search mode. You can ask longer questions and follow-up questions, and it answers in a fuller conversation with links to sources.</p>
 
-<p>Google generates AI Overviews using a combination of its Gemini model and its existing search index. This is important because it means traditional search signals (backlinks, content quality, E-E-A-T, topical authority) still matter significantly. The AI model does not independently evaluate content from scratch. It works with the ranked results that Google's existing algorithms have already identified as relevant and trustworthy. Think of it as a layer on top of traditional search rather than a replacement for it.</p>
+<p>Both features run on Google's Gemini models and use Google's existing search index. This matters: they are a layer on top of normal Search, not a replacement. The usual basics (crawlable pages, helpful content, links, and trust) still decide which pages Google even considers.</p>
 
-<p>The implementation has evolved considerably since the initial launch. Early versions were prone to errors and hallucinations. Google has since tightened the quality controls, added more explicit source citations, and expanded the feature across more query types and markets. As of early 2026, AI Overviews are live in over 100 countries and appear for a wide range of informational, educational, and comparison queries.</p>
+<h2 id="how-ai-mode-works">How Is AI Mode Different From AI Overviews?</h2>
 
-<h2 id="how-google-selects-sources">How Google Selects Sources for AI Overviews</h2>
+<p>The main difference is how AI Mode searches. Google describes a technique called <strong>query fan-out</strong>: instead of running one search, it runs many related searches across subtopics and data sources, then builds one answer from the results (see <a href="https://developers.google.com/search/docs/appearance/ai-features">Google's guide to AI features</a>). AI Overviews can use the same technique.</p>
 
-<p>Understanding Google's source selection process is the foundation for any AI Overview optimization strategy. Based on my analysis of thousands of AI Overview results across different niches, here are the patterns I have identified.</p>
+<p>Here is a neutral example. Someone asks AI Mode, "What should a small bakery look for in a point-of-sale system?" Google may search separately for card fees, inventory tracking, offline mode, hardware cost, and staff logins. A page that answers one of those subtopics clearly can be cited, even if it would never rank for the full question.</p>
 
-<p><strong>Existing ranking signals are the starting point.</strong> Google primarily selects sources from its existing organic search results. Pages that rank on page one for a query are far more likely to be cited in the AI Overview for that query. However, this is not absolute: I have documented cases where pages ranking on page two or three are cited while page one results are not. The AI model appears to evaluate content relevance to the specific question more granularly than position alone.</p>
+<p>What this means for you:</p>
 
-<p><strong>Content comprehensiveness matters.</strong> Pages that thoroughly cover a topic are preferred over pages that briefly mention it. If a user asks "How do I improve my website speed?", Google's AI will favor a comprehensive speed optimization guide over a blog post that casually mentions page speed as one of twenty SEO tips. Depth on the specific topic is more important than breadth across related topics. My <a href="/blog/website-speed-optimization.html">website speed optimization guide</a> earned AI Overview citations within weeks of publication because it comprehensively covers the topic in a way that thin overview articles cannot match.</p>
+<ul>
+<li>Cover the subtopics of your main subject, not just the headline question.</li>
+<li>Give each subtopic its own clear heading and a direct answer under it.</li>
+<li>Keep pages focused so Google can tell which subtopic each section answers.</li>
+</ul>
 
-<p><strong>Structured, extractable content wins.</strong> Content that is well-structured with clear headings, lists, tables, and concise paragraph openings is easier for the AI model to extract and synthesize. I have tracked content reformatting exercises where restructuring existing content with better headings and clearer section openings led to new AI Overview citations without any other changes. The AI model needs to extract specific information from your page, and clear structure makes that extraction reliable.</p>
+<p>Google also says AI features can show a wider range of supporting links than a classic results page. That gives smaller, focused sites a real chance.</p>
 
-<p><strong>Multiple sources are always used.</strong> AI Overviews typically cite three to six sources. This means Google is looking for complementary perspectives, not just a single best source. If your content provides a unique angle, specific data point, or practical example that other sources lack, it can be cited alongside more authoritative sources for the complementary value it provides. This is good news for smaller sites: you do not need to be the most authoritative source overall, just the best source for a specific piece of information within the overview.</p>
+<h2 id="how-google-selects-sources">How Does Google Choose Sources?</h2>
 
-<p><strong>Freshness is a factor.</strong> For queries where information changes over time (tool recommendations, statistics, best practices), recently updated content is preferred. I have seen AI Overviews switch from citing an older, more authoritative source to citing a newer, less authoritative source when the newer source has more current information. This makes content maintenance a competitive advantage. Regular updates with current data, tools, and examples signal that your content reflects the current state of the topic.</p>
+<p>Google does not publish a full list of selection rules. Based on my analysis of thousands of AI Overview results across different niches, these are the patterns I see most.</p>
 
-<h2 id="content-requirements-for-ai-overviews">Content Requirements That Drive AI Overview Inclusion</h2>
+<p><strong>Normal ranking comes first.</strong> Pages that rank on page one are much more likely to be cited. It is not absolute: I have documented cases where pages on page two or three were cited while page one results were not. Google seems to judge how well a passage answers the exact question, not only the page's position.</p>
 
-<p>Based on my analysis of which content earns AI Overview citations and which does not, here are the specific content characteristics that matter most.</p>
+<p><strong>Depth on the specific topic helps.</strong> If someone asks "How do I improve my website speed?", a full guide on speed beats a list of twenty SEO tips that mentions speed once. My <a href="/blog/website-speed-optimization.html">website speed optimization guide</a> earned AI Overview citations within weeks of publication because it covers the topic in depth.</p>
 
-<p><strong>Direct answers to specific questions.</strong> The single most important content characteristic is providing clear, direct answers to the questions users are asking. AI Overviews are fundamentally answer-generation systems. Your content needs to provide the answer early and clearly, then support it with detail. If someone searches "What is the best image format for web?", the ideal content structure starts with a direct answer ("WebP is the best general-purpose image format for web use in 2026, offering 25-35 percent smaller file sizes than JPEG at equivalent quality") and then explains why, when to use alternatives, and how to implement it.</p>
+<p><strong>Clear structure is easier to quote.</strong> Clear headings, lists, tables, and short opening sentences make it easy for Google to pull out a passage. I have tracked reformatting projects where restructuring existing content with better headings and clearer section openings led to new AI Overview citations without any other changes.</p>
 
-<p><strong>Original data, statistics, and research.</strong> Content that includes original data (survey results, case study outcomes, benchmark comparisons, market statistics) gets cited at disproportionately higher rates. When I analyzed a sample of 500 AI Overview results in the SEO niche, 72 percent of cited sources contained at least one original statistic or data point. AI models need concrete information to synthesize useful answers, and original data provides exactly that. If you can run a study, survey your customers, or compile unique benchmark data, that content becomes citation-worthy in ways that generic overview content never will.</p>
+<p><strong>Several sources are used.</strong> Google is looking for pieces that fit together, not one perfect page. If your page has a unique angle, a specific figure, or a practical example the others lack, it can be cited next to bigger sites. You do not need to be the biggest source overall, only the best source for one part of the answer.</p>
 
-<p><strong>Expert perspective and experience.</strong> Content that demonstrates genuine expertise and first-hand experience is preferred over content that merely aggregates information from other sources. This aligns with Google's E-E-A-T guidelines, which I will cover in detail in the next section. When I write about SEO audits, I include specific examples from my client work: real problems I found, real solutions I implemented, real results I measured. This first-hand experience makes the content uniquely valuable compared to someone summarizing what others have written.</p>
+<p><strong>Fresh content wins on changing topics.</strong> For topics that change (tools, prices, best practices), current pages tend to be preferred. I have seen AI Overviews switch from an older, more authoritative source to a newer, smaller one because the newer page was more current.</p>
 
-<p><strong>Practical, actionable steps.</strong> How-to queries are among the most common triggers for AI Overviews, and the content that earns citations for these queries almost always includes specific, numbered steps. Vague advice like "improve your content quality" gets overlooked. Specific guidance like "Use Screaming Frog to crawl your site, export the H1 tag report, and identify pages with missing or duplicate H1 tags" gets cited because the AI model can extract and present it as a concrete action item.</p>
+<h2 id="content-requirements-for-ai-overviews">What Kind of Content Gets Cited?</h2>
 
-<p><strong>Balanced, multi-perspective coverage.</strong> For comparison and evaluation queries ("best CRM for small business," "WordPress vs Shopify"), content that covers multiple options fairly and provides clear recommendations with reasoning earns citations more frequently than content that is obviously biased toward one option. AI Overviews synthesize balanced answers, so they preferentially source from balanced content. This is particularly relevant for businesses creating content about their own products versus competitors: overly promotional content gets skipped.</p>
+<p><strong>Direct answers.</strong> Answer the question early and plainly, then explain. If someone searches "What is the best image format for the web?", a strong page opens with a clear answer, for example: "WebP is a good default for most web images. Google reports that lossy WebP files are 25 to 34 percent smaller than comparable JPEG files (<a href="https://developers.google.com/speed/webp">Google WebP docs</a>)." Then it explains when to use other formats and how to switch.</p>
 
-<h2 id="eeat-signals-for-ai-overviews">E-E-A-T Signals and Their Role in AI Overview Selection</h2>
+<p><strong>Original data.</strong> Survey results, case study outcomes, and your own benchmarks give Google something specific to cite. When I analyzed a sample of 500 AI Overview results in the SEO niche, 72 percent of cited sources contained at least one original statistic or data point. If you can survey your customers or publish your own benchmarks, do it.</p>
 
-<p>Google's E-E-A-T framework (Experience, Expertise, Authoritativeness, and Trustworthiness) has always influenced rankings, but its impact on AI Overview source selection is even more pronounced. AI Overviews appear at the very top of search results and carry an implicit endorsement from Google, so the quality bar for sources is higher.</p>
+<p><strong>First-hand experience.</strong> Content that shows you have done the work stands out from content that only repeats other sources. When I write about SEO audits, I include examples from my client work: real problems I found, the fixes I made, and the results I measured.</p>
 
-<p><strong>Experience signals.</strong> Content that demonstrates first-hand experience with the topic is favoured. This includes specific examples from personal or professional experience, original photographs, case studies with real outcomes, and practical advice that could only come from someone who has actually done the thing they are writing about. I consistently include specific client examples (anonymized where necessary) and personal process details in my content. This first-hand experience is something AI cannot fabricate and something generic content writers cannot replicate, which makes it a durable competitive advantage for earning AI Overview citations.</p>
+<p><strong>Specific steps.</strong> How-to searches often trigger AI Overviews, and the cited pages usually give concrete steps. "Improve your content quality" is too vague to cite. "Crawl your site with Screaming Frog, export the H1 report, and fix pages with missing or duplicate H1 tags" is easy to quote as an action.</p>
 
-<p><strong>Expertise signals.</strong> Author credentials, qualifications, and demonstrated knowledge matter. Implement Person schema for content authors with their credentials, professional profiles, and published work. Create comprehensive author bio pages that establish topical expertise. Link to the author's LinkedIn profile, industry publications, and speaking engagements. When Google's systems evaluate whether to cite your content in an AI Overview about SEO, they consider whether the author has demonstrated SEO expertise through their broader web presence.</p>
+<p><strong>Fair comparisons.</strong> For "best CRM for a small business" or "WordPress vs Shopify", pages that cover several options fairly and explain their recommendation get cited more than one-sided sales pages. If you write about your own product against competitors, keep it balanced.</p>
 
-<p><strong>Authoritativeness signals.</strong> Domain authority, topical authority, and brand recognition all contribute. Sites that are recognized authorities in their niche are cited more frequently. This is built through consistent publishing on a specific topic, earning backlinks from relevant sources, being mentioned on authoritative industry sites, and maintaining a comprehensive coverage of your topic area. A site with 50 well-written articles about <a href="/blog/keyword-research-strategy.html">SEO and digital marketing</a> has more topical authority for SEO queries than a site with three SEO articles among 200 articles about random topics.</p>
+<h2 id="eeat-signals-for-ai-overviews">Does E-E-A-T Matter for AI Overviews?</h2>
 
-<p><strong>Trustworthiness signals.</strong> Technical trust signals include HTTPS, clear contact information, privacy policies, and editorial standards. Content trust signals include proper attribution of claims, linking to sources, transparency about limitations, and appropriate disclaimers for health, financial, or legal content. I ensure every client site has complete contact information, a clear about page, author bios on every article, and links to supporting sources for factual claims. These signals may seem basic, but they collectively influence whether Google's systems consider your content trustworthy enough to cite in an AI Overview.</p>
+<p>Yes, in the same way it matters for normal Search. E-E-A-T stands for Experience, Expertise, Authoritativeness, and Trustworthiness. It comes from Google's quality rater guidelines and describes what Google's systems try to reward. It is not a single score you can measure.</p>
 
-<h2 id="structured-data-role">The Role of Structured Data in AI Overview Selection</h2>
+<p><strong>Experience.</strong> Show that you have done the thing you write about: specific examples, your own photos, case studies with real outcomes. I include specific client examples (anonymized where needed) and details of my own process in my content. This is hard for generic content to copy.</p>
 
-<p><a href="/blog/schema-markup-guide.html">Structured data</a> helps Google's AI systems understand the content, context, and authority of your pages. While structured data alone does not guarantee AI Overview inclusion, it provides machine-readable signals that improve your chances.</p>
+<p><strong>Expertise.</strong> Name the author, add a short bio, and link to an author page that shows their background and other work. Person structured data can help Google connect the author to their profiles, but it does not prove expertise on its own. The work and reputation behind the name matter more.</p>
 
-<p><strong>Article schema with author details.</strong> Every content page should have Article schema that includes headline, description, datePublished, dateModified, and a fully detailed author object with name, URL, and sameAs links. The dateModified property is particularly important because it signals content freshness: a factor that directly influences AI Overview source selection for time-sensitive topics.</p>
+<p><strong>Authority.</strong> Publish consistently on one subject, earn links and mentions from relevant sites, and cover your topic fully. A site with 50 solid articles on <a href="/blog/keyword-research-strategy.html">SEO and digital marketing</a> looks more focused on SEO than a site with three SEO posts among 200 on random topics.</p>
 
-<p><strong>FAQPage schema.</strong> Pages with FAQ schema are particularly well-suited for AI Overview citation because they structure information in question-answer pairs that align directly with how AI Overviews present information. When I add FAQ sections with proper schema to client content, I frequently see those specific Q&A pairs reflected in AI Overviews. The schema makes it easy for Google's AI to extract and attribute specific answers to your page.</p>
+<p><strong>Trust.</strong> Use HTTPS, show clear contact details and a privacy policy, link to sources for factual claims, and add disclaimers on health, money, or legal topics. I make sure every client site has full contact information, a clear about page, author bios on every article, and links to sources for factual claims.</p>
 
-<p><strong>HowTo schema.</strong> For instructional content, HowTo schema structures your step-by-step process in a way that Google's AI can directly parse and present. This is particularly effective for queries that ask "how to" do something. The schema defines each step with a name, description, and optional images, creating a clean data structure that maps perfectly to the AI Overview format for procedural queries.</p>
+<h2 id="structured-data-role">Does Structured Data Help?</h2>
 
-<p><strong>Organization and Person schema.</strong> These entity schemas help Google connect your content to recognized entities, which strengthens the E-E-A-T signals that influence AI Overview selection. Organization schema should include sameAs links to all official profiles, and Person schema for authors should link to their professional presence across the web. This entity-level structured data feeds into the <a href="/blog/entity-seo-knowledge-graph.html">Knowledge Graph</a>, which AI Overviews use as a trust layer when evaluating sources.</p>
+<p>Google is clear on this: there is no special <a href="/blog/schema-markup-guide.html">structured data</a> you need to add for AI Overviews or AI Mode. Its only advice is to make sure your structured data matches the visible text on the page. Structured data still helps Google understand who wrote a page, what it is about, and when it changed, so it is worth doing well. Just do not expect it to get you cited by itself.</p>
 
-<p><strong>Speakable schema.</strong> Speakable schema identifies which sections of your content are most suitable for direct quotation by AI systems. While primarily designed for voice search, this schema is increasingly relevant for AI Overviews because it explicitly tells Google which sections contain the most concise, quotable information. I mark the introduction and key takeaway sections of every article as speakable.</p>
+<p><strong>Article markup with author details.</strong> Include the headline, datePublished, dateModified, and an author with name, URL, and sameAs links. Keep dateModified honest: change it only when the content really changes.</p>
 
-<h2 id="topics-that-trigger-ai-overviews">Topics and Query Types That Trigger AI Overviews</h2>
+<p><strong>FAQPage markup.</strong> Since 2023, Google shows FAQ rich results only for well-known government and health sites (<a href="https://developers.google.com/search/blog/2023/08/howto-faq-changes">Google's announcement</a>). The markup is harmless, and the question-and-answer format on the page is still useful because it is easy to quote. When I add FAQ sections with proper schema to client content, I frequently see those question-and-answer pairs reflected in AI Overviews. The clear format is the more likely reason than the markup.</p>
 
-<p>Not every query triggers an AI Overview. Understanding which types of queries do, and which do not, helps you focus your optimization efforts on content that has the highest chance of appearing in AI-generated results.</p>
+<p><strong>HowTo markup.</strong> Google no longer shows How-to rich results. Write clear numbered steps on the page instead. That is what gets quoted.</p>
 
-<p><strong>Informational and educational queries.</strong> "What is," "how does," "why does," and "explain" queries trigger AI Overviews at the highest rates. These are questions where a synthesized answer provides clear value over a list of links. If your content targets informational queries, you are already in the highest-opportunity category for AI Overview visibility.</p>
+<p><strong>Organization and Person markup.</strong> These help Google link your site to your business and authors, and to the <a href="/blog/entity-seo-knowledge-graph.html">Knowledge Graph</a>. Add sameAs links to your official profiles.</p>
 
-<p><strong>How-to and process queries.</strong> Step-by-step queries like "how to set up Google Analytics" or "how to write a business plan" frequently generate AI Overviews with structured step-by-step responses. The AI model pulls steps from one or more sources and presents them in a numbered format. Content that structures its process in clear, numbered steps with concise descriptions for each step is ideally formatted for these queries.</p>
+<p><strong>Speakable markup.</strong> Speakable is a beta feature for news content read aloud by Google Assistant. Google does not list it as a factor for AI Overviews. I mark the introduction and key takeaway sections of every article as speakable, but treat it as optional.</p>
 
-<p><strong>Comparison and recommendation queries.</strong> "Best [product/service] for [use case]," "[X] vs [Y]," and "top [category]" queries trigger AI Overviews that synthesize recommendations from multiple sources. These are commercially valuable queries, and being cited as a source directly influences purchasing decisions. Your comparison content needs to be genuinely comprehensive and balanced to earn citations for these high-value queries.</p>
+<h2 id="topics-that-trigger-ai-overviews">Which Searches Show AI Overviews?</h2>
 
-<p><strong>Complex, multi-faceted queries.</strong> Queries that require considering multiple factors or perspectives are ideal triggers for AI Overviews because the AI can add value by synthesizing information that would otherwise require visiting several different pages. "What should I consider when choosing a CMS?" or "How do tax laws affect freelancers in India?" are examples where the AI Overview genuinely helps the user by combining information from multiple authoritative sources.</p>
+<p>Not every search shows an AI Overview. Focus your effort where they appear.</p>
 
-<p><strong>Queries that rarely trigger AI Overviews.</strong> Navigational queries ("facebook login," "amazon"), simple factual lookups that Knowledge Panel handles ("population of India"), highly local queries that Maps handles better, and queries where Google lacks confidence in AI accuracy (medical diagnoses, legal advice) rarely generate AI Overviews. Do not invest optimization effort in content targeting these query types if AI Overview visibility is your goal.</p>
+<p><strong>Informational questions.</strong> "What is", "how does", "why does", and "explain" searches show AI Overviews most often, because a summary helps more than a list of links.</p>
 
-<h2 id="content-formatting-best-practices">Content Formatting Best Practices for AI Overviews</h2>
+<p><strong>How-to searches.</strong> "How to set up Google Analytics" or "how to write a business plan" often get step-by-step overviews. Pages with clear numbered steps suit these.</p>
 
-<p>The way you format and structure your content significantly impacts whether the AI model can effectively extract and cite information from it. Here are the specific formatting practices I follow.</p>
+<p><strong>Comparisons and recommendations.</strong> "Best [product] for [use]", "[X] vs [Y]", and "top [category]" searches often get overviews that combine several sources. These searches lead to buying decisions, so being cited here is valuable.</p>
 
-<p><strong>Front-load key information.</strong> The first paragraph of each section should contain the most important information. AI models typically scan content from top to bottom and give more weight to information that appears early in a section. Instead of building up to a conclusion, start with the conclusion and then provide supporting evidence. This inverted pyramid style, borrowed from journalism, aligns perfectly with how AI systems extract information.</p>
+<p><strong>Complex questions.</strong> "What should I consider when choosing a CMS?" or "How do taxes work for freelancers in the UK?" need several factors combined, which is what AI Overviews and AI Mode are built for.</p>
 
-<p><strong>Use descriptive, question-based H2 headings.</strong> Each major section should have an H2 heading that mirrors the questions your audience asks. "How Does Google Select AI Overview Sources?" is a better heading than "Source Selection" because it matches query patterns and explicitly signals what information the section contains. I use Google's People Also Ask feature and tools like AlsoAsked to identify the exact question phrasings to use as headings.</p>
+<p><strong>Searches that rarely show them.</strong> Brand and website names ("facebook login"), quick facts that a Knowledge Panel already shows, many map-based local searches, and some sensitive health, finance, and legal questions. If AI Overview visibility is your goal, do not focus there.</p>
 
-<p><strong>Include concise definitions and key statements.</strong> When you introduce a concept or make a key claim, include a single sentence that could stand alone as a definition or fact. "Core Web Vitals are a set of three specific page experience metrics (LCP, INP, and CLS) that Google uses as ranking signals." That sentence can be extracted and cited independently, which makes it ideal for AI Overview inclusion. Scattered across your content, these extractable statements create multiple potential citation points.</p>
+<h2 id="content-formatting-best-practices">How Should You Format Your Content?</h2>
 
-<p><strong>Use tables for comparative data.</strong> When comparing options, tools, approaches, or products, present the comparison in a table format. AI models parse tables effectively and frequently cite tabular data in comparison-focused AI Overviews. A table comparing five SEO tools with columns for pricing, key features, best use case, and limitations is far more citation-friendly than the same information in paragraph form.</p>
+<p><strong>Put the answer first.</strong> Start each section with its main point, then support it. Do not build up to a conclusion. This is the inverted pyramid style used in news writing.</p>
 
-<p><strong>Keep paragraphs focused and moderate in length.</strong> Each paragraph should cover one idea. Long, dense paragraphs that combine multiple concepts make it harder for AI systems to extract specific information cleanly. I aim for paragraphs of three to five sentences, each focused on a single point. This creates natural extraction boundaries that align with how AI systems process content.</p>
+<p><strong>Use question headings.</strong> "How Does Google Choose AI Overview Sources?" is clearer than "Source Selection". It matches how people search and says what the section answers. I use Google's People Also Ask boxes and tools like AlsoAsked to find the exact wording people use.</p>
 
-<p><strong>Include lists for multi-item information.</strong> Numbered lists for sequential processes and bulleted lists for non-sequential items help AI models identify and extract structured information. When I list the steps in an SEO audit, I use a numbered list. When I list the characteristics of good content, I use a bulleted list. The distinction matters because it tells the AI model whether order is significant, which affects how the information is presented in the overview.</p>
+<p><strong>Write stand-alone sentences.</strong> When you define a term or make a key point, write one sentence that makes sense on its own. "Core Web Vitals are three page experience metrics (LCP, INP, and CLS) that Google uses in ranking." That sentence can be quoted without the rest of the page.</p>
 
-<h2 id="monitoring-aio-appearances">Monitoring Your AI Overview Appearances</h2>
+<p><strong>Use tables for comparisons.</strong> A table of five SEO tools with columns for price, main features, best use, and limits is easier to quote than the same facts in paragraphs.</p>
 
-<p>Tracking your presence in AI Overviews requires a combination of native Google tools and third-party monitoring.</p>
+<p><strong>Keep paragraphs short.</strong> One idea per paragraph. I aim for three to five sentences on a single point. Long paragraphs that mix ideas are harder to quote cleanly.</p>
 
-<p><strong>Google Search Console.</strong> The Performance report in Search Console now includes an AI Overview filter in the Search Appearance section. This shows you which queries triggered AI Overviews that cited your content, how many impressions those generated, and your click-through rate from AI Overview citations. I check this weekly for all client sites and track trends monthly. The data has a 48 to 72 hour processing delay, so do not expect real-time updates.</p>
+<p><strong>Use the right list type.</strong> Numbered lists for steps in order, bullet lists for items where order does not matter. When I list the steps in an SEO audit, I number them. When I list the traits of good content, I use bullets. The list type tells Google whether order matters.</p>
 
-<p><strong>SERP tracking tools.</strong> Semrush, Ahrefs, and other major SEO platforms now track AI Overview appearances as part of their SERP feature monitoring. I use Semrush's SERP Features report to see which of my target keywords trigger AI Overviews, whether my content is cited, and which competitors are cited instead. This competitive view is valuable because it shows me exactly what I need to improve to displace a competitor's citation.</p>
+<h2 id="monitoring-aio-appearances">How Do You Track AI Overview Appearances?</h2>
 
-<p><strong>Manual monitoring protocol.</strong> For my most important queries, I manually check Google with a clear browser cache at least weekly. Automated tools sometimes miss nuances: the exact wording of the overview, which specific section of your content is being referenced, and how your citation is presented relative to competitors. I maintain a spreadsheet of 20 to 30 priority queries and track AI Overview presence, citation position, and competitive landscape for each.</p>
+<p>Use Search Console for totals and other tools to see where you are cited.</p>
 
-<p><strong>Setting up alerts.</strong> I set up Google Alerts for my clients' brand names combined with common query modifiers ("best [brand name] alternative," "is [brand name] good") to catch queries where AI Overviews might reference the brand. This helps identify unexpected opportunities and threats: queries where the brand is being discussed in AI Overviews that we had not specifically targeted.</p>
+<p><strong>Google Search Console.</strong> Google counts AI Overviews and AI Mode traffic in the normal Performance report, under the Web search type. There is no separate AI Overview filter, so you see these impressions and clicks mixed with regular results. Watch query-level impressions, clicks, and click-through rate for the queries where you know an overview appears. I check this weekly for all client sites and track trends monthly.</p>
 
-<h2 id="measuring-impact-on-traffic">Measuring the Impact of AI Overviews on Your Traffic</h2>
+<p><strong>Rank tracking tools.</strong> Semrush, Ahrefs, and similar tools record which keywords show AI Overviews and which sites they cite. I use Semrush's SERP Features report to see which of my target keywords trigger AI Overviews, whether my content is cited, and which competitors are cited instead. That shows exactly which competitor pages to study.</p>
 
-<p>The traffic impact of AI Overviews is nuanced and varies significantly based on your position within the overview and the type of query.</p>
+<p><strong>Manual checks.</strong> For the most important queries, I check Google by hand with a cleared browser cache at least weekly. Tools can miss details: the exact wording of the overview, which part of your page it used, and where your link sits. I maintain a spreadsheet of 20 to 30 priority queries and track AI Overview presence, citation position, and which competitors are cited for each.</p>
 
-<p><strong>Citation traffic versus displacement.</strong> When your content is cited as a source in an AI Overview, you typically gain traffic compared to the equivalent standard organic position. Research suggests cited sources see a 10 to 25 percent click-through rate improvement compared to the same organic position without an AI Overview citation. However, when an AI Overview appears and your content is not cited, your standard organic listing loses 15 to 30 percent of its clicks because the overview absorbs attention. This asymmetry makes AI Overview optimization increasingly important: the gap between cited and non-cited grows as users become more accustomed to interacting with AI Overviews.</p>
+<p><strong>Brand alerts.</strong> I set up Google Alerts for my clients' brand names combined with common modifiers ("best [brand] alternative", "is [brand] good") to spot queries where AI answers might mention the brand. This catches chances and risks we had not targeted.</p>
 
-<p><strong>Tracking AI Overview referral traffic.</strong> In Google Analytics 4, AI Overview clicks appear as standard Google organic traffic. You cannot currently distinguish between clicks from AI Overview citations and clicks from standard organic results based on the referral data alone. The workaround I use is correlating Google Search Console AI Overview impression and click data with GA4 traffic data for the same pages and time periods. Where I see significant discrepancies between GSC AI Overview clicks and overall organic traffic changes, I can infer the AI Overview contribution.</p>
+<h2 id="measuring-impact-on-traffic">How Do AI Overviews Affect Your Traffic?</h2>
 
-<p><strong>Engagement quality from AI Overview traffic.</strong> An interesting pattern I have observed is that traffic from AI Overview citations often has higher engagement metrics than standard organic traffic. Users who click through from an AI Overview have already read a summary of the topic and are clicking for deeper information, which means they tend to spend more time on the page, scroll further, and explore more pages per session. For a client in the project management space, AI Overview traffic had an average session duration 40 percent higher than standard organic traffic to the same pages.</p>
+<p>For many queries, AI Overviews mean fewer clicks overall. A <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">Pew Research Center study</a> of US browsing data found that people who saw an AI summary clicked a traditional search result in 8 percent of visits, against 15 percent when no summary appeared. Only 1 percent of visits with a summary included a click on a link inside it.</p>
 
-<p><strong>Conversion impact.</strong> For commercial queries, AI Overview citations can influence conversion rates because the citation carries an implicit endorsement from Google. When Google's AI selects your content as a trustworthy source, users perceive your brand more positively. I have measured this effect for two e-commerce clients: pages cited in AI Overviews had 12 to 18 percent higher conversion rates from organic traffic compared to the same pages during periods when they were not cited. The sample sizes are still small, but the directional signal is consistent.</p>
+<p><strong>Cited versus not cited.</strong> When an overview appears, the clicks that remain are spread over fewer winners. Being one of the cited sources gives you a share of them. Not being cited means you compete below the overview for less attention.</p>
 
-<h2 id="advanced-optimisation-strategies">Advanced Optimization Strategies</h2>
+<p><strong>Separating AI Overview traffic.</strong> In Google Analytics 4, clicks from AI Overviews and AI Mode show up as normal Google organic traffic. Search Console does not split them out either. The workaround I use is to list the queries where I know an AI Overview cites a page, then compare Search Console clicks and impressions for those queries and pages with GA4 traffic over the same period. Changes that line up with gaining or losing a citation suggest the AI Overview effect.</p>
 
-<p><strong>Content gap analysis against AI Overviews.</strong> For every target query, I analyze the current AI Overview and its cited sources. I identify what information each source provides and look for gaps: questions the overview does not fully answer, data points that are missing, perspectives that are not represented. Creating content that fills these gaps gives Google's AI a reason to cite your page alongside or instead of existing sources. This is more targeted than general content creation because it is specifically designed to address deficiencies in current AI Overview responses.</p>
+<p><strong>Engagement quality.</strong> Google says clicks from results pages with AI Overviews tend to be higher quality, with people more likely to spend more time on the site. I have seen a similar pattern. Visitors from AI Overview citations have already read a summary, so they arrive looking for depth. For a client in the project management space, AI Overview traffic had an average session duration 40 percent higher than standard organic traffic to the same pages.</p>
 
-<p><strong>Multi-format content strategy.</strong> Some queries trigger AI Overviews with mixed formats: text, lists, and images. Creating content that provides information in multiple formats increases your chances of being cited for the specific format the AI Overview needs. Include a combination of paragraph explanations, bulleted and numbered lists, data tables, and relevant images with descriptive alt text. The AI model can then select the most appropriate format from your content for the specific portion of the overview it is generating.</p>
+<p><strong>Conversions.</strong> For commercial queries, a citation can help conversions because people see your brand inside Google's answer. I have measured this for two e-commerce clients: pages cited in AI Overviews had 12 to 18 percent higher conversion rates from organic traffic compared to the same pages during periods when they were not cited. The samples are still small, but the direction is consistent.</p>
 
-<p><strong>Strategic internal linking for topical authority.</strong> AI Overview source selection considers topical authority at the domain level, not just the page level. If you want to be cited for queries about "SEO audits," having a <a href="/blog/content-silo-structure.html">content silo</a> around SEO (with interlinked articles covering technical SEO, on-page SEO, keyword research, and related topics), strengthens your topical authority signal for all SEO-related queries. I build content clusters around target topic areas, with comprehensive internal linking between related pieces, to establish domain-level topical authority that benefits AI Overview inclusion across all content within the cluster.</p>
+<h2 id="advanced-optimisation-strategies">What Else Improves Your Chances?</h2>
 
-<p><strong>Freshness as a competitive weapon.</strong> For time-sensitive topics, maintaining the most current content is often the fastest path to AI Overview citations. If your competitor's guide references 2024 data and you have updated yours with 2026 data, the AI model will prefer your content for accuracy reasons. I schedule quarterly content updates for all high-priority pages, specifically refreshing statistics, tool references, platform changes, and practical examples. Each update includes an updated dateModified in the Article schema and a visible "Last updated" notice.</p>
+<p><strong>Fill gaps in the current overview.</strong> For each target query, I read the current AI Overview and its sources. I look for gaps: parts of the question it does not answer, missing figures, missing viewpoints. A page that fills those gaps gives Google a reason to cite it. This fits well with query fan-out, since each gap is often a subtopic.</p>
 
-<p><strong>Featured snippet co-optimization.</strong> There is significant overlap between content that earns featured snippets and content that earns AI Overview citations. Pages that already hold featured snippet positions are disproportionately likely to be cited in AI Overviews for the same queries. If you already have featured snippets, protect them: they are a strong signal for AI Overview inclusion. If you do not, optimizing for featured snippets with concise, well-structured answer paragraphs is a strategy that pays double dividends.</p>
+<p><strong>Mix formats.</strong> Use paragraphs, lists, tables, and images with descriptive alt text on the same page. Google can then take whichever format fits the part of the answer it is building.</p>
 
+<p><strong>Build topic clusters.</strong> A single page rarely stands alone. A <a href="/blog/content-silo-structure.html">content silo</a> of linked articles on technical SEO, on-page SEO, and keyword research shows Google that your site covers SEO in depth. I build clusters around each target topic with clear internal links between related pages.</p>
 
+<p><strong>Keep pages current.</strong> On changing topics, the most current page often wins. I schedule quarterly content updates for all high-priority pages, refreshing figures, tool names, platform changes, and examples. Each real update gets a new dateModified in the Article markup and a visible "Last updated" note.</p>
+
+<p><strong>Aim for featured snippets too.</strong> Content that wins <a href="/blog/featured-snippets-guide.html">featured snippets</a> and content that gets cited in AI Overviews have a lot in common: short, direct answers under clear headings. If you hold snippets, protect them. If you do not, the same work helps with both.</p>
+
+<p><strong>Check the basics.</strong> Make sure Googlebot can crawl the page, the page is indexed, and you have not blocked snippets with nosnippet or a very short max-snippet. My <a href="/aeo-checklist.html">AEO checklist</a> covers these checks and the on-page answer formatting in one list.</p>
 
 <div class="article-callout" role="complementary" aria-label="Key takeaway">
 <div class="article-callout-icon" aria-hidden="true">&#x1F4A1;</div>
 <div>
-<strong>The bottom line:</strong> Google AI Overviews are reshaping how search traffic flows, and the businesses that adapt their content strategy will capture a growing share of visibility. The fundamentals are clear: create comprehensive, well-structured content that directly answers user questions with expertise and original data, implement thorough structured data, maintain E-E-A-T signals across your web presence, and keep your content fresh. AI Overviews reward the same qualities that good SEO has always rewarded: they just make the gap between optimized and non-optimized content more consequential. If you need help analyzing your AI Overview opportunities, <a href="/contact.html">get in touch</a>.
+<strong>The bottom line:</strong> Google AI Overviews and AI Mode need no special markup. Get indexed, stay eligible for snippets, and write pages that answer questions directly, cover the subtopics around them, show real experience, and stay current. These are the same habits good SEO has always rewarded. The difference now is that the pages that get cited take a larger share of the clicks that remain. If you want help with this, see my <a href="/services/geo.html">GEO service</a> or <a href="/contact.html">get in touch</a>.
 </div>
 </div>
