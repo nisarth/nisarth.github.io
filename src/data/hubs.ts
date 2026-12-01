@@ -49,7 +49,7 @@ export const hubs: Hub[] = [
           'A search engine does three jobs. It crawls: programs follow links from page to page and read what they find. It indexes: the pages it read are stored and sorted by what they are about. It ranks: when someone searches, it picks pages from the index and puts them in order.',
           'Each job can fail on its own. A page that is blocked or never linked is not crawled. A page that is thin or a copy of another may be crawled but left out of the index. A page that is indexed can still rank on page five. Good SEO checks all three, in that order.',
         ],
-        posts: ['technical-seo-audit-checklist-2026', 'core-web-vitals-guide', 'website-speed-optimization'],
+        posts: ['technical-seo-audit-checklist-2026', 'core-web-vitals-guide'],
       },
       {
         id: 'keywords-and-intent',

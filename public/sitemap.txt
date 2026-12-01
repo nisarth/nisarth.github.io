@@ -53,7 +53,6 @@ https://nisarth.github.io/blog/static-site-performance.html
 https://nisarth.github.io/blog/technical-seo-audit-checklist-2026.html
 https://nisarth.github.io/blog/voice-search-optimization.html
 https://nisarth.github.io/blog/web-accessibility-guide.html
-https://nisarth.github.io/blog/website-speed-optimization.html
 https://nisarth.github.io/blog/what-is-aeo.html
 https://nisarth.github.io/blog/what-is-geo.html
 https://nisarth.github.io/blog/zero-click-search-strategy.html

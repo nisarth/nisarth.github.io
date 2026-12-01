@@ -90,7 +90,7 @@ faqs:
 
 <p><strong>Normal ranking comes first.</strong> Pages that rank on page one are much more likely to be cited. It is not absolute: I have documented cases where pages on page two or three were cited while page one results were not. Google seems to judge how well a passage answers the exact question, not only the page's position.</p>
 
-<p><strong>Depth on the specific topic helps.</strong> If someone asks "How do I improve my website speed?", a full guide on speed beats a list of twenty SEO tips that mentions speed once. My <a href="/blog/website-speed-optimization.html">website speed optimization guide</a> earned AI Overview citations within weeks of publication because it covers the topic in depth.</p>
+<p><strong>Depth on the specific topic helps.</strong> If someone asks "How do I improve my website speed?", a full guide on speed beats a list of twenty SEO tips that mentions speed once. My <a href="/blog/core-web-vitals-guide.html">website speed optimization guide</a> earned AI Overview citations within weeks of publication because it covers the topic in depth.</p>
 
 <p><strong>Clear structure is easier to quote.</strong> Clear headings, lists, tables, and short opening sentences make it easy for Google to pull out a passage. I have tracked reformatting projects where restructuring existing content with better headings and clearer section openings led to new AI Overview citations without any other changes.</p>
 

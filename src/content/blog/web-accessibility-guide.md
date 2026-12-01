@@ -1,202 +1,206 @@
 ---
 title: 'Web Accessibility: Building Sites That Work for Everyone'
-description: 'A practical guide to web accessibility covering WCAG compliance, semantic HTML, ARIA, keyboard navigation, screen readers, color contrast, and testing tools for inclusive web design.'
+description: 'A practical guide to web accessibility: WCAG 2.2, the laws that point to it, semantic HTML, keyboard use, color contrast, forms, ARIA, and how to test.'
 heading: 'Web Accessibility: Building Sites That Work for Everyone'
 category: 'Web Development'
 categorySlug: 'web-development'
 published: 2026-04-10
-modified: 2026-04-12
-readingTime: '14 min read'
-excerpt: 'Practical WCAG compliance covering ARIA attributes, keyboard navigation, color contrast, screen reader support, and the testing tools to verify it all.'
+modified: 2026-12-01
+readingTime: '9 min read'
+excerpt: 'WCAG 2.2 in practice: semantic HTML, keyboard navigation, color contrast, forms, ARIA, screen reader testing, and the laws that reference it.'
 emoji: '♿'
 displayDate: 'April 10, 2026'
 related:
   - 'mobile-first-web-design'
   - 'core-web-vitals-guide'
-  - 'website-speed-optimization'
+  - 'image-seo-optimization'
 speakable:
   - '.article-intro'
 toc:
   - id: 'understanding-wcag-and-compliance-levels'
-    text: 'Understanding WCAG and Compliance Levels'
+    text: 'What is WCAG and which level should you meet?'
   - id: 'semantic-html-the-foundation-of-accessibility'
-    text: 'Semantic HTML: The Foundation of Accessibility'
+    text: 'Why does semantic HTML matter most?'
   - id: 'keyboard-navigation'
-    text: 'Keyboard Navigation'
+    text: 'How do you support keyboard users?'
   - id: 'colour-contrast-and-visual-design'
-    text: 'Color Contrast and Visual Design'
+    text: 'How much color contrast do you need?'
   - id: 'images-and-media-accessibility'
-    text: 'Images and Media Accessibility'
+    text: 'How do you make images and video accessible?'
   - id: 'forms-and-interactive-elements'
-    text: 'Forms and Interactive Elements'
+    text: 'How do you build accessible forms?'
   - id: 'aria-when-and-how-to-use-it'
-    text: 'ARIA: When and How to Use It'
+    text: 'When should you use ARIA?'
   - id: 'testing-methodology-and-tools'
-    text: 'Testing Methodology and Tools'
+    text: 'How do you test accessibility?'
   - id: 'accessibility-and-seo-the-overlap'
-    text: 'Accessibility and SEO: The Overlap'
+    text: 'How do accessibility and SEO overlap?'
   - id: 'building-accessibility-into-your-workflow'
-    text: 'Building Accessibility into Your Workflow'
+    text: 'How do you build accessibility into your workflow?'
   - id: 'common-accessibility-mistakes-and-fixes'
-    text: 'Common Accessibility Mistakes and Fixes'
+    text: 'What are the most common mistakes?'
   - id: 'frequently-asked-questions'
     text: 'Frequently Asked Questions'
 faqs:
   - q: 'What is WCAG and which level should I aim for?'
-    a: 'WCAG stands for Web Content Accessibility Guidelines, published by the W3C. It has three conformance levels: A (minimum), AA (recommended), and AAA (highest). Most organizations should aim for WCAG 2.2 Level AA, which is the standard referenced by most accessibility laws worldwide including the European Accessibility Act and ADA requirements in the United States. Level AA covers the most impactful accessibility requirements without being prohibitively difficult to implement. Level AAA is aspirational and includes stricter requirements like 7:1 color contrast ratios that may conflict with brand guidelines. I recommend targeting AA as the baseline and implementing AAA criteria where practical.'
+    a: 'WCAG (Web Content Accessibility Guidelines) is the W3C standard for web accessibility. It has three levels: A, AA, and AAA. WCAG 2.2 became a W3C Recommendation in October 2023 and is the current version. Most sites should aim for WCAG 2.2 Level AA. Laws often point to a specific version, for example the US ADA Title II rule uses WCAG 2.1 AA, and 2.2 AA covers 2.1 AA. Level AAA is stricter and not always possible for all content. This is general information, not legal advice.'
   - q: 'Does web accessibility affect SEO?'
-    a: 'Yes, web accessibility and SEO overlap significantly. Semantic HTML helps both screen readers and search engine crawlers understand your content structure. Alt text on images serves screen reader users and gives search engines context about image content. Proper heading hierarchy aids both navigation for screen reader users and content understanding for search algorithms. Page speed improvements benefit both accessibility and Core Web Vitals scores. Good link text helps screen reader users understand link destinations and provides keyword-rich anchor text for SEO. In my experience, fixing accessibility issues on a website almost always improves its SEO performance as a beneficial side effect.'
+    a: 'They overlap a lot. Semantic HTML and a clear heading order help both screen readers and crawlers understand a page. Alt text helps screen reader users and gives search engines context for images. Descriptive link text helps people who navigate by links and gives search engines useful anchor text. Fast, light pages help everyone. Fixing accessibility often improves SEO as a side effect.'
   - q: 'How do I test my website for accessibility?'
-    a: 'I use a layered testing approach. Automated tools like axe DevTools, WAVE, and Lighthouse catch approximately 30 to 40 percent of accessibility issues - mainly technical violations like missing alt text, insufficient contrast, and incorrect ARIA usage. Manual testing covers the rest: navigate the entire site using only a keyboard, test with a screen reader like NVDA or VoiceOver, check color contrast with a tool like Color Contrast Analyser, and verify that all interactive elements are properly labeled. For comprehensive coverage, combine automated scans with manual keyboard testing, screen reader testing, and ideally user testing with people who have disabilities.'
+    a: 'Combine automated and manual checks. Tools such as axe DevTools, WAVE, and Lighthouse find many technical problems, like missing alt text, low contrast, and broken ARIA, but they cannot judge everything. Then use the site with only a keyboard, test with a screen reader such as NVDA or VoiceOver, and check that every control has a clear label. If you can, test with disabled users too.'
   - q: 'Are accessibility overlays and widgets effective?'
-    a: 'No, accessibility overlay widgets are not an effective solution and I strongly advise against them. These tools add a JavaScript widget to your site that claims to fix accessibility issues automatically, but they cannot address fundamental structural problems like missing semantic HTML, incorrect heading hierarchy, or poor keyboard navigation. Many disability advocacy organizations have publicly opposed overlays because they often interfere with the assistive technologies users already rely on. Some overlays have even been the subject of accessibility lawsuits themselves. The only reliable path to accessibility is building it into your site''s HTML, CSS, and JavaScript from the start.'
+    a: 'No, and I advise against them. An overlay is a script that claims to fix accessibility automatically. It cannot fix missing semantic HTML, a broken heading order, or poor keyboard support, and it can get in the way of the assistive technology people already use. The reliable path is to build accessibility into the HTML, CSS, and JavaScript.'
   - q: 'How much does it cost to make a website accessible?'
-    a: 'The cost varies enormously depending on the size and complexity of your site and how far it currently is from compliance. For a new website, building accessibility in from the start adds roughly 10 to 15 percent to development time - a modest investment that avoids expensive retrofitting later. For existing sites, a basic accessibility remediation of a small business website typically costs between 2,000 and 10,000 USD depending on the severity of issues. Large enterprise sites can cost significantly more. The most cost-effective approach is to integrate accessibility into your standard development workflow so that every new page and feature is built accessibly from day one, rather than treating it as a separate remediation project.'
+    a: 'It depends on the size of the site and how far it is from WCAG AA. Building accessibility in from the start costs far less than fixing it later, because you avoid rework. For an existing site, an audit shows the scope before anyone can give a fair price.'
 ---
 
-<p class="article-intro">About 16 percent of the world's population lives with some form of disability. In India alone, the 2011 Census counted over 26 million people with disabilities, and the actual number is almost certainly higher. When you build a website that is not accessible, you are not just failing a compliance checkbox: you are actively excluding millions of potential users, customers, and community members from accessing your content and services. <strong>Web accessibility</strong> means designing and building websites that can be used by everyone, including people who navigate with keyboards, use screen readers, have low vision, are color blind, have motor impairments, or experience cognitive disabilities.</p>
+<p class="article-intro">Web accessibility means building websites that everyone can use, including people who use a keyboard instead of a mouse, rely on screen readers, have low vision or color blindness, or have motor or cognitive disabilities. The practical standard is WCAG 2.2 Level AA. The World Health Organization estimates that 1.3 billion people, or 16 percent of the global population, live with a significant disability (<a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health">WHO</a>). An inaccessible site shuts many of them out.</p>
 
-<p>I will be honest, when I started building websites two and a half years ago, accessibility was something I treated as an afterthought. I would build the site, then run a Lighthouse audit and fix whatever it flagged. That approach is inadequate. Automated tools catch less than half of real accessibility issues. The shift in my practice came when I watched a screen reader user try to navigate a site I had built and realized how many barriers I had unknowingly created. Since then, I have integrated accessibility into every stage of my design and development process, and the results have been better for everyone, not just users with disabilities. Accessible sites are faster, more usable, better structured for SEO, and more maintainable. This guide covers everything I have learned about building truly accessible websites.</p>
+<p>When I started building websites two and a half years ago, I treated accessibility as an afterthought. I would build the site, run Lighthouse, and fix what it flagged. That is not enough, because automated tools miss many real problems. My practice changed when I watched a screen reader user try to use a site I had built and saw how many barriers I had created without knowing. Since then I build accessibility into every stage. The sites are also faster, easier to use, better structured for SEO, and easier to maintain. If you want an accessible site built, see my <a href="/services/web-development.html">web development service</a>.</p>
 
-<h2 id="understanding-wcag-and-compliance-levels">Understanding WCAG and Compliance Levels</h2>
+<h2 id="understanding-wcag-and-compliance-levels">What is WCAG and which level should you meet?</h2>
 
-<p>The Web Content Accessibility Guidelines (WCAG) are the international standard for web accessibility. Published by the World Wide Web Consortium (W3C), WCAG provides testable criteria organized around four principles known by the acronym POUR: Perceivable, Operable, Understandable, and Robust.</p>
+<p>The Web Content Accessibility Guidelines (WCAG) are published by the World Wide Web Consortium (W3C). WCAG 2.2 became a W3C Recommendation on 5 October 2023 and added nine success criteria to WCAG 2.1 (<a href="https://www.w3.org/news/2023/web-content-accessibility-guidelines-wcag-2-2-is-a-w3c-recommendation/">W3C</a>). The current text is at <a href="https://www.w3.org/TR/WCAG22/">w3.org/TR/WCAG22</a>. A page that meets WCAG 2.2 also meets WCAG 2.1 and 2.0.</p>
 
-<p><strong>Perceivable</strong> means that all information and user interface components must be presentable to users in ways they can perceive. A user who cannot see images needs alt text. A user who cannot hear audio needs captions. A user with low vision needs sufficient color contrast. The content must be available through multiple sensory channels, not just one.</p>
+<p>WCAG is built on four principles, known as POUR:</p>
 
-<p><strong>Operable</strong> means that all interface components and navigation must be operable by all users. If a sighted mouse user can click a button, a keyboard user must be able to activate it too. If a feature requires precise mouse movements, there must be an alternative for users with motor impairments. Time limits must be adjustable. Content that flashes must not trigger seizures.</p>
+<ul>
+<li><strong>Perceivable.</strong> People can perceive the content: alt text for images, captions for audio, enough color contrast.</li>
+<li><strong>Operable.</strong> Everything works with a keyboard, time limits can be adjusted, and nothing flashes in a way that can trigger seizures.</li>
+<li><strong>Understandable.</strong> Text is readable, navigation is consistent, and errors explain how to fix them.</li>
+<li><strong>Robust.</strong> Valid, semantic HTML that works with browsers and assistive technology.</li>
+</ul>
 
-<p><strong>Understandable</strong> means that the information and the operation of the user interface must be understandable. The language must be readable and predictable. Error messages must explain what went wrong and how to fix it. Navigation must be consistent across pages. Form inputs must have clear labels and instructions.</p>
+<p>There are three levels. <strong>Level A</strong> is the minimum, such as alt text and keyboard access. <strong>Level AA</strong> adds requirements such as 4.5:1 contrast for normal text and visible focus. It is the level most laws point to and the one I build to. <strong>Level AAA</strong> is stricter and not always possible for every type of content, so I use its criteria where practical.</p>
 
-<p><strong>Robust</strong> means that content must be robust enough to be interpreted reliably by a wide variety of user agents, including assistive technologies. This means using valid, semantic HTML, proper ARIA attributes when needed, and ensuring compatibility with current and future technologies.</p>
+<p><strong>What the laws say.</strong> Rules differ by country, so check what applies to you. Two examples:</p>
 
-<p>WCAG defines three conformance levels. <strong>Level A</strong> is the minimum: it covers the most basic accessibility requirements like alt text for images and keyboard accessibility for all interactive elements. <strong>Level AA</strong> is what most laws and regulations require, and what I target for all my projects. It includes everything in Level A plus requirements like 4.5:1 color contrast for normal text, visible focus indicators, and multiple navigation methods. <strong>Level AAA</strong> is the highest level and includes stricter requirements that are not always achievable for all content types. I implement AAA criteria where practical but do not make it a blanket target.</p>
+<ul>
+<li><strong>European Union.</strong> The European Accessibility Act (Directive 2019/882) has applied since 28 June 2025. It covers certain products and services, including e-commerce and banking, placed on the EU market after that date. Microenterprises providing services are exempt (<a href="https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng">EUR-Lex</a>, <a href="https://commission.europa.eu/news-and-media/news/eu-becomes-more-accessible-all-2025-07-31_en">European Commission</a>).</li>
+<li><strong>United States.</strong> The Department of Justice's ADA Title II rule, published in April 2024, sets WCAG 2.1 Level AA for the websites and mobile apps of state and local governments. The first compliance date was April 2026, but an interim final rule on 20 April 2026 moved the dates by one year: 26 April 2027 for governments serving 50,000 people or more, and 26 April 2028 for smaller ones and special districts (<a href="https://www.ada.gov/resources/2024-03-08-web-rule/">ADA.gov</a>).</li>
+</ul>
 
-<h2 id="semantic-html-the-foundation-of-accessibility">Semantic HTML: The Foundation of Accessibility</h2>
+<p>This is general information, not legal advice. Ask a lawyer about your own obligations.</p>
 
-<p>The single most impactful thing you can do for accessibility is write proper semantic HTML. Screen readers and other assistive technologies rely on HTML semantics to convey the structure and meaning of your content. When you use a <code>&lt;div&gt;</code> where you should use a <code>&lt;button&gt;</code>, you strip away the meaning that assistive technology needs to communicate with its users.</p>
+<h2 id="semantic-html-the-foundation-of-accessibility">Why does semantic HTML matter most?</h2>
 
-<p><strong>Landmark elements.</strong> HTML5 landmark elements (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) create a structural map of your page that screen reader users can navigate quickly. A screen reader user can jump directly from the navigation to the main content, or skip to the footer, without reading through every element on the page. I use these landmarks on every page I build. A typical page structure has a <code>&lt;header&gt;</code> containing the navigation, a <code>&lt;main&gt;</code> containing the primary content, possibly an <code>&lt;aside&gt;</code> for secondary content, and a <code>&lt;footer&gt;</code> at the bottom.</p>
+<p>Assistive technology reads the meaning of your HTML. Use a <code>&lt;div&gt;</code> where a <code>&lt;button&gt;</code> belongs and that meaning is gone.</p>
 
-<p><strong>Heading hierarchy.</strong> Headings (<code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code>) must form a logical hierarchy without skipping levels. Screen reader users frequently navigate pages by jumping between headings, so the heading structure essentially serves as a table of contents for the page. Every page should have exactly one <code>&lt;h1&gt;</code>. Section headings should be <code>&lt;h2&gt;</code>, subsections should be <code>&lt;h3&gt;</code>, and so on. Never choose a heading level based on visual size: use CSS to control the visual appearance and HTML to control the semantic meaning.</p>
+<p><strong>Landmarks.</strong> <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code> give screen reader users a map of the page, so they can jump straight to the main content. I use them on every page.</p>
 
-<p><strong>Buttons versus links.</strong> This is one of the most common accessibility errors I encounter. Links (<code>&lt;a&gt;</code>) navigate the user to a new page or a location within the current page. Buttons (<code>&lt;button&gt;</code>) perform an action like opening a menu, submitting a form, or toggling a state. Using a <code>&lt;div&gt;</code> with an <code>onclick</code> handler instead of a proper <code>&lt;button&gt;</code> element means keyboard users cannot activate it, screen readers do not announce it as interactive, and it does not receive focus by default. Use the right element for the job, and most accessibility problems solve themselves.</p>
+<p><strong>Heading order.</strong> Screen reader users often move through a page by its headings. Use one <code>&lt;h1&gt;</code> per page, <code>&lt;h2&gt;</code> for sections, <code>&lt;h3&gt;</code> for subsections, and do not skip levels. Choose the level by meaning and set the size with CSS.</p>
 
-<p><strong>Lists for lists.</strong> When you have a list of items (navigation links, feature lists, step-by-step processes), use <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, or <code>&lt;dl&gt;</code> elements. Screen readers announce lists and tell users how many items they contain, which provides valuable context. A navigation menu built with <code>&lt;div&gt;</code> elements and styled to look like a list loses this information entirely.</p>
+<p><strong>Buttons and links.</strong> Links go somewhere. Buttons do something, like open a menu or submit a form. A <code>&lt;div&gt;</code> with a click handler is not focusable, is not announced as a control, and does not respond to the keyboard. Use the right element and most of these problems disappear.</p>
 
-<h2 id="keyboard-navigation">Keyboard Navigation</h2>
+<p><strong>Real lists.</strong> Use <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, or <code>&lt;dl&gt;</code>. Screen readers announce a list and how many items it has.</p>
 
-<p>Approximately 2 to 3 percent of web users navigate primarily with a keyboard, either because of motor impairments that prevent mouse use, because they use assistive devices that emulate keyboard input, or simply because they prefer keyboard efficiency. Every interactive element on your site must be fully functional using only the keyboard.</p>
+<h2 id="keyboard-navigation">How do you support keyboard users?</h2>
 
-<p><strong>Tab order.</strong> Pressing the Tab key should move focus through interactive elements in a logical order that matches the visual layout. The natural tab order follows the DOM order, so if your HTML is structured logically, the tab order will be correct by default. Problems arise when CSS is used to visually reorder elements (using <code>order</code> in Flexbox or Grid, or <code>position: absolute</code>) without adjusting the DOM order. I always test tab order by pressing Tab through the entire page and verifying that focus moves in a logical, predictable sequence.</p>
+<p>Some people cannot use a mouse because of motor impairments, some use devices that act like a keyboard, and some just prefer keys. Everything must work with the keyboard alone.</p>
 
-<p><strong>Focus indicators.</strong> When an element receives keyboard focus, it must have a visible focus indicator, typically an outline around the element. The default browser focus ring is functional but often thin and hard to see. I style custom focus indicators using <code>:focus-visible</code> (which only shows the indicator for keyboard users, not mouse clicks) with a prominent outline: <code>outline: 3px solid var(--accent-primary); outline-offset: 2px;</code>. Never remove focus indicators with <code>outline: none</code> without providing a visible alternative. This is one of the most harmful accessibility practices I encounter, and it is depressingly common.</p>
+<p><strong>Tab order.</strong> Tab should move through controls in the same order as the visual layout. It follows the DOM order, so problems appear when CSS reorders things visually (Flexbox <code>order</code>, Grid placement, absolute positioning). Tab through every page to check.</p>
 
-<p><strong>Skip links.</strong> The first interactive element on every page should be a "Skip to content" link that allows keyboard users to bypass the navigation and jump directly to the main content. Without a skip link, a keyboard user has to tab through every navigation link on every page before reaching the content. I implement skip links as visually hidden elements that become visible when focused, so they do not affect the visual design for mouse users but are immediately available for keyboard users.</p>
+<p><strong>Visible focus.</strong> Each focused element needs a clear indicator. I use <code>:focus-visible</code> with a strong outline, such as <code>outline: 3px solid var(--accent-primary); outline-offset: 2px;</code>. Never remove the outline without a visible replacement. WCAG 2.2 also requires that a focused element is not completely hidden by sticky headers or banners.</p>
 
-<p><strong>Focus trapping for modals.</strong> When a modal dialog opens, keyboard focus must be trapped within the modal. This means Tab should cycle through the modal's interactive elements without ever reaching elements behind the modal. When the modal closes, focus should return to the element that triggered it. I implement this with JavaScript that monitors keydown events within modal containers and programmatically manages focus.</p>
+<p><strong>Skip links.</strong> Make the first focusable element a "Skip to content" link. It can stay visually hidden until focused.</p>
 
-<h2 id="colour-contrast-and-visual-design">Color Contrast and Visual Design</h2>
+<p><strong>Focus in modals.</strong> When a modal opens, move focus into it and keep Tab inside it. When it closes, return focus to the control that opened it. The native <code>&lt;dialog&gt;</code> element with <code>showModal()</code> handles much of this for you.</p>
 
-<p>Color-related accessibility issues are the most common category of WCAG failures. They are also among the easiest to fix, which makes it frustrating how often I see them on live websites.</p>
+<h2 id="colour-contrast-and-visual-design">How much color contrast do you need?</h2>
 
-<p><strong>Contrast ratios.</strong> WCAG AA requires a contrast ratio of at least 4.5:1 for normal text (under 18 points or 14 points bold) and 3:1 for large text (18 points and above, or 14 points bold and above). I use the WebAIM Contrast Checker to verify every text-background color combination on a page. Common failures include light gray text on a white background, coloured text on coloured backgrounds, and placeholder text in form inputs (which is almost always below contrast requirements). I design with contrast requirements as hard constraints, if a color combination does not meet 4.5:1, I adjust it before moving forward.</p>
+<p>Contrast failures are among the most common problems, and among the easiest to fix.</p>
 
-<p><strong>Do not rely on color alone.</strong> Information conveyed through color must also be available through another visual channel. Error states should not just turn the input border red: they should also include an error icon and text explanation. Chart data should not only use different colors for different datasets: it should also use different patterns or labels. Links within body text should not be distinguished from surrounding text by color alone: they should also be underlined or have some other visual treatment. Approximately 8 percent of men and 0.5 percent of women have some form of color vision deficiency, which means relying on color alone excludes a significant portion of your users.</p>
+<p><strong>Ratios.</strong> WCAG AA needs at least 4.5:1 for normal text and 3:1 for large text (18 point, or 14 point bold, and larger). Common failures are light gray text on white, colored text on colored backgrounds, and placeholder text. I check every text and background pair with the WebAIM Contrast Checker and treat 4.5:1 as a hard rule.</p>
 
-<p><strong>Dark mode accessibility.</strong> Implementing a dark mode is not just a visual preference: it is an accessibility feature for users with light sensitivity, migraine conditions, and certain visual impairments. When building dark mode, I ensure that all contrast ratios meet WCAG standards in both modes, images and icons remain visible against dark backgrounds, and focus indicators are visible in both themes. I test both modes separately because a color combination that passes in light mode might fail in dark mode or vice versa.</p>
+<p><strong>Do not use color alone.</strong> An error should have an icon and text, not just a red border. Charts need labels or patterns. Links in body text should be underlined. About 1 in 12 men (8 percent) and 1 in 200 women have color vision deficiency (<a href="https://www.colourblindawareness.org/colour-blindness/">Colour Blind Awareness</a>).</p>
 
-<p><strong>Text over images.</strong> Text placed over background images is almost always an accessibility problem because the contrast ratio varies depending on which part of the image the text overlaps. I use semi-transparent overlays behind text that sits over images to guarantee sufficient contrast. The overlay color and opacity are calibrated to ensure the text meets WCAG AA contrast requirements against the lightest or darkest relevant area of the image.</p>
+<p><strong>Dark mode.</strong> If you offer one, check contrast, icons, and focus outlines in both themes. A pair that passes in light mode can fail in dark mode.</p>
 
-<h2 id="images-and-media-accessibility">Images and Media Accessibility</h2>
+<p><strong>Text over images.</strong> Contrast changes across a photo. Put a semi-transparent overlay behind the text so it passes against the lightest or darkest part of the image.</p>
 
-<p>Images and media are among the most common sources of accessibility barriers. A screen reader cannot describe an image on its own: it relies entirely on the information you provide through alt text and other markup.</p>
+<h2 id="images-and-media-accessibility">How do you make images and video accessible?</h2>
 
-<p><strong>Alt text that works.</strong> Every informative image needs an <code>alt</code> attribute that describes the content and purpose of the image. The alt text should convey what the image communicates, not just what it looks like. For a photo of a team celebrating a project launch, "Team celebrating the successful launch of the Acme redesign project" is better than "Photo of people smiling." For decorative images that add no information (background textures, visual separators, purely aesthetic graphics) use an empty <code>alt=""</code> attribute so screen readers skip them entirely. Never omit the <code>alt</code> attribute altogether, because screen readers will then read the file name, which is almost always unhelpful.</p>
+<p><strong>Alt text.</strong> Describe what the image communicates, not only what it shows. "Team celebrating the launch of the Acme redesign" beats "people smiling." Decorative images get an empty <code>alt=""</code> so screen readers skip them. Never leave out the attribute, or some screen readers read the file name. The <a href="/blog/image-seo-optimization.html">image SEO guide</a> covers alt text from the search side.</p>
 
-<p><strong>Complex images.</strong> Charts, graphs, infographics, and diagrams need more than a simple alt attribute. I use a combination of a brief alt text summary and either a detailed description in the surrounding text or a <code>longdesc</code> attribute pointing to a detailed text alternative. For a bar chart showing quarterly revenue, the alt text might be "Bar chart showing quarterly revenue growth from Q1 to Q4 2025," while the surrounding text includes the actual numbers that the chart visualizes.</p>
+<p><strong>Charts and diagrams.</strong> Give a short alt summary, such as "Bar chart of quarterly revenue, Q1 to Q4," and put the actual numbers in nearby text or a table. You can link the two with <code>aria-describedby</code>.</p>
 
-<p><strong>Video captions and transcripts.</strong> All video content needs captions, not auto-generated captions, which are frequently inaccurate, but reviewed and corrected captions. Pre-recorded audio content needs transcripts. Live video content needs real-time captions. I recommend using YouTube or Vimeo's built-in captioning tools as a starting point, but always reviewing and editing the auto-generated captions for accuracy. For critical content like tutorials or product demonstrations, I also provide full text transcripts that can be read independently of the video.</p>
+<p><strong>Captions and transcripts.</strong> Videos need accurate captions. Auto-captions are a starting point, so review and fix them. Audio-only content needs a transcript. For tutorials and demos, I also add a full text transcript.</p>
 
-<p><strong>Audio descriptions.</strong> Videos that convey important information visually (demonstrations, tutorials with visual steps, presentations with visual aids) should ideally have audio descriptions that narrate the visual content for blind users. This is a WCAG AA requirement that is often overlooked. At minimum, ensure that any information conveyed only visually in a video is also communicated verbally or in accompanying text.</p>
+<p><strong>Audio description.</strong> If a video shows important information only visually, WCAG AA expects audio description for prerecorded video. At least make sure anything shown on screen is also said aloud or written nearby.</p>
 
-<h2 id="forms-and-interactive-elements">Forms and Interactive Elements</h2>
+<h2 id="forms-and-interactive-elements">How do you build accessible forms?</h2>
 
-<p>Forms are the primary conversion mechanism on most websites, and they are also one of the most common sources of accessibility failures. An inaccessible form is a form that some of your users literally cannot complete, which means you are losing conversions from people who wanted to give you their business.</p>
+<p>An inaccessible form is one some people cannot complete, so you lose people who wanted to contact you or buy.</p>
 
-<p><strong>Labels for every input.</strong> Every form input must have a visible, associated <code>&lt;label&gt;</code> element. The label is connected to the input using the <code>for</code> attribute matching the input's <code>id</code>. Placeholder text is not a substitute for labels: it disappears when the user starts typing, it typically has insufficient contrast, and some screen readers do not announce it. I use visible labels above every input, with placeholder text only as supplementary guidance like "e.g., john@example.com."</p>
+<p><strong>Label every input.</strong> Use a visible <code>&lt;label&gt;</code> tied to the input with <code>for</code> and <code>id</code>. Placeholder text is not a label: it disappears when typing starts and often has low contrast.</p>
 
-<p><strong>Error handling.</strong> When a form submission fails validation, the errors must be communicated clearly to all users. I implement error messages that appear adjacent to the relevant field, use <code>role="alert"</code> or <code>aria-live="assertive"</code> so screen readers announce them immediately, include specific instructions for fixing the error, and use both color and an icon to indicate the error state. I also move focus to the first error field so the user does not have to search for what went wrong.</p>
+<p><strong>Clear errors.</strong> Show the error next to the field, say how to fix it, use an icon as well as color, and announce it with <code>role="alert"</code> or a live region. Move focus to the first field with an error.</p>
 
-<p><strong>Required fields.</strong> Required fields must be clearly indicated. I use both a visual indicator (an asterisk or the word "Required") and the <code>required</code> HTML attribute or <code>aria-required="true"</code>. Relying only on the asterisk convention is problematic because not all users understand what it means and screen readers may not announce it unless it has appropriate alt text or aria-label.</p>
+<p><strong>Required fields.</strong> Show "Required" or an asterisk with an explanation, and add the <code>required</code> attribute so screen readers announce it.</p>
 
-<p><strong>Custom interactive components.</strong> Dropdowns, date pickers, toggle switches, accordions, tabs, and other custom components need careful attention to keyboard accessibility and screen reader compatibility. I follow the WAI-ARIA Authoring Practices patterns which define the expected keyboard behavior and ARIA roles for common widget types. For example, a tab panel should use <code>role="tablist"</code>, <code>role="tab"</code>, and <code>role="tabpanel"</code>, with arrow keys to navigate between tabs and Enter to activate them. Getting these patterns right is essential for screen reader users to understand and interact with custom widgets.</p>
+<p><strong>Do not make people retype.</strong> WCAG 2.2 adds a rule against asking for the same information twice in one process, and limits login steps that rely on memory tests or puzzles. Allow autofill and password managers.</p>
 
-<h2 id="aria-when-and-how-to-use-it">ARIA: When and How to Use It</h2>
+<p><strong>Custom widgets.</strong> Tabs, accordions, date pickers, and toggles should follow the patterns in the <a href="https://www.w3.org/WAI/ARIA/apg/">WAI-ARIA Authoring Practices Guide</a>. For example, tabs use <code>role="tablist"</code>, <code>role="tab"</code>, and <code>role="tabpanel"</code>, with arrow keys to move between tabs.</p>
 
-<p>ARIA (Accessible Rich Internet Applications) attributes add accessibility information to HTML elements. They are powerful but frequently misused. The first rule of ARIA is: do not use ARIA if native HTML can accomplish the same thing. A <code>&lt;button&gt;</code> element does not need <code>role="button"</code>: it already has that role built in.</p>
+<h2 id="aria-when-and-how-to-use-it">When should you use ARIA?</h2>
 
-<p><strong>When ARIA is necessary.</strong> ARIA is needed when you are building custom interactive components that have no native HTML equivalent, when you need to communicate dynamic state changes to screen readers, and when you need to establish relationships between elements that are not apparent from the DOM structure. Common legitimate uses include <code>aria-expanded</code> on buttons that toggle accordion panels, <code>aria-label</code> on icon-only buttons that have no visible text, <code>aria-live</code> regions for dynamic content updates, and <code>aria-describedby</code> to associate help text with form inputs.</p>
+<p>ARIA adds accessibility information to HTML. The first rule is: do not use ARIA if a native HTML element does the job. A <code>&lt;button&gt;</code> already has the button role.</p>
 
-<p><strong>Common ARIA mistakes.</strong> The most frequent ARIA error I see is adding <code>role</code> attributes to elements that already have the correct native role. Adding <code>role="navigation"</code> to a <code>&lt;nav&gt;</code> element is redundant. Adding <code>role="button"</code> to a <code>&lt;div&gt;</code> makes screen readers announce it as a button, but it does not make it keyboard-focusable or activatable with Enter/Space: you still need <code>tabindex="0"</code> and keyboard event handlers, which is why you should just use a <code>&lt;button&gt;</code> in the first place.</p>
+<p><strong>When it is needed.</strong> Custom widgets with no native element, state changes such as <code>aria-expanded</code> on an accordion button, <code>aria-label</code> on icon-only buttons, <code>aria-describedby</code> for help text, and live regions for content that updates.</p>
 
-<p><strong>Live regions.</strong> When content on the page updates dynamically without a page reload (a notification appearing, a search results list updating, a form error displaying), screen readers need to be told about the change. <code>aria-live="polite"</code> announces the change after the user's current activity, while <code>aria-live="assertive"</code> interrupts the current activity to announce the change immediately. I use <code>polite</code> for most dynamic content updates and <code>assertive</code> only for urgent notifications like error messages.</p>
+<p><strong>Common mistakes.</strong> Adding <code>role="navigation"</code> to a <code>&lt;nav&gt;</code> is redundant. Adding <code>role="button"</code> to a <code>&lt;div&gt;</code> makes it sound like a button but does not make it focusable or work with Enter and Space. You would also need <code>tabindex="0"</code> and key handlers, so use a real <code>&lt;button&gt;</code>.</p>
 
-<h2 id="testing-methodology-and-tools">Testing Methodology and Tools</h2>
+<p><strong>Live regions.</strong> <code>aria-live="polite"</code> announces an update when the user pauses. <code>aria-live="assertive"</code> interrupts. I use polite for most updates and assertive only for urgent messages such as errors.</p>
 
-<p>Accessibility testing requires a combination of automated scanning, manual testing, and assistive technology testing. No single approach catches everything.</p>
+<h2 id="testing-methodology-and-tools">How do you test accessibility?</h2>
 
-<p><strong>Automated testing.</strong> I run axe DevTools (a browser extension) on every page during development. It catches technical violations like missing alt text, insufficient color contrast, missing form labels, and invalid ARIA usage. I also include axe-core in my CI/CD pipeline to prevent accessibility regressions from reaching production. Lighthouse provides a good accessibility score but is less thorough than axe. WAVE (Web Accessibility Evaluation Tool) provides a visual overlay that shows accessibility issues directly on the page. I use all three because each catches slightly different issues.</p>
+<p>No single method finds everything. Use automated scans, manual checks, and assistive technology together.</p>
 
-<p><strong>Manual keyboard testing.</strong> I tab through every page and verify that all interactive elements receive focus in a logical order, focus indicators are clearly visible, all functionality is available without a mouse, modals trap focus correctly, and skip links work properly. This takes 5 to 10 minutes per page and catches issues that automated tools completely miss, particularly focus order problems caused by CSS reordering and custom interactive components with incomplete keyboard support.</p>
+<p><strong>Automated tools.</strong> I run axe DevTools on every page during development and include axe-core in CI to catch regressions. WAVE shows problems directly on the page. Lighthouse gives a quick score but checks less than axe. I use all three because each catches slightly different issues. A perfect automated score does not mean a site is accessible.</p>
 
-<p><strong>Screen reader testing.</strong> I test with NVDA (free, Windows) and VoiceOver (built into macOS and iOS) regularly. For a thorough test, I navigate the entire page without looking at the screen, using only the screen reader's audio output. This reveals issues like missing context (an "Add to cart" button that does not announce which product), confusing reading order, missing announcements for state changes, and unlabelled interactive elements. The first time you test your own site with a screen reader, you will almost certainly discover issues you never anticipated.</p>
+<p><strong>Keyboard testing.</strong> I tab through every page and check focus order, visible focus, modals, skip links, and that everything works without a mouse. It takes about 5 to 10 minutes per page and finds issues tools miss.</p>
 
-<p><strong>User testing with people with disabilities.</strong> The gold standard of accessibility testing is watching real users with disabilities navigate your site. No amount of automated scanning or developer testing fully replaces the insights that come from observing someone who relies on assistive technology daily. I have partnered with accessibility-focused user testing services for client projects where accessibility is critical, and the findings have consistently surprised me: users find creative workarounds for some issues while being completely blocked by others that seemed minor during developer testing.</p>
+<p><strong>Screen readers.</strong> I test with NVDA (free, Windows) and VoiceOver (macOS and iOS), ideally without looking at the screen. This finds missing context, such as an "Add to cart" button that does not say which product, a confusing reading order, and unlabeled controls.</p>
 
-<h2 id="accessibility-and-seo-the-overlap">Accessibility and SEO: The Overlap</h2>
+<p><strong>Testing with disabled users.</strong> Watching people who use assistive technology every day is the best test. For client projects where accessibility was critical, I have worked with accessibility-focused user testing services. The findings always surprised me: users worked around some issues and were fully blocked by others that seemed minor.</p>
 
-<p>There is a significant overlap between accessibility best practices and SEO best practices, and understanding this overlap makes both efforts more efficient.</p>
+<h2 id="accessibility-and-seo-the-overlap">How do accessibility and SEO overlap?</h2>
 
-<p><strong>Semantic HTML benefits both.</strong> Screen readers use heading hierarchy to create a navigable page outline. Search engines use heading hierarchy to understand content structure and topical relevance. When you write proper semantic HTML, both audiences benefit simultaneously. A page with clear <code>&lt;h2&gt;</code> headings that describe each section is easier for a screen reader user to navigate and easier for Google to understand and index.</p>
+<p><strong>Semantic HTML.</strong> Screen readers and search engines both use headings to understand a page. Clear <code>&lt;h2&gt;</code> sections help both.</p>
 
-<p><strong>Alt text serves double duty.</strong> Alt text makes images accessible to screen reader users and gives search engines textual context about image content. Good alt text that accurately describes the image helps with both accessibility and image search rankings. I write alt text for humans first, screen reader users, and then ensure it naturally includes relevant context that also serves SEO purposes.</p>
+<p><strong>Alt text.</strong> It makes images usable for screen reader users and gives search engines context. Write for people first.</p>
 
-<p><strong>Page speed connections.</strong> <a href="/blog/website-speed-optimization.html">Fast-loading pages</a> benefit both users with disabilities (who may be using older hardware or assistive technologies that add processing overhead) and search engine rankings through <a href="/blog/core-web-vitals-guide.html">Core Web Vitals</a>. Optimizations like efficient HTML, minimal JavaScript, and proper image handling improve accessibility and SEO simultaneously.</p>
+<p><strong>Speed.</strong> Light pages help people on older devices and with assistive technology, and they help <a href="/blog/core-web-vitals-guide.html">Core Web Vitals</a>.</p>
 
-<p><strong>Link text quality.</strong> Descriptive link text like "read our complete <a href="/blog/on-page-seo-guide.html">on-page SEO guide</a>" is essential for screen reader users who navigate by links and also provides keyword-rich anchor text that benefits SEO. Vague link text like "click here" or "read more" is bad for both accessibility and SEO.</p>
+<p><strong>Link text.</strong> "Read the <a href="/blog/on-page-seo-guide.html">on-page SEO guide</a>" tells both people and search engines where a link goes. "Click here" tells neither.</p>
 
-<h2 id="building-accessibility-into-your-workflow">Building Accessibility into Your Workflow</h2>
+<h2 id="building-accessibility-into-your-workflow">How do you build accessibility into your workflow?</h2>
 
-<p>The most cost-effective approach to accessibility is integrating it into every stage of your design and development process rather than treating it as a separate remediation effort at the end.</p>
+<p>Building it in from the start costs far less than fixing it after launch.</p>
 
-<p><strong>Design stage.</strong> Accessibility starts before a single line of code is written. During design, I verify color contrast for every text-background combination, ensure touch targets meet the 44 by 44 pixel minimum, design focus states for all interactive elements, plan the heading hierarchy, and consider how the layout will work for keyboard-only navigation. Catching accessibility issues in design is ten times cheaper than fixing them in development and a hundred times cheaper than fixing them after launch.</p>
+<p><strong>Design.</strong> Check contrast for every text pair, design focus states, plan the heading order, and size touch targets. WCAG 2.2 AA sets a minimum target size of 24 by 24 CSS pixels (with some exceptions). I design for 44 by 44 or larger, which matches WCAG's stricter AAA level and is easier on phones.</p>
 
-<p><strong>Development stage.</strong> During development, I use semantic HTML as my starting point, test keyboard navigation as I build each component, run axe DevTools after completing each section, and test with a screen reader before considering any component done. I have a personal checklist that I run through for every interactive component: Can I reach it with Tab? Can I activate it with Enter or Space? Does the screen reader announce its role, name, and state? Does it work without JavaScript? This systematic approach catches most issues before they reach code review.</p>
+<p><strong>Development.</strong> Start with semantic HTML, test the keyboard as you build each component, run axe after each section, and test with a screen reader before calling a component done. My checklist for each control: Can I reach it with Tab? Can I use it with Enter or Space? Does the screen reader announce its role, name, and state?</p>
 
-<p><strong>Code review stage.</strong> I include accessibility checks in my code review process. Every pull request is checked for proper semantic HTML, alt text on new images, labels on new form inputs, keyboard accessibility for new interactive elements, and color contrast for any new colors introduced. Having accessibility as a specific checklist item in code reviews prevents regression.</p>
+<p><strong>Code review.</strong> Check each pull request for semantic HTML, alt text, form labels, keyboard support, and the contrast of any new colors.</p>
 
-<p><strong>Ongoing monitoring.</strong> Accessibility is not a one-time achievement: it requires ongoing attention. New content, design updates, third-party widget additions, and CMS-managed content can all introduce accessibility issues. I run automated accessibility scans monthly and conduct more thorough manual audits quarterly. For sites with frequent content updates, I train content editors on accessibility basics: writing proper alt text, using heading hierarchy correctly, and creating descriptive link text.</p>
+<p><strong>Ongoing checks.</strong> New content, design changes, and third-party widgets can break accessibility. I run automated scans monthly and manual audits quarterly, and train content editors on alt text, heading order, and link text.</p>
 
-<h2 id="common-accessibility-mistakes-and-fixes">Common Accessibility Mistakes and Fixes</h2>
+<h2 id="common-accessibility-mistakes-and-fixes">What are the most common mistakes?</h2>
 
-<p>After auditing dozens of websites for accessibility, I have compiled a list of the most common issues I encounter. If you fix just these items, you will address the majority of accessibility barriers on most websites.</p>
+<p>After auditing dozens of websites, these are the problems I see most. Fixing them removes most barriers on most sites.</p>
 
-<p><strong>Missing or poor alt text.</strong> This is the single most common accessibility failure. Every informative image needs descriptive alt text. Every decorative image needs an empty <code>alt=""</code>. Alt text should describe what the image communicates, not just what it depicts. For <a href="/blog/mobile-first-web-design.html">responsive images</a> using <code>&lt;picture&gt;</code> elements, the alt attribute goes on the <code>&lt;img&gt;</code> element inside the <code>&lt;picture&gt;</code>.</p>
-
-<p><strong>Insufficient color contrast.</strong> Text below the 4.5:1 contrast threshold is difficult or impossible to read for users with low vision. Fix this by darkening text colors or lightening backgrounds until the ratio meets WCAG AA requirements. Do not reduce contrast for aesthetic reasons: readability is not negotiable.</p>
-
-<p><strong>Missing form labels.</strong> Every form input needs an associated visible label. Replace placeholder-only inputs with properly labeled inputs. This single change improves usability for all users while fixing a critical accessibility barrier for screen reader users.</p>
-
-<p><strong>Inaccessible custom components.</strong> Dropdown menus, modal dialogs, carousels, and accordions built with <code>&lt;div&gt;</code> elements and JavaScript click handlers are almost always inaccessible. Rebuild them using proper semantic HTML with appropriate ARIA attributes and keyboard event handlers, or use a tested component library like Radix UI or Headless UI that handles accessibility correctly.</p>
-
-<p><strong>No focus management.</strong> Removed or invisible focus indicators, focus that gets lost after dynamic content changes, modals that do not trap focus: these are all common issues that make keyboard navigation impossible or frustrating. Implement visible focus indicators using <code>:focus-visible</code>, manage focus programmatically when content changes dynamically, and trap focus within modal dialogs.</p>
-
-
+<ul>
+<li><strong>Missing or poor alt text.</strong> Describe what each informative image communicates. Use <code>alt=""</code> for decoration. In a <code>&lt;picture&gt;</code> element the alt goes on the inner <code>&lt;img&gt;</code>.</li>
+<li><strong>Low contrast.</strong> Darken the text or lighten the background until it reaches 4.5:1.</li>
+<li><strong>Missing form labels.</strong> Replace placeholder-only inputs with visible labels.</li>
+<li><strong>Inaccessible custom components.</strong> Menus, modals, carousels, and accordions built from <code>&lt;div&gt;</code>s. Rebuild them with semantic HTML and keyboard support, or use a tested library such as Radix UI or Headless UI.</li>
+<li><strong>No focus management.</strong> Hidden focus outlines, focus lost after content changes, and modals that leak focus. Use <code>:focus-visible</code>, move focus on purpose, and contain it in modals.</li>
+</ul>
 
 <div class="article-callout" role="complementary" aria-label="Key takeaway">
 <div class="article-callout-icon" aria-hidden="true">&#x1F4A1;</div>
 <div>
-<strong>The bottom line:</strong> Web accessibility is not optional, and it is not just about compliance. It is about building websites that work for the full spectrum of human ability. Start with semantic HTML, ensure keyboard navigation works, maintain color contrast standards, provide text alternatives for non-text content, and test with real assistive technologies. The effort pays for itself in broader reach, better SEO, improved usability for all users, and reduced legal risk. If you need help making your website accessible, <a href="/contact.html">get in touch</a> and we can discuss your specific needs.
+<strong>The bottom line:</strong> Aim for WCAG 2.2 Level AA. Start with semantic HTML, make everything work by keyboard, meet contrast rules, give text alternatives for images and media, and test with real assistive technology. You reach more people, improve SEO, and lower legal risk. If you need help making your site accessible, <a href="/contact.html">get in touch</a>.
 </div>
 </div>

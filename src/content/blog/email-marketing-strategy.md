@@ -11,6 +11,7 @@ excerpt: 'Build your list, segment effectively, design automated sequences, impr
 emoji: '📧'
 displayDate: 'April 10, 2026'
 noindex: true
+supersededBy: 'ai-email-marketing-automation'
 related:
   - 'ai-email-marketing-automation'
   - 'content-marketing-strategy'

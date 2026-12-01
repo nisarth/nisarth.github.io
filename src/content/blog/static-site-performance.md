@@ -1,196 +1,189 @@
 ---
 title: 'Why Static Sites Win: Performance, Security, and SEO Benefits'
-description: 'A deep dive into why static sites outperform dynamic CMS platforms on speed, security, and SEO. Covers Astro, Hugo, 11ty, Jamstack architecture, CDN deployment, and real-world benchmarks.'
+description: 'Why static sites beat most dynamic CMS sites on speed, security, and SEO, with this site as a measured example. Covers Astro, Hugo, 11ty, hosting, content editing, and when static is the wrong choice.'
 heading: 'Why Static Sites Win: Performance, Security, and SEO Benefits'
 category: 'Web Development'
 categorySlug: 'web-development'
 published: 2026-04-10
-modified: 2026-04-12
-readingTime: '14 min read'
-excerpt: 'Compare performance benchmarks, security posture, and SEO advantages of static sites vs dynamic CMS platforms to decide which approach fits your needs.'
+modified: 2026-12-01
+readingTime: '8 min read'
+excerpt: 'How static sites compare with dynamic CMS sites on speed, security, and SEO, using this site as a measured example, and when static is not the right fit.'
 emoji: '🏗'
 displayDate: 'April 10, 2026'
 related:
-  - 'website-speed-optimization'
   - 'core-web-vitals-guide'
-  - 'progressive-web-apps-guide'
+  - 'mobile-first-web-design'
+  - 'schema-markup-guide'
 speakable:
   - '.article-intro'
 toc:
   - id: 'what-makes-a-site-static'
-    text: 'What Makes a Site Static'
+    text: 'What makes a site static?'
   - id: 'the-performance-advantage'
-    text: 'The Performance Advantage'
+    text: 'Why are static sites faster?'
   - id: 'the-security-advantage'
-    text: 'The Security Advantage'
+    text: 'Why are static sites more secure?'
   - id: 'the-seo-advantage'
-    text: 'The SEO Advantage'
+    text: 'How do static sites help SEO?'
   - id: 'static-site-generators-compared'
-    text: 'Static Site Generators Compared'
+    text: 'Which static site generator should you use?'
   - id: 'hosting-and-deployment'
-    text: 'Hosting and Deployment'
+    text: 'Where should you host a static site?'
   - id: 'content-management-for-static-sites'
-    text: 'Content Management for Static Sites'
+    text: 'How do non-developers edit a static site?'
   - id: 'when-static-is-not-the-right-choice'
-    text: 'When Static Is Not the Right Choice'
+    text: 'When is static the wrong choice?'
   - id: 'migration-from-wordpress-to-static'
-    text: 'Migration from WordPress to Static'
+    text: 'How do you move from WordPress to static?'
   - id: 'building-a-static-site-from-scratch'
-    text: 'Building a Static Site from Scratch'
-  - id: 'the-future-of-static-sites'
-    text: 'The Future of Static Sites'
+    text: 'How do you build a static site from scratch?'
   - id: 'frequently-asked-questions'
     text: 'Frequently Asked Questions'
 faqs:
   - q: 'What is a static site and how is it different from a dynamic site?'
-    a: 'A static site consists of pre-built HTML, CSS, and JavaScript files that are served directly to the browser without any server-side processing. Every visitor receives the same files. A dynamic site like WordPress generates HTML on the server for each request by querying a database, processing PHP code, and assembling the page in real time. Static sites are faster because there is no server processing delay, more secure because there is no database or server-side code to exploit, and cheaper to host because they require minimal server resources. The trade-off is that content updates require a rebuild and deploy step rather than a simple CMS button click.'
-  - q: 'Can static sites handle dynamic features like forms and search?'
-    a: 'Yes, static sites can handle dynamic features through client-side JavaScript and third-party services. Contact forms can submit to services like Formspree, Netlify Forms, or a custom serverless function. Search can be implemented client-side using libraries like Pagefind or Lunr.js which build a search index at build time. Comments can use services like Giscus or Disqus. E-commerce can use Snipcart or Shopify''s Buy Button. Authentication can use Auth0 or Clerk. This approach - static HTML enhanced with targeted dynamic features - gives you the performance benefits of static delivery with the functionality of dynamic sites where you actually need it.'
-  - q: 'Which static site generator should I use in 2026?'
-    a: 'The best choice depends on your needs and technical background. Astro is my top recommendation for most projects because it supports multiple component frameworks, ships zero JavaScript by default, and handles content-heavy sites exceptionally well. Hugo is the fastest generator for pure build speed and works well for blogs and documentation. 11ty is the most flexible if you want minimal opinions about your stack. Next.js with static export is ideal if your team already knows React and you need some dynamic pages alongside static ones. For non-developers who need to edit content, I pair any of these with a headless CMS like Sanity, Contentful, or even a simple Markdown-based workflow.'
+    a: 'A static site is a set of pre-built HTML, CSS, and JavaScript files that a server or CDN sends straight to the browser. A dynamic site such as WordPress builds each page on the server when someone asks for it, by running code and querying a database. Static sites are usually faster, safer, and cheaper to host. The trade-off is that a content change needs a rebuild and deploy instead of a button click in a CMS.'
+  - q: 'Can static sites handle forms and search?'
+    a: 'Yes. Forms can post to a service such as Formspree or Netlify Forms, or to a small serverless function. Search can run in the browser with a library such as Pagefind, which builds its index at build time. Comments, payments, and logins can come from third-party services. You keep a fast static base and add dynamic parts only where you need them.'
+  - q: 'Which static site generator should I use?'
+    a: 'Astro is my usual pick because it ships no client JavaScript by default and handles content sites well. Hugo builds very large sites fastest. 11ty suits developers who want few rules. Next.js with static export fits teams who already use React and need some server-rendered pages. Pair any of them with a headless CMS or plain Markdown files for content.'
   - q: 'How much does it cost to host a static site?'
-    a: 'Static site hosting is remarkably affordable. GitHub Pages, Netlify, Vercel, and Cloudflare Pages all offer free tiers that handle most small to medium business sites comfortably. The free tiers typically include custom domain support, HTTPS certificates, and global CDN distribution. Even for high-traffic sites, costs are minimal compared to dynamic hosting - Netlify''s paid plans start at 19 USD per month with generous bandwidth allowances. Compare this to WordPress hosting which typically costs 20 to 50 USD per month for decent performance, plus ongoing costs for security plugins, backup solutions, and performance optimization tools. Static hosting is often 50 to 90 percent cheaper than equivalent dynamic hosting.'
+    a: 'Often nothing. GitHub Pages, Cloudflare Pages, Netlify, and Vercel all have free plans with custom domains and HTTPS. This site is hosted free on GitHub Pages. Paid plans exist for bigger teams or heavy traffic, so check each provider''s current pricing page before you choose.'
   - q: 'Are static sites good for SEO?'
-    a: 'Static sites are excellent for SEO. They deliver pre-rendered HTML that search engines can crawl immediately without waiting for JavaScript execution or server-side rendering. Page speed is inherently fast because files are served from a CDN with no database queries or server processing, which directly benefits Core Web Vitals scores. The clean HTML output gives you full control over meta tags, structured data, heading hierarchy, and semantic markup. Static sites also tend to have better uptime and reliability than dynamic sites, which means fewer crawl errors in Google Search Console. The main SEO consideration is ensuring your build process generates proper sitemaps, canonical URLs, and structured data for all pages.'
+    a: 'Yes. Crawlers get complete HTML without waiting for JavaScript. Pages load fast from a CDN, which helps Core Web Vitals. You control every tag, so titles, canonicals, and structured data are exactly what you write. Make sure your build also produces a sitemap, canonical URLs, and structured data for every page.'
 ---
 
-<p class="article-intro">The website you are reading right now is a static site. It is a collection of HTML, CSS, and JavaScript files served directly from a CDN: no WordPress, no database, no PHP processing on every page load. And it is blindingly fast. This site consistently scores 95 or above on Lighthouse performance audits, loads in under one second on most connections, and costs literally nothing to host on GitHub Pages. <strong>Static sites</strong> have made a dramatic comeback in the past few years, and for good reason. They are faster, more secure, cheaper to host, and better for SEO than most dynamic alternatives. They are not the right choice for every project, but for a surprisingly large number of websites, they are the best choice by a significant margin.</p>
+<p class="article-intro">Static sites win because they send pre-built files instead of building each page on request. That makes them faster, harder to hack, cheaper to host, and easy for search engines to read. This site is static, built with Astro and hosted free on GitHub Pages. In a Lighthouse test on 4 October 2026 its home page scored 97 for performance on mobile and 98 on desktop. Static is not right for every project, but it fits most marketing sites, blogs, portfolios, and documentation.</p>
 
-<p>I have built websites on WordPress, Webflow, Squarespace, custom Node.js backends, and various static site generators. After two and a half years of comparing real-world performance, security incidents, maintenance overhead, and client satisfaction across all of these approaches, I have become a strong advocate for static sites wherever the project requirements allow. This article explains why, with specific benchmarks, real examples, and an honest assessment of the trade-offs involved.</p>
+<p>I have built sites on WordPress, Webflow, Squarespace, custom Node.js backends, and several static site generators. Over two and a half years of comparing speed, security problems, upkeep, and client results, I now choose static wherever the project allows. This guide explains why, and where static falls short.</p>
 
-<h2 id="what-makes-a-site-static">What Makes a Site Static</h2>
+<h2 id="what-makes-a-site-static">What makes a site static?</h2>
 
-<p>To understand why static sites perform so well, you need to understand what happens when someone visits a dynamic site versus a static site.</p>
+<p>A static site does its work once, at build time. A dynamic site does it on every visit.</p>
 
-<p><strong>The dynamic site request cycle.</strong> When a visitor requests a page from a WordPress site, the server receives the request, executes PHP code, queries a MySQL database to retrieve content, processes the content through a theme template, assembles the final HTML, and sends it back to the browser. This process happens on every single page request for every single visitor. Even with caching plugins, the first request after a cache expiry triggers the full cycle. The server is doing meaningful computational work on every visit, and each step introduces potential latency, points of failure, and security vulnerabilities.</p>
+<p><strong>The dynamic request cycle.</strong> When someone opens a page on a WordPress site, the server runs PHP, queries a MySQL database, fills a theme template, and sends the HTML back. Caching plugins help, but the full cycle still runs whenever the cache is empty. Each step adds delay, a point of failure, and something to attack.</p>
 
-<p><strong>The static site request cycle.</strong> When a visitor requests a page from a static site, the CDN serves a pre-built HTML file directly. There is no database query, no server-side code execution, no template processing. The file already exists exactly as the browser needs it. The CDN node closest to the visitor serves it, which means a visitor in Mumbai gets the file from a Mumbai edge node, and a visitor in London gets it from a London edge node. The result is a response time measured in tens of milliseconds rather than hundreds of milliseconds or seconds.</p>
+<p><strong>The static request cycle.</strong> When someone opens a page on a static site, a CDN sends a file that already exists. There is no database query and no server code. The CDN node nearest the visitor serves it, so the response is usually fast wherever the visitor is.</p>
 
-<p><strong>Build time versus request time.</strong> Static sites move the computational work from request time to build time. When I update content on this site, the static site generator processes all the Markdown files, applies templates, generates HTML pages, optimizes images, and outputs a folder of ready-to-serve files. This build process takes a few seconds. Then those files are deployed to the CDN, and from that point, every visitor gets the same pre-built files with zero server-side processing. The work happens once during the build, not thousands of times per day during requests.</p>
+<p><strong>Build time instead of request time.</strong> When I update this site, the generator turns Markdown into HTML pages, applies templates, and outputs a folder of ready files. Those files go to the host, and every visitor gets the same files with no server processing.</p>
 
-<h2 id="the-performance-advantage">The Performance Advantage</h2>
+<h2 id="the-performance-advantage">Why are static sites faster?</h2>
 
-<p>Performance is where static sites make the most dramatic difference, and the numbers are not subtle.</p>
+<p>Less work per request means faster pages. Here is what that looks like on this site.</p>
 
-<p><strong>Real benchmarks from my projects.</strong> I migrated a client's company website from WordPress (hosted on a managed provider with server-side caching) to a static site built with Astro (hosted on Cloudflare Pages). The results: Time to First Byte dropped from 380 milliseconds to 18 milliseconds. Largest Contentful Paint dropped from 2.8 seconds to 0.9 seconds. Total page weight dropped from 1.4 megabytes to 280 kilobytes. The Lighthouse performance score went from 72 to 98. These are not cherry-picked numbers from ideal conditions: they are averages from real-user Chrome User Experience Report data over a 28-day period.</p>
+<p><strong>A worked example: this website.</strong> This site is an Astro static build. I measured the live home page with Lighthouse 12.8 on 4 October 2026. The full write-up is in the <a href="/work/this-website.html">case study for this website</a>.</p>
 
-<p><strong>CDN-native architecture.</strong> Static files are perfectly suited for CDN distribution because they are the same for every visitor. A CDN with 200 global edge nodes means your site is effectively hosted in 200 locations simultaneously. Dynamic sites can use CDNs too, but caching dynamic content is complex: you need to handle cache invalidation when content changes, avoid caching personalized content, and manage cache headers carefully. With static sites, every file is cacheable by default, and cache invalidation is simple: deploy new files, and the old ones are replaced.</p>
+<table>
+<thead>
+<tr><th>Measure</th><th>Mobile</th><th>Desktop</th></tr>
+</thead>
+<tbody>
+<tr><td>Lighthouse performance</td><td>97</td><td>98</td></tr>
+<tr><td>Largest Contentful Paint</td><td>1.7 s</td><td>0.5 s</td></tr>
+<tr><td>Cumulative Layout Shift</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
 
-<p><strong>Zero server overhead.</strong> A static site has no server to scale, no database to tune, and no application code to optimize. Whether you get 10 visitors or 100,000 visitors in a day, the performance is identical because the CDN handles the distribution. I have seen WordPress sites buckle under traffic spikes during marketing campaigns because the server could not handle the concurrent database queries. Static sites handle traffic spikes gracefully by design: the CDN is built for exactly this purpose.</p>
+<p>The home page loads 50 KB in total, with about 2.5 KB of its own JavaScript. Google counts a Largest Contentful Paint of 2.5 seconds or less as good, and a layout shift score of 0.1 or less as good (<a href="https://web.dev/articles/vitals">web.dev, Core Web Vitals</a>). The site clears both. Lighthouse scores can move by a point or two between runs.</p>
 
-<p><strong>Core Web Vitals performance.</strong> Static sites have an inherent advantage in <a href="/blog/website-speed-optimization.html">Core Web Vitals</a> assessments. The fast TTFB directly improves LCP. The minimal JavaScript (Astro ships zero JS by default) keeps INP responsive. The pre-built HTML eliminates layout shifts caused by client-side rendering. For my static site projects, passing all Core Web Vitals thresholds is the norm rather than the exception. With WordPress, it requires deliberate optimization effort to achieve the same scores.</p>
+<p><strong>A client migration.</strong> I moved a client's company site from WordPress on a managed host with server caching to Astro on Cloudflare Pages. Time to First Byte fell from 380 ms to 18 ms. Largest Contentful Paint fell from 2.8 s to 0.9 s. Page weight fell from 1.4 MB to 280 KB. The Lighthouse performance score went from 72 to 98.</p>
 
-<h2 id="the-security-advantage">The Security Advantage</h2>
+<p><strong>Built for CDNs.</strong> Static files are the same for every visitor, so a CDN can cache all of them. Dynamic sites can use CDNs too, but you must handle cache rules, personal content, and cache clearing. With static files, you deploy new files and the old ones are replaced.</p>
 
-<p>Security is the second major advantage of static sites, and it is an advantage that most people underestimate until they have dealt with a hacked WordPress installation.</p>
+<p><strong>No server to overload.</strong> There is no database to tune and no app server to scale. A traffic spike is the CDN's job. I have seen WordPress sites slow down or fail during campaigns because the server could not keep up with database queries.</p>
 
-<p><strong>No attack surface.</strong> A static site has no database to inject, no admin panel to brute-force, no file upload endpoints to exploit, no PHP vulnerabilities to patch, and no plugins with security holes. The attack surface is essentially zero. The only thing an attacker can target is the CDN infrastructure itself, which is managed by companies like Cloudflare, AWS, and Netlify with security teams far more capable than any individual site owner.</p>
+<p><strong>Core Web Vitals.</strong> A fast first byte helps <a href="/blog/core-web-vitals-guide.html">Core Web Vitals</a> such as LCP. Little JavaScript keeps Interaction to Next Paint (good at 200 ms or less) low. Pre-built HTML avoids layout shifts caused by content that renders late. On my static projects, passing all three is normal. On WordPress it usually takes deliberate work.</p>
 
-<p><strong>WordPress security reality.</strong> WordPress powers roughly 40 percent of the web, which makes it the most targeted CMS by a massive margin. WPScan's vulnerability database lists over 50,000 known WordPress vulnerabilities across core, themes, and plugins. I have had three clients come to me after their WordPress sites were hacked, in each case through vulnerable plugins. One had their site injected with pharmaceutical spam links that tanked their SEO rankings for months. Another had customer data exposed through a plugin vulnerability. These incidents are not rare: Sucuri's annual hacked website report consistently shows WordPress accounting for over 90 percent of cleaned infections.</p>
+<h2 id="the-security-advantage">Why are static sites more secure?</h2>
 
-<p><strong>No maintenance patching.</strong> A WordPress site requires constant security updates: core updates, theme updates, plugin updates, and PHP version updates. Miss an update and you are running known-vulnerable software. Static sites require no security patching because there is no server-side software to patch. The HTML files sitting on the CDN do not have vulnerabilities. This eliminates an entire category of ongoing maintenance and risk.</p>
+<p><strong>Little to attack.</strong> A static site has no database to inject, no admin login to brute-force, no upload form to abuse, and no plugins to exploit. What remains is the hosting platform, which large providers run with dedicated security teams.</p>
 
-<p><strong>Supply chain simplicity.</strong> A typical WordPress site depends on 10 to 30 plugins, each maintained by different developers with different security practices. Each plugin is a potential vulnerability in your supply chain. A static site has dependencies too, the build tools and any JavaScript libraries you include, but these are development dependencies that run on your machine during the build, not production dependencies that run on a publicly accessible server. The deployed static files have no external dependencies at all.</p>
+<p><strong>The WordPress reality.</strong> WordPress runs about 38 percent of all websites (<a href="https://w3techs.com/technologies/details/cm-wordpress">W3Techs, December 2026</a>), so it is a common target. Three clients came to me after their WordPress sites were hacked, each time through a vulnerable plugin. One had spam links injected that hurt its rankings for months. Another had customer data exposed.</p>
 
-<h2 id="the-seo-advantage">The SEO Advantage</h2>
+<p><strong>No server patching.</strong> WordPress needs regular core, theme, plugin, and PHP updates. Miss one and you may run known-vulnerable code. Static files on a CDN have no server software for you to patch.</p>
 
-<p>Static sites offer several meaningful SEO advantages that stem directly from their performance and architectural characteristics.</p>
+<p><strong>Simpler dependencies.</strong> A static site still has dependencies, such as the build tools and any JavaScript libraries you add. But build tools run on your machine or in CI, not on a public server. Keep them updated, and keep client-side libraries few.</p>
 
-<p><strong>Pre-rendered HTML for crawlers.</strong> Search engine crawlers receive complete, pre-rendered HTML from a static site: exactly the same as what a browser receives. There is no JavaScript rendering dependency, no delayed content loading, and no hydration step. Googlebot can immediately read and index all content without waiting for client-side rendering. This eliminates the <a href="/blog/technical-seo-audit-checklist-2026.html">JavaScript rendering issues</a> that affect many React, Vue, and Angular sites.</p>
+<h2 id="the-seo-advantage">How do static sites help SEO?</h2>
 
-<p><strong>Consistent fast performance.</strong> Page speed is a confirmed ranking factor, and Core Web Vitals are a confirmed ranking signal. Static sites achieve excellent scores on both without special optimization because the architecture inherently eliminates the most common performance bottlenecks. When every page on your site loads in under one second, you start every ranking competition with a performance advantage.</p>
+<p><strong>Complete HTML for crawlers.</strong> Crawlers get the same full HTML a browser gets. There is no wait for JavaScript to render the content, which avoids the <a href="/blog/technical-seo-audit-checklist-2026.html">JavaScript rendering issues</a> some React, Vue, and Angular sites have.</p>
 
-<p><strong>Full control over markup.</strong> Static site generators give you complete control over the HTML output. You decide exactly what tags appear on every page, how structured data is implemented, where canonical tags point, and how internal links are structured. There are no WordPress plugins adding unexpected markup, no theme functions injecting scripts, and no database-driven template quirks to work around. I implement <a href="/blog/schema-markup-guide.html">schema markup</a>, meta tags, and semantic HTML exactly the way I want for every page.</p>
+<p><strong>Fast pages.</strong> Google says good Core Web Vitals and other page experience aspects align with what its core ranking systems seek to reward (<a href="https://developers.google.com/search/docs/appearance/core-web-vitals">Google Search Central</a>). Speed will not outrank better content, but it removes a handicap.</p>
 
-<p><strong>Reliable uptime.</strong> CDN-hosted static sites have effectively 100 percent uptime. Crawl errors caused by server outages, database timeouts, or application crashes simply do not happen. When Googlebot visits your site, the page is always there, always fast, and always returning a 200 status code. Reliable availability builds crawl trust over time, which can influence crawl frequency and indexation speed.</p>
+<p><strong>Full control over markup.</strong> You decide every tag: titles, canonicals, headings, internal links, and <a href="/blog/schema-markup-guide.html">schema markup</a>. No plugin adds markup you did not ask for. Every page on this site carries its own structured data, written into the templates.</p>
 
-<h2 id="static-site-generators-compared">Static Site Generators Compared</h2>
+<p><strong>Reliable uptime.</strong> With no database or app server, there are fewer ways for a page to fail. When Googlebot visits, the page is there and returns a 200 status.</p>
 
-<p>The static site generator (SSG) landscape has matured significantly. Here is my assessment of the major options in 2026 based on real project experience.</p>
+<h2 id="static-site-generators-compared">Which static site generator should you use?</h2>
 
-<p><strong>Astro</strong> is my primary recommendation for most projects. It supports content written in Markdown or MDX, allows you to use React, Vue, Svelte, or plain HTML components, and ships zero client-side JavaScript by default. You opt into JavaScript interactivity only where you need it using Astro's "island" architecture. Build times are fast, the developer experience is excellent, and the output is clean, semantic HTML. I used Astro for a 200-page documentation site that builds in 8 seconds and scores 100 on Lighthouse. For content sites, marketing sites, portfolios, and blogs, Astro is hard to beat.</p>
+<p><strong>Astro</strong> is my main recommendation. It takes Markdown or MDX, lets you use React, Vue, Svelte, or plain HTML components, and ships no client JavaScript unless you opt in. I used Astro for a 200-page documentation site that builds in 8 seconds and scored 100 on Lighthouse. This site is also built with Astro.</p>
 
-<p><strong>Hugo</strong> is the speed champion for pure build performance. Written in Go, Hugo can build thousands of pages in seconds. A 10,000-page site that takes Hugo 5 seconds might take other generators 2 to 3 minutes. If your site has a very large number of pages and build speed is critical, Hugo is the right choice. The templating language (Go templates) has a steeper learning curve than JSX or Markdown, but once you are comfortable with it, Hugo is incredibly productive. I use Hugo for documentation-heavy projects and blogs with large archives.</p>
+<p><strong>Hugo</strong> is the fastest at building very large sites. It is written in Go, and its templates take longer to learn than JSX or Markdown. I use it for documentation-heavy projects and blogs with large archives.</p>
 
-<p><strong>11ty (Eleventy)</strong> is the most flexible and unopinionated SSG. It supports multiple templating languages (Nunjucks, Liquid, Markdown, JavaScript), has a minimal core with a powerful plugin system, and does not require any client-side JavaScript. 11ty is ideal for developers who want maximum control over the build pipeline without framework overhead. I reach for 11ty when I need to do something unusual that other generators make difficult: custom data sources, complex template inheritance patterns, or highly customized build pipelines.</p>
+<p><strong>11ty (Eleventy)</strong> is the most flexible. It supports several template languages and adds no client JavaScript. I reach for it when a project needs unusual data sources or a custom build pipeline.</p>
 
-<p><strong>Next.js with static export</strong> makes sense when your project includes some pages that need server-side rendering or API routes alongside static pages. Next.js can statically generate pages at build time while also supporting server-rendered pages, API endpoints, and middleware. If your team already knows React and the project has a mix of static and dynamic requirements, Next.js provides a unified framework that handles both. The trade-off is heavier output, even static Next.js pages include the React runtime, which adds JavaScript overhead compared to pure static generators.</p>
+<p><strong>Next.js with static export</strong> fits teams that already use React and need some server-rendered pages or API routes next to static ones. The cost is more JavaScript, because pages include the React runtime.</p>
 
-<p><strong>Gatsby</strong> was a pioneer in the Jamstack space but has lost momentum. Build times are slow for large sites, the plugin ecosystem has quality inconsistencies, and the developer experience has not kept pace with Astro and Next.js. I no longer recommend Gatsby for new projects, though existing Gatsby sites can be maintained effectively.</p>
+<p><strong>Gatsby</strong> was an early leader but has lost momentum. I no longer suggest it for new projects, though existing Gatsby sites can be kept running.</p>
 
-<h2 id="hosting-and-deployment">Hosting and Deployment</h2>
+<h2 id="hosting-and-deployment">Where should you host a static site?</h2>
 
-<p>Static site hosting in 2026 is cheap, reliable, and remarkably easy to set up. Most hosting platforms offer CI/CD integration that automatically builds and deploys your site when you push code to a Git repository.</p>
+<p>Most hosts build and deploy your site each time you push to a Git repository. Free plans change, so check each provider's current limits.</p>
 
-<p><strong>GitHub Pages</strong> is what I use for this site. It is free, supports custom domains with HTTPS, and deploys automatically from a GitHub repository using GitHub Actions. The CDN performance is solid, and for personal sites, portfolios, and small business sites, it is hard to justify paying for hosting when GitHub Pages does the job well. The main limitation is that it only supports static files: there is no server-side functionality, no serverless functions, and no form handling.</p>
+<p><strong>GitHub Pages</strong> hosts this site for free, with a custom domain, HTTPS, and deploys through GitHub Actions. It serves only static files: no serverless functions and no form handling.</p>
 
-<p><strong>Cloudflare Pages</strong> is my top recommendation for client projects. The free tier is generous (unlimited sites, unlimited bandwidth, 500 builds per month), the global CDN is among the fastest available, and the integration with Cloudflare Workers allows you to add serverless functionality when needed. The build system supports all major static site generators out of the box, and deployments are fast. For a recent client project, page loads from India are consistently under 100 milliseconds thanks to Cloudflare's extensive edge network.</p>
+<p><strong>Cloudflare Pages</strong> is my usual pick for client projects. It has a generous free plan, a large global network, and Cloudflare Workers for serverless code when you need it. On one recent client project, page loads from India are consistently under 100 ms.</p>
 
-<p><strong>Netlify</strong> offers the most complete platform with built-in form handling, identity management, serverless functions, and A/B testing via split testing. The free tier covers most small sites comfortably. The developer experience is excellent: deploy previews for pull requests, automatic branch deployments, and one-click rollbacks make the workflow smooth. I use Netlify when clients need form handling or serverless functions alongside their static site.</p>
+<p><strong>Netlify</strong> adds form handling, serverless functions, deploy previews, and one-click rollbacks. I use it when a client needs forms or functions next to a static site.</p>
 
-<p><strong>Vercel</strong> is optimized for Next.js but works well with any static site generator. The performance is excellent, and the integration with Next.js features like incremental static regeneration makes it the obvious choice for Next.js projects. The free tier is suitable for personal and hobby projects, but the pricing for commercial use starts earlier than Cloudflare Pages or Netlify.</p>
+<p><strong>Vercel</strong> is built around Next.js but works with any generator. Its free plan is for personal, non-commercial use, so business sites need a paid plan.</p>
 
-<h2 id="content-management-for-static-sites">Content Management for Static Sites</h2>
+<h2 id="content-management-for-static-sites">How do non-developers edit a static site?</h2>
 
-<p>The biggest objection I hear about static sites is "but my client needs to edit content easily." This is a valid concern, but it has excellent solutions in 2026.</p>
+<p>The most common objection I hear is "my team needs to edit content easily." There are good answers.</p>
 
-<p><strong>Headless CMS options.</strong> A headless CMS provides a content editing interface while delivering content via API to your static site generator. Sanity offers a highly customisable editing experience with a generous free tier. Contentful is the enterprise standard with robust content modeling. Strapi is an open-source option you can self-host. Decap CMS (formerly Netlify CMS) provides a Git-based editing interface that commits content changes directly to your repository. For most of my client projects, I pair Astro with Sanity, which gives content editors a familiar editing experience while maintaining all the performance benefits of static output.</p>
+<p><strong>Headless CMS.</strong> A headless CMS gives editors a familiar interface and sends content to the build. Sanity, Contentful, and Strapi are common choices. Decap CMS commits edits straight to the Git repository. For most of my client projects I pair Astro with Sanity.</p>
 
-<p><strong>Markdown-based workflows.</strong> For technically comfortable clients or internal teams, Markdown files in a Git repository is the simplest and most reliable content management approach. There is no CMS to maintain, no API to manage, and no additional cost. Content lives in the same repository as the code, version-controlled with full history. For my own blog, I write articles in Markdown, push to GitHub, and the site rebuilds automatically. The simplicity is hard to overstate.</p>
+<p><strong>Markdown in Git.</strong> For technical teams, Markdown files in the repository are the simplest option: no CMS to run, no extra cost, and full version history. This blog works that way. I write a post in Markdown, push it, and the site rebuilds.</p>
 
-<p><strong>Visual editing.</strong> Several platforms now offer visual editing for static sites: you edit the content on a live preview of the page, and the changes are committed to the repository and trigger a rebuild. Stackbit (now Netlify Create) and TinaCMS both provide this experience. It is the closest you can get to the WordPress "what you see is what you get" editing experience while still deploying a static site.</p>
+<p><strong>Visual editing.</strong> Tools such as TinaCMS let editors change text on a live preview, then commit the change and trigger a rebuild. It is the closest thing to WordPress-style editing on a static site.</p>
 
-<h2 id="when-static-is-not-the-right-choice">When Static Is Not the Right Choice</h2>
+<h2 id="when-static-is-not-the-right-choice">When is static the wrong choice?</h2>
 
-<p>I am a strong advocate for static sites, but I am also honest about their limitations. There are legitimate scenarios where a dynamic approach is more appropriate.</p>
+<p><strong>Constant user content.</strong> A forum or review site that changes every minute would need constant rebuilds. A server that renders on request is more practical. Many sites can mix the two: static pages with comments loaded by JavaScript.</p>
 
-<p><strong>User-generated content at scale.</strong> If your site relies heavily on user-generated content (comments, reviews, forum posts, social feeds) that updates continuously, the static rebuild cycle becomes a bottleneck. A forum that gets 100 new posts per hour would need to rebuild constantly to stay current. In these cases, a dynamic server that renders content on request is more practical. That said, many sites with user-generated content can use a hybrid approach: static pages with dynamic comment sections loaded via JavaScript.</p>
+<p><strong>Personal content.</strong> Dashboards, feeds, and account pages differ for every user, so there is no single page to pre-build. The marketing pages, blog, and docs around them can still be static.</p>
 
-<p><strong>Personalized content.</strong> If every user sees different content based on their account, preferences, or history (like a dashboard, a social feed, or a recommendation engine), static generation does not work because there is no single version of the page to pre-build. These features inherently require server-side or client-side dynamic rendering. However, even personalized applications often have marketing pages, blog posts, and documentation that can be static.</p>
+<p><strong>Huge catalogs that change often.</strong> A store with hundreds of thousands of products and hourly price changes would face long rebuilds. Incremental regeneration in Next.js helps, but server rendering with caching may be simpler at that size.</p>
 
-<p><strong>Very large sites with frequent updates.</strong> A site with 500,000 product pages that change prices hourly is not a good candidate for full static generation because rebuild times become impractical. Next.js's Incremental Static Regeneration (ISR) can help by regenerating pages on demand, but at that scale, a server-rendered approach with aggressive caching might be simpler. For sites under 10,000 pages with daily or weekly updates, static generation works well.</p>
+<p><strong>Teams that will not change.</strong> If a content team is settled in WordPress and does not want to move, forcing a migration can cost more than it saves. In that case I tune the WordPress site instead: better hosting, caching, fewer plugins, and a light theme.</p>
 
-<p><strong>Non-technical content editors who resist change.</strong> If your content team is deeply embedded in WordPress and the organization has no appetite for change, forcing a static site migration will create friction that outweighs the benefits. In these cases, I recommend optimizing the WordPress installation (proper hosting, aggressive caching, minimal plugins, and a lightweight theme) rather than fighting an uphill battle for a static migration.</p>
+<h2 id="migration-from-wordpress-to-static">How do you move from WordPress to static?</h2>
 
-<h2 id="migration-from-wordpress-to-static">Migration from WordPress to Static</h2>
+<p>For sites that do not need WordPress's dynamic features, this is my process.</p>
 
-<p>For clients whose sites do not need WordPress's dynamic capabilities, I have developed a reliable migration process.</p>
+<p><strong>Export the content.</strong> I export posts and pages with the WordPress export tool or REST API and convert them to Markdown with a script that keeps the title, date, categories, tags, and author. Images go into an asset folder, and internal links are rewritten. For a site with 50 to 100 pages this usually takes one to two hours.</p>
 
-<p><strong>Content export.</strong> I export all WordPress content using the built-in export tool or the REST API, then convert posts and pages to Markdown using a script that preserves front matter (title, date, categories, tags, author). Images are downloaded and organized into an asset directory. Internal links are rewritten to match the new URL structure. This step typically takes one to two hours for a site with 50 to 100 pages.</p>
+<p><strong>Rebuild the templates.</strong> I rebuild the design as components (header, footer, post layout, page layout) in the new generator. The CSS often carries over with small changes.</p>
 
-<p><strong>Template recreation.</strong> I rebuild the design in the chosen static site generator, matching the existing visual design unless the client wants a redesign as part of the migration. Astro's component-based architecture makes this straightforward: I create components for the header, footer, blog post layout, page layout, and any reusable sections. The CSS often carries over with minimal changes.</p>
+<p><strong>Keep every URL.</strong> This matters most for SEO. Each old URL must stay the same or 301-redirect to its new address. I export the full URL list, map each one, and set redirects where needed, for example in a Netlify <code>_redirects</code> file or <code>vercel.json</code>. Then I crawl both versions with Screaming Frog and compare. On this site, no published URL changed in the rebuild.</p>
 
-<p><strong>URL structure preservation.</strong> This is critical for SEO. Every existing URL must either remain the same in the static site or have a proper 301 redirect to its new location. I export the full URL list from the WordPress site, map each URL to its static equivalent, and set up redirects for any URLs that change. Most static hosting platforms support redirect files (a <code>_redirects</code> file on Netlify, or redirect rules in <code>vercel.json</code>). I verify the migration by crawling both versions with Screaming Frog and comparing the results.</p>
+<p><strong>Switch DNS.</strong> I deploy, connect the domain, check HTTPS, and update DNS. I keep the old WordPress site on a temporary address for 30 days in case anything was missed.</p>
 
-<p><strong>DNS and deployment.</strong> Once the static site is built and tested, I deploy it to the hosting platform, configure the custom domain, verify HTTPS is working, and update the DNS records. The DNS change propagation means there is a brief period where some visitors see the old site and some see the new site, but this resolves within 24 to 48 hours. I keep the WordPress installation running on a temporary URL for 30 days as a fallback in case anything was missed during migration.</p>
+<h2 id="building-a-static-site-from-scratch">How do you build a static site from scratch?</h2>
 
-<h2 id="building-a-static-site-from-scratch">Building a Static Site from Scratch</h2>
+<p><strong>Start with Astro.</strong> A new Astro project works within minutes. Each file in <code>src/pages</code> becomes a page, layouts wrap shared parts, and components can be Astro, React, Vue, Svelte, or plain HTML.</p>
 
-<p>If you are starting a new project and want to go static, here is the stack I recommend in 2026.</p>
+<p><strong>Use content collections.</strong> Define a schema for your posts (title, date, description, category) and Astro checks every file against it at build time. This blog uses that setup.</p>
 
-<p><strong>Astro as the generator.</strong> Install Astro, create a new project, and you have a working static site in under a minute. The file-based routing means creating a new page is as simple as adding an HTML or Markdown file in the <code>src/pages</code> directory. Layouts are reusable templates that wrap your page content. Components can be written in Astro's own template syntax, React, Vue, Svelte, or plain HTML.</p>
+<p><strong>Let the build handle images.</strong> Astro's image component outputs modern formats such as WebP and AVIF in several sizes, with <code>width</code> and <code>height</code> set to prevent layout shift. See the <a href="/blog/image-seo-optimization.html">image SEO guide</a> for alt text and file names.</p>
 
-<p><strong>Content collections for blog posts.</strong> Astro's content collections feature lets you define a schema for your content (required fields, data types, defaults) and query it with type-safe functions. For a blog, you define a collection of Markdown files with front matter for title, date, description, tags, and category. The build process validates every content file against the schema and generates type-safe APIs for querying and displaying the content.</p>
+<p><strong>Automate deploys.</strong> A GitHub Actions workflow installs, builds, and deploys on every push to the main branch. On my projects this takes 30 to 90 seconds. Pull requests can get their own preview URLs for review before merging.</p>
 
-<p><strong>Automatic image optimization.</strong> Astro's built-in image component automatically generates responsive images in multiple sizes and formats (WebP, AVIF), adds proper <code>width</code> and <code>height</code> attributes, and supports lazy loading. This eliminates the need for manual image optimization, which is one of the most time-consuming tasks in <a href="/blog/website-speed-optimization.html">web performance work</a>.</p>
-
-<p><strong>Deployment pipeline.</strong> I set up a GitHub Actions workflow that triggers on every push to the main branch. The workflow installs dependencies, builds the site, and deploys the output to the hosting platform. The entire pipeline takes 30 to 90 seconds depending on site size. Every push to main is a production deployment. For staging, I use branch deploys: every pull request gets its own preview URL for review before merging.</p>
-
-<h2 id="the-future-of-static-sites">The Future of Static Sites</h2>
-
-<p>Static sites are not going backwards. The trend toward edge computing, serverless architectures, and build-time optimization continues to strengthen the static site approach.</p>
-
-<p><strong>Edge-first is the new default.</strong> The computing industry is moving processing closer to the user, from centralized servers to CDN edge nodes. Static sites were edge-first before it was a buzzword. As edge computing matures, the line between static and dynamic blurs further. Cloudflare Workers, Netlify Edge Functions, and Vercel Edge Functions allow you to add dynamic behavior at the edge without a traditional server, combining the speed of static delivery with the flexibility of server-side logic.</p>
-
-<p><strong>AI and static sites.</strong> AI-powered content generation and personalization can work with static sites through build-time generation and client-side enrichment. You can generate content variations at build time, implement client-side personalization with JavaScript, and use edge functions for light server-side personalization. The <a href="/blog/progressive-web-apps-guide.html">progressive enhancement approach</a>, start with a fast static base and add dynamic capabilities where needed, aligns perfectly with how modern web architecture is evolving.</p>
-
-<p><strong>The build-time economy.</strong> As static site generators become more sophisticated, more work moves to build time. Image optimization, CSS purging, HTML minification, sitemap generation, RSS feed creation, search index building: all of these happen during the build rather than at request time. This trend will continue, with build-time processing handling increasingly complex tasks that currently require server-side runtime processing.</p>
-
-
+<p>If you want a static site built or an existing site moved, see my <a href="/services/web-development.html">web development service</a>.</p>
 
 <div class="article-callout" role="complementary" aria-label="Key takeaway">
 <div class="article-callout-icon" aria-hidden="true">&#x1F4A1;</div>
 <div>
-<strong>The bottom line:</strong> Static sites are not a step backwards. They are a step forward. They take the best parts of modern web development (component architectures, build pipelines, CDN distribution) and eliminate the worst parts (server-side vulnerabilities, database dependencies, hosting complexity). For marketing sites, blogs, portfolios, documentation, and many business websites, static is the fastest, most secure, and most cost-effective approach available. If you are curious whether your site would benefit from going static, <a href="/contact.html">reach out for a free assessment</a>.
+<strong>The bottom line:</strong> Static sites do their work at build time, so visitors get fast, safe pages with little to break. For marketing sites, blogs, portfolios, and docs, static is usually the best choice. If you want to know whether your site would benefit, <a href="/contact.html">get in touch for a free assessment</a>.
 </div>
 </div>
