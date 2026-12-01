@@ -1,6 +1,6 @@
 ---
 title: 'Entity SEO and the Knowledge Graph: Building Your Digital Identity'
-description: 'Learn what entities are, how Google''s Knowledge Graph links facts about them, and how to make your business a clear entity with consistent facts, structured data, and sameAs links, for both search and AI tools.'
+description: 'What entities are, how Google''s Knowledge Graph links facts, and how to make your business a clear entity with consistent facts and sameAs links.'
 heading: 'Entity SEO and the Knowledge Graph: Building Your Digital Identity'
 category: 'GEO'
 categorySlug: 'geo'

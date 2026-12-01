@@ -1,6 +1,6 @@
 ---
 title: 'Link Building Strategies That Work Without Breaking Google''s Rules'
-description: 'Link building methods that earn real links: guest contributions, digital PR, journalist requests, broken link and resource page outreach, linkable assets, podcasts, and competitor gaps, plus what Google treats as link spam.'
+description: 'Link building methods that earn real links: guest contributions, digital PR, journalist requests, broken link outreach, linkable assets, and what to avoid.'
 heading: 'Link Building Strategies That Work Without Breaking Google''s Rules'
 category: 'SEO'
 categorySlug: 'seo'

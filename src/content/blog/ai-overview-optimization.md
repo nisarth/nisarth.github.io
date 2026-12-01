@@ -1,6 +1,6 @@
 ---
 title: 'Google AI Overviews and AI Mode: How to Get Your Content Cited'
-description: 'How Google picks sources for AI Overviews and AI Mode, what content gets cited, what structured data does and does not do, and how to track results in Search Console.'
+description: 'How Google picks sources for AI Overviews and AI Mode, what content gets cited, what structured data does and does not do, and how to track results.'
 heading: 'Google AI Overviews and AI Mode: How to Get Your Content Cited'
 category: 'GEO'
 categorySlug: 'geo'

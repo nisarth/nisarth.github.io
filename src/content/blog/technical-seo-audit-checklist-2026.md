@@ -1,6 +1,6 @@
 ---
 title: 'Technical SEO Audit: Why Each Check Matters and How to Run It'
-description: 'How to run a technical SEO audit: crawling and indexing, site structure, Core Web Vitals, mobile, HTTPS, structured data, hreflang, JavaScript, and AI crawlers, with the free tools to use.'
+description: 'How to run a technical SEO audit: crawling, indexing, site structure, Core Web Vitals, mobile, HTTPS, structured data, hreflang, and AI crawlers.'
 heading: 'Technical SEO Audit: Why Each Check Matters and How to Run It'
 category: 'SEO'
 categorySlug: 'seo'

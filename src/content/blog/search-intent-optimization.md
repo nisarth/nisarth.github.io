@@ -1,6 +1,6 @@
 ---
 title: 'Search Intent: How to Match Content to What Users Actually Want'
-description: 'How to read search intent from the results page and build the page type searchers expect: informational, navigational, commercial, and transactional intent, mixed queries, and intent shifts.'
+description: 'How to read search intent from the results page and build the page type searchers expect, for informational, commercial, and transactional queries.'
 heading: 'Search Intent: How to Match Content to What Users Actually Want'
 category: 'SEO'
 categorySlug: 'seo'

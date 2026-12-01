@@ -1,6 +1,6 @@
 ---
 title: 'SEO for Startups: How to Build Organic Growth from Zero'
-description: 'A practical SEO plan for startups with no authority: technical basics, keywords you can win, content, first backlinks, what to measure, realistic timelines, and budget.'
+description: 'A practical SEO plan for startups with no authority: technical basics, keywords you can win, content, first backlinks, what to measure, and timelines.'
 heading: 'SEO for Startups: How to Build Organic Growth from Zero'
 category: 'SEO'
 categorySlug: 'seo'

@@ -1,6 +1,6 @@
 ---
 title: 'Why Static Sites Win: Performance, Security, and SEO Benefits'
-description: 'Why static sites beat most dynamic CMS sites on speed, security, and SEO, with this site as a measured example. Covers Astro, Hugo, 11ty, hosting, content editing, and when static is the wrong choice.'
+description: 'Why static sites beat most dynamic CMS sites on speed, security, and SEO, with this site as a measured example, and when static is the wrong choice.'
 heading: 'Why Static Sites Win: Performance, Security, and SEO Benefits'
 category: 'Web Development'
 categorySlug: 'web-development'

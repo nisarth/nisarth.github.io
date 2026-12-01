@@ -42,7 +42,7 @@ export const services: ServiceRecord[] = [
     outcome: 'rank in Google for the searches that bring real leads',
     title: 'SEO Services for Businesses | Nisarth Patel',
     description:
-      'SEO services that help your business rank in Google for the searches your buyers actually type. Technical audits, content, and on-page work that drives organic leads.',
+      'SEO services that help your business rank in Google for the searches your buyers type. Technical audits, content, and on-page work for organic leads.',
     h1: 'SEO services that bring in organic leads',
     definition:
       'SEO is the work of making a website rank in Google for the searches its buyers actually type.',
@@ -189,7 +189,7 @@ export const services: ServiceRecord[] = [
     outcome: 'get quoted in featured snippets and AI answers',
     title: 'AEO Services: Get Cited by AI Answers | Nisarth Patel',
     description:
-      'AEO services (answer engine optimization) that get your business quoted in featured snippets, voice search, and AI answers. Direct-answer content and FAQ schema that win the answer.',
+      'AEO services (answer engine optimization) that get your business quoted in featured snippets, voice search, and AI answers, with direct-answer content.',
     h1: 'AEO services to win the answer, not just the click',
     definition:
       'AEO (answer engine optimization) is the work of structuring content so search engines and AI tools quote your business as the answer.',
@@ -338,7 +338,7 @@ export const services: ServiceRecord[] = [
     outcome: 'get cited by AI tools like ChatGPT and Perplexity',
     title: 'GEO Services: Get Cited by ChatGPT and AI Search | Nisarth Patel',
     description:
-      'GEO services (generative engine optimization) that get your business mentioned and cited by ChatGPT, Perplexity, Gemini, and Google AI Overviews. Content built for AI retrieval.',
+      'GEO services (generative engine optimization) that get you cited by ChatGPT, Perplexity, Gemini, and Google AI Overviews, with content built for AI.',
     h1: 'GEO services to get your business cited by AI',
     definition:
       'GEO (generative engine optimization) is the work of getting a business mentioned and cited by AI tools like ChatGPT, Perplexity, and Google AI Overviews.',
@@ -481,7 +481,7 @@ export const services: ServiceRecord[] = [
     outcome: 'automate routine work and follow-up to save hours each week',
     title: 'AI Automation Services (n8n, Make, Zapier) | Nisarth Patel',
     description:
-      'AI automation services that connect your apps so routine work runs on its own. Custom n8n, Make, and Zapier workflows, AI chatbots, and lead pipelines that save hours each week.',
+      'AI automation services that connect your apps so routine work runs on its own: custom n8n, Make, and Zapier workflows, AI chatbots, and lead pipelines.',
     h1: 'AI automation services that save you hours every week',
     definition:
       'AI automation is connecting your business tools and adding AI so repetitive work runs without you.',
@@ -632,7 +632,7 @@ export const services: ServiceRecord[] = [
     outcome: 'launch a fast, search-ready website that converts',
     title: 'Web Development Services: Fast, SEO-Ready Sites | Nisarth Patel',
     description:
-      'Web development services for fast, accessible, SEO-ready websites built to pass Core Web Vitals. Clean static builds, strong Core Web Vitals, and structured data search engines can read.',
+      'Web development services for fast, accessible, SEO-ready websites: static builds that pass Core Web Vitals, with structured data search engines can read.',
     h1: 'Web development services built for speed and search',
     definition:
       'Web development here is the work of building fast, accessible websites that search engines and AI tools can read easily.',
@@ -794,7 +794,7 @@ export const services: ServiceRecord[] = [
     outcome: 'show up in the Google map pack for nearby searches',
     title: 'Local SEO Services: Rank on Google Maps | Nisarth Patel',
     description:
-      'Local SEO services that get your business found on Google Maps and in local search. Google Business Profile optimization, local citations, and reviews that bring nearby customers.',
+      'Local SEO services that get your business found on Google Maps and in local search: Google Business Profile optimization, local citations, and reviews.',
     h1: 'Local SEO services that bring nearby customers',
     definition:
       'Local SEO is the work of getting a business found on Google Maps and in local search results for nearby customers.',

@@ -1,6 +1,6 @@
 ---
 title: 'E-commerce SEO: Ranking Product Pages That Convert'
-description: 'A practical e-commerce SEO guide: product and category pages, faceted navigation, duplicate URLs, Product structured data, Merchant Center free listings, internal links, and seasonal pages.'
+description: 'A practical e-commerce SEO guide: product and category pages, faceted navigation, duplicate URLs, structured data, Merchant Center, and internal links.'
 heading: 'E-commerce SEO: Ranking Product Pages That Convert'
 category: 'E-commerce'
 categorySlug: 'ecommerce-saas'

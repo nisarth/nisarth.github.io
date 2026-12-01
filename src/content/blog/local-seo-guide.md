@@ -1,6 +1,6 @@
 ---
 title: 'Local SEO: The Complete Guide to Ranking in Your Area'
-description: 'A plain guide to local SEO for any country: Google Business Profile, on-page signals, citations, reviews, local links, schema, and tracking, with examples from the US, UK, Australia, and India.'
+description: 'A plain guide to local SEO for any country: Google Business Profile, on-page signals, citations, reviews, local links, schema, and tracking.'
 heading: 'Local SEO: The Complete Guide to Ranking in Your Area'
 category: 'Local Business'
 categorySlug: 'local-business'

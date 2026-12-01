@@ -1,6 +1,6 @@
 ---
 title: 'Zero-Click Searches: How to Win When Users Never Click'
-description: 'What to do when Google answers the search before anyone clicks: win featured snippets, complete your Business Profile, build brand visibility, and measure impressions, not just clicks.'
+description: 'A zero-click search plan for when Google answers first: win snippets, complete your Business Profile, and measure impressions, not just clicks.'
 heading: 'Zero-Click Searches: How to Win When Users Never Click'
 category: 'AEO'
 categorySlug: 'aeo'

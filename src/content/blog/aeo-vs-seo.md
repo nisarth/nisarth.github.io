@@ -1,6 +1,6 @@
 ---
 title: 'AEO vs SEO: Understanding the Difference and Why You Need Both'
-description: 'A clear comparison of AEO and SEO: how their goals, signals, content shape, and measurement differ, where they overlap, when to put which first, and how to run both as one plan.'
+description: 'AEO vs SEO compared: how goals, signals, content shape, and measurement differ, where they overlap, what to put first, and how to run both as one plan.'
 heading: 'AEO vs SEO: Understanding the Difference and Why You Need Both'
 category: 'AEO'
 categorySlug: 'aeo'

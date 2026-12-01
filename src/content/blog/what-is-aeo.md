@@ -1,6 +1,6 @@
 ---
 title: 'What Is AEO (Answer Engine Optimization)? A Plain Guide'
-description: 'Answer Engine Optimization (AEO) is the work of making your content the answer that featured snippets, People Also Ask, voice assistants, and AI Overviews show. Learn how answer engines pick an answer and how to start.'
+description: 'Answer Engine Optimization (AEO) makes your content the answer in featured snippets, People Also Ask, voice assistants, and AI Overviews. How to start.'
 heading: 'What Is AEO (Answer Engine Optimization)?'
 category: 'AEO'
 categorySlug: 'aeo'

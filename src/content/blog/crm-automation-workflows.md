@@ -1,6 +1,6 @@
 ---
 title: 'CRM Automation: Workflows That Save Hours Every Week'
-description: 'Practical CRM automation workflows for lead routing, follow-up tasks, pipeline stage changes, reporting, and data hygiene. Real examples with n8n, HubSpot, Zoho CRM, and Pipedrive.'
+description: 'Practical CRM automation workflows for lead routing, follow-up tasks, pipeline stages, reporting, and data hygiene, with n8n, HubSpot, Zoho, and Pipedrive.'
 heading: 'CRM Automation: Workflows That Save Hours Every Week'
 category: 'AI Automation'
 categorySlug: 'ai-automation'

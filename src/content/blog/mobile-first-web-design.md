@@ -1,6 +1,6 @@
 ---
 title: 'Mobile-First Web Design: Building for Phone Visitors First'
-description: 'A practical guide to mobile-first web design: the design process, responsive layouts, touch targets, performance budgets, navigation, typography, testing, and how it ties to Google''s mobile-first indexing.'
+description: 'A practical guide to mobile-first web design: responsive layouts, touch targets, performance budgets, navigation, typography, testing, and indexing.'
 heading: 'Mobile-First Web Design: Building for Phone Visitors First'
 category: 'Web Development'
 categorySlug: 'web-development'

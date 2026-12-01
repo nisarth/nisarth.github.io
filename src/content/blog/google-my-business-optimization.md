@@ -1,6 +1,6 @@
 ---
 title: 'Google Business Profile Optimization: A Practical Guide'
-description: 'A hands-on guide to Google Business Profile optimization: setup, categories, photos, posts, reviews, performance data, multi-location profiles, and which old features Google has removed.'
+description: 'A hands-on guide to Google Business Profile optimization: setup, categories, photos, posts, reviews, performance data, and multi-location profiles.'
 heading: 'Google Business Profile Optimization: A Practical Guide'
 category: 'Local Business'
 categorySlug: 'local-business'

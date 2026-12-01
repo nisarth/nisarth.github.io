@@ -1,6 +1,6 @@
 ---
 title: 'Schema Markup: A Practical Guide to Structured Data for SEO'
-description: 'What schema markup is, which rich results Google still supports, how to write JSON-LD, how to test it, and the common mistakes. Updated for the removal of FAQ and HowTo rich results.'
+description: 'What schema markup is, which rich results Google still shows, how to write and test JSON-LD, and common mistakes now that FAQ and HowTo results are gone.'
 heading: 'Schema Markup: A Practical Guide to Structured Data for SEO'
 category: 'SEO'
 categorySlug: 'seo'
@@ -49,6 +49,8 @@ faqs:
 ---
 
 <p class="article-intro"><strong>Schema markup</strong> is code, usually JSON-LD, that describes a page in a fixed vocabulary from Schema.org, so search engines know it is an article, a product, a business, or an event. It can make a page eligible for rich results in Google, such as review stars, prices, or event dates. It does not guarantee them, and it does not raise rankings by itself. As of December 2026, Google no longer shows FAQ or HowTo rich results, so the useful types have changed.</p>
+
+<p>To create Organization, LocalBusiness, or Person markup without writing code, use the free <a href="/tools/schema-generator.html">schema generator</a>, then check the result with the Schema Markup Validator.</p>
 
 <p>I add schema to almost every client site I work on. This guide covers which types matter now, how to write and test JSON-LD, and the mistakes I see most. For how structured data fits with the rest of SEO, see the <a href="/guides/seo.html">SEO guide</a>.</p>
 

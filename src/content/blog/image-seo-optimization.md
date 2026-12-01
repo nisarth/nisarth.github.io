@@ -1,6 +1,6 @@
 ---
 title: 'Image SEO: How to Optimize Images for Search'
-description: 'A plain guide to image SEO: formats, compression, responsive images, alt text, file names, image sitemaps, lazy loading, CDNs, structured data, and how Google Images ranks pictures.'
+description: 'A plain guide to image SEO: formats, compression, responsive images, alt text, file names, image sitemaps, lazy loading, CDNs, and structured data.'
 heading: 'Image SEO: How to Optimize Images for Search'
 category: 'SEO'
 categorySlug: 'seo'

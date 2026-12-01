@@ -1,6 +1,6 @@
 ---
 title: 'AI Email Marketing Automation: Sequences That Convert'
-description: 'How to build email automation that converts: list building, welcome, cart, post-purchase and win-back sequences, segmentation, AI drafting with human review, and the Gmail and Yahoo sender rules for deliverability.'
+description: 'How to build email automation: welcome, cart, post-purchase, and win-back sequences, segmentation, AI drafting with human review, and Gmail sender rules.'
 heading: 'AI Email Marketing Automation: Sequences That Convert'
 category: 'AI Automation'
 categorySlug: 'ai-automation'

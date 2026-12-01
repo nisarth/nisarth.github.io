@@ -1,6 +1,6 @@
 ---
 title: 'Core Web Vitals and Page Speed: What They Measure and How to Fix Them'
-description: 'A plain guide to Core Web Vitals and page speed: what LCP, INP, and CLS measure, field vs lab data, and the image, font, script, caching, and hosting fixes that work.'
+description: 'A plain guide to Core Web Vitals: what LCP, INP, and CLS measure, field vs lab data, and the image, font, script, caching, and hosting fixes that work.'
 heading: 'Core Web Vitals and Page Speed: What They Measure and How to Fix Them'
 category: 'SEO'
 categorySlug: 'seo'

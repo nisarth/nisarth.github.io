@@ -1,6 +1,6 @@
 ---
 title: 'E-commerce Conversion Optimization: Turning Browsers into Buyers'
-description: 'How to turn more online store visitors into buyers: faster pages, clear product pages, trust signals, a short checkout, cart recovery, and testing that proves what works.'
+description: 'How to turn more online store visitors into buyers: faster pages, clear product pages, trust signals, a short checkout, cart recovery, and testing.'
 heading: 'E-commerce Conversion Optimization: Turning Browsers into Buyers'
 category: 'E-commerce'
 categorySlug: 'ecommerce-saas'
