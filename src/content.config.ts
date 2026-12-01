@@ -27,6 +27,13 @@ const blog = defineCollection({
     speakable: z.array(z.string()).default([]),
     toc: z.array(z.object({ id: z.string(), text: z.string() })).default([]),
     faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
+    // Kept live so its URL never breaks (GitHub Pages cannot redirect), but
+    // marked noindex and left out of every list, hub, related set, and the
+    // sitemap. Used for posts outside the core services and for posts whose
+    // content was merged into a stronger one.
+    noindex: z.boolean().default(false),
+    // Where readers of a noindex post should go instead. A blog slug.
+    supersededBy: z.string().optional(),
   }),
 });
 

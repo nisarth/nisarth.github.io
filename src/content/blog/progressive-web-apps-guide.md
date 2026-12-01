@@ -10,6 +10,7 @@ readingTime: '14 min read'
 excerpt: 'Explore PWA capabilities including service workers, offline support, and install prompts with real-world case studies showing when a PWA beats a native app.'
 emoji: '📲'
 displayDate: 'April 10, 2026'
+noindex: true
 related:
   - 'static-site-performance'
   - 'mobile-first-web-design'

@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { Picture } from 'astro:assets';
 import portrait from '../assets/nisarth.jpg';
-import { getCollection } from 'astro:content';
+import { listedPosts } from '../data/topic-links';
 import { SITE } from '../consts';
 import { person, website, faqPage } from '../schema';
 import SearchLab from '../components/SearchLab.astro';
@@ -143,12 +143,21 @@ const serviceIcons = [
   'M3 5h18v14H3V5Zm0 4h18M7 7h.01M10 7h.01M8 14l-2 2 2 2m8-4 2 2-2 2m-5-5-2 6',
 ];
 
-const latestPosts = (await getCollection('blog'))
-  .sort((a, b) => {
-    const diff = b.data.published.getTime() - a.data.published.getTime();
-    return diff !== 0 ? diff : a.data.title.localeCompare(b.data.title);
-  })
-  .slice(0, 3);
+// Hand-picked starting points, one per core topic. Most posts share a publish
+// date, so "latest" would not mean anything here.
+const START_HERE = [
+  'what-is-geo',
+  'what-is-aeo',
+  'get-mentioned-by-chatgpt',
+  'technical-seo-audit-checklist-2026',
+  'n8n-vs-zapier',
+  'local-seo-guide',
+];
+const listed = new Map((await listedPosts()).map((p) => [p.id, p]));
+const latestPosts = START_HERE.flatMap((slug) => {
+  const p = listed.get(slug);
+  return p ? [p] : [];
+});
 
 const workTeaser = [
   { tag: 'SEO', title: 'Organic search growth', text: 'Audits and content strategy that move a site up the rankings for the terms that bring real leads.' },
@@ -357,7 +366,7 @@ const workTeaser = [
   <section class="section" aria-labelledby="writing-heading">
     <div class="container">
       <p class="eyebrow">Writing</p>
-      <h2 id="writing-heading">Latest from the blog</h2>
+      <h2 id="writing-heading">Start here</h2>
       <div class="post-teaser-grid">
         {
           latestPosts.map((p) => (
@@ -732,7 +741,7 @@ const workTeaser = [
 
   .post-teaser-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.2rem;
     margin: 1.8rem 0;
   }

@@ -10,6 +10,7 @@ readingTime: '15 min read'
 excerpt: 'Fine-tune bidding strategies, quality scores, ad copy, and campaign structure to lower your cost per acquisition while driving more conversions.'
 emoji: '💵'
 displayDate: 'April 10, 2026'
+noindex: true
 related:
   - 'landing-page-conversion'
   - 'marketing-funnel-design'

@@ -59,3 +59,6 @@ console.log(
     .map(([t, n]) => `${t}=${n}`)
     .join(' ')
 );
+
+// Fail CI on invalid structured data.
+if (bad > 0) process.exit(1);

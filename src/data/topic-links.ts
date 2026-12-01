@@ -3,7 +3,13 @@
 // Before this, not one of the 232 service, location, and combo pages linked to
 // any of the 55 articles, so the blog passed no internal link equity and the
 // service pages got no topical support in return. This mapping is the join.
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+/**
+ * Every post that should be linked from lists, hubs, and related sets. Posts
+ * marked `noindex` stay reachable at their URL but are never promoted.
+ */
+export const listedPosts = () => getCollection('blog', ({ data }) => !data.noindex);
 
 // Service page slug -> blog category slug.
 export const SERVICE_TO_CATEGORY: Record<string, string> = {
@@ -22,7 +28,7 @@ export const CATEGORY_TO_SERVICE: Record<string, string> = Object.fromEntries(
 
 // Categories with no matching service page. They still deserve links, so the
 // services index surfaces them.
-export const UNMAPPED_CATEGORIES = ['digital-marketing', 'ecommerce-saas'];
+export const UNMAPPED_CATEGORIES = ['ecommerce-saas'];
 
 type Post = CollectionEntry<'blog'>;
 

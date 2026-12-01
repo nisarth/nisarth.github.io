@@ -1,8 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Faq from '../components/Faq.astro';
+import FurtherReading from '../components/FurtherReading.astro';
 import { breadcrumb, faqPage, professionalService, reviews } from '../schema';
-import { getCollection } from 'astro:content';
+import { listedPosts } from '../data/topic-links';
 import blogCategories from '../data/blog-categories.json';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { services } from '../data/services';
@@ -101,11 +102,11 @@ const startHere = [
   },
 ];
 
-// Link the hub into every blog topic, including the two categories
-// (digital marketing, e-commerce and SaaS) that have no service page of
-// their own and would otherwise be reachable only from the blog index.
-const posts = await getCollection('blog');
-const topics = blogCategories.map((c) => ({
+// Link the hub into every listed blog topic, including e-commerce and SaaS,
+// which has no service page of its own and would otherwise be reachable only
+// from the blog index.
+const posts = await listedPosts();
+const topics = blogCategories.filter((c) => !c.noindex).map((c) => ({
   ...c,
   label: c.heading.replace(/ Articles$/, ''),
   count: posts.filter((p) => p.data.categorySlug === c.slug).length,
@@ -289,6 +290,11 @@ const reviewSchema = publishedTestimonials.length
   </section>
 
   <Testimonials />
+
+  <FurtherReading
+    heading="Where to start reading"
+    slugs={['aeo-vs-seo', 'n8n-vs-zapier', 'seo-roi-measurement']}
+  />
 
   <Faq items={faqs} />
 </BaseLayout>

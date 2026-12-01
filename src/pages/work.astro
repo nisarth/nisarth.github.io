@@ -5,6 +5,7 @@ import Testimonials from '../components/Testimonials.astro';
 import { getCollection } from 'astro:content';
 import { breadcrumb, faqPage } from '../schema';
 import Faq from '../components/Faq.astro';
+import FurtherReading from '../components/FurtherReading.astro';
 import { SITE } from '../consts';
 import { lastUpdated } from '../lib/last-updated';
 import Numbers from '../components/Numbers.astro';
@@ -237,6 +238,8 @@ const updated = lastUpdated('work');
   </section>
 
   <Testimonials />
+
+  <FurtherReading slugs={['static-site-performance', 'core-web-vitals-guide', 'schema-markup-guide']} />
 
   <Faq heading="Questions about the work" items={faqs} />
 </BaseLayout>

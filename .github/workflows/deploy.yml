@@ -39,6 +39,11 @@ jobs:
         # npm run build also regenerates sitemap.xml from the built output, so
         # the deployed sitemap can never drift from the pages that exist.
         run: npm run build
+      - name: Check structured data and internal links
+        # Fails the deploy on invalid JSON-LD or any broken internal link.
+        run: |
+          node tools/verify/jsonld.mjs
+          node tools/verify/internal-links.mjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

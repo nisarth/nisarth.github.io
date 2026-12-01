@@ -3,48 +3,80 @@
     "slug": "aeo",
     "title": "AEO Articles - Answer Engine Optimization Guides",
     "description": "Answer Engine Optimization articles covering featured snippets, FAQ schema, voice search, zero-click strategies, and AEO vs SEO by Nisarth Patel.",
-    "heading": "AEO Articles"
+    "heading": "AEO Articles",
+    "intro": [
+      "Answer engine optimization (AEO) is the work of shaping a page so a search engine can lift a short, correct answer straight out of it. That answer might appear as a featured snippet, in a People Also Ask box, as a spoken reply from a voice assistant, or inside an AI Overview.",
+      "The articles here cover how answer engines pick a source, how to write an answer-first section, how FAQ and other structured data help, and what to do about searches that end without a click. Start with what AEO is and how it differs from SEO, then move to the practical guides. For the full picture in one place, read the AEO guide, and use the AEO checklist to check a page."
+    ]
   },
   {
     "slug": "ai-automation",
     "title": "AI Automation Articles - Workflows, Tools & Guides",
     "description": "AI automation articles covering n8n, Make.com, Zapier, chatbot setup, lead generation, CRM workflows, content pipelines, and email marketing automation.",
-    "heading": "AI Automation Articles"
+    "heading": "AI Automation Articles",
+    "intro": [
+      "AI automation means letting software handle the repeat work around a business: capturing leads, sending follow-ups, updating a CRM, drafting content, and answering common questions. Most of it is built by joining tools you already use, with a workflow tool such as n8n, Make, or Zapier in the middle.",
+      "These articles explain how those tools compare, how to plan a workflow before building it, and where AI models fit in without taking over decisions a person should make. Each guide walks through real building blocks: triggers, filters, error handling, and the checks that keep an automation from failing quietly. If you want help building one, see the AI automation service page."
+    ]
   },
   {
     "slug": "digital-marketing",
     "title": "Digital Marketing Articles - Ads, Content & Strategy",
-    "description": "Digital marketing articles covering Google Ads, content marketing, social media ROI, email strategy, funnel design, and budget planning by Nisarth Patel.",
-    "heading": "Digital Marketing Articles"
+    "description": "Older general marketing articles kept online so existing links keep working. Current writing is in the SEO, AEO, GEO, and AI automation categories.",
+    "heading": "Digital Marketing Articles",
+    "intro": [
+      "These older articles cover general marketing topics that sit outside the services offered on this site. They stay online so existing links keep working. For current writing, see the SEO, AEO, GEO, and AI automation articles."
+    ],
+    "noindex": true
   },
   {
     "slug": "ecommerce-saas",
     "title": "E-commerce & SaaS Articles - SEO, Conversions & Growth",
     "description": "E-commerce and SaaS articles covering product page optimization, conversion rate optimization, SaaS SEO, lead generation, and growth strategies.",
-    "heading": "E-commerce & SaaS Articles"
+    "heading": "E-commerce & SaaS Articles",
+    "intro": [
+      "Online stores and software companies share one search problem: many pages that look alike, competing for searches with clear buying intent. A store has category and product pages. A SaaS company has feature, comparison, and use case pages. Both need each page to have one clear job and a reason to rank.",
+      "The articles here cover product page optimization, conversion rate work, SEO for SaaS, and lead generation for software products. They focus on the parts that usually decide results: clean site structure, avoiding duplicate pages, product and organisation schema, page speed on phones, and pages that answer the questions buyers ask before they pay."
+    ]
   },
   {
     "slug": "geo",
     "title": "GEO Articles - Generative Engine Optimization Guides",
     "description": "Generative Engine Optimization articles on getting mentioned by ChatGPT, AI Overview optimization, entity SEO, llms.txt, and GEO strategy by Nisarth Patel.",
-    "heading": "GEO Articles"
+    "heading": "GEO Articles",
+    "intro": [
+      "Generative engine optimization (GEO) is the work of getting a business named and cited when people ask AI tools such as ChatGPT, Perplexity, Gemini, or Google AI Overviews for a recommendation or an answer. These tools build an answer from many sources, so the goal is to be one of the sources they trust and quote.",
+      "The articles here explain how AI search picks its sources, why clear entities and consistent facts about a business matter, what llms.txt is and what it does not do, and how GEO differs for a local business. Start with what GEO is, then work through the tactics. The GEO guide ties it all together, and the GEO checklist turns it into steps."
+    ]
   },
   {
     "slug": "local-business",
     "title": "Local Business Articles - Local SEO & Digital Presence",
     "description": "Local business articles covering Google Business Profile optimization, local SEO, citation building, review management, and digital presence strategy.",
-    "heading": "Local Business Articles"
+    "heading": "Local Business Articles",
+    "intro": [
+      "Local SEO helps a business show up when people nearby search for what it sells, most often in the map results and the local pack at the top of Google. It depends on a few things working together: a complete Google Business Profile, consistent business details across the web, reviews, and pages that clearly say where the business works.",
+      "These articles cover each of those pieces: setting up and maintaining a Business Profile, building citations, managing reviews, and putting a local SEO plan together. They apply to any business that serves customers in a set area, from a clinic to a plumber to a law firm. See the local SEO service page for how this work is done for clients."
+    ]
   },
   {
     "slug": "seo",
     "title": "SEO Articles - Tips, Guides & Strategies",
     "description": "In-depth SEO articles covering technical audits, on-page optimization, keyword research, link building, Core Web Vitals, and more by Nisarth Patel.",
-    "heading": "SEO Articles"
+    "heading": "SEO Articles",
+    "intro": [
+      "Search engine optimization (SEO) is the work of helping the right pages rank for the searches your buyers actually type. It covers three areas: technical health so search engines can crawl and index the site, content that matches what the searcher wants, and links and mentions that show the site can be trusted.",
+      "The articles here go through each area: keyword research and search intent, on-page SEO, site structure and content silos, schema markup, Core Web Vitals, link building, technical audits, and how to measure the return on SEO work. They are written to be used, with steps you can follow on your own site. The SEO guide gives the overview, and the SEO audit checklist lists every check in order."
+    ]
   },
   {
     "slug": "web-development",
     "title": "Web Development Articles - Performance, Design & Accessibility",
     "description": "Web development articles on site speed optimization, mobile-first design, landing page conversion, accessibility, static sites, and progressive web apps.",
-    "heading": "Web Development Articles"
+    "heading": "Web Development Articles",
+    "intro": [
+      "A website is the base every other channel sits on. If it is slow, hard to use on a phone, or hard for search engines to read, SEO and ads both cost more to get the same result. The articles here cover building sites that load fast, work well on any screen, and are easy for both people and crawlers to use.",
+      "Topics include static site performance, mobile-first design, landing pages that convert, and web accessibility. Each one explains what to check, why it matters for search and for visitors, and how to fix the common problems. For a working example, the case study about this site shows how a rebuild changed its speed and structure."
+    ]
   }
 ]

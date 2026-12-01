@@ -2,9 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Faq from '../../components/Faq.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
-import { getCollection } from 'astro:content';
 import { services, serviceBySlug } from '../../data/services';
-import { postsForService } from '../../data/topic-links';
+import { postsForService, listedPosts } from '../../data/topic-links';
 import { breadcrumb, faqPage, service as serviceSchema } from '../../schema';
 import { lastUpdated } from '../../lib/last-updated';
 import SearchLab from '../../components/SearchLab.astro';
@@ -26,7 +25,7 @@ export function getStaticPaths() {
 const { record } = Astro.props;
 const path = `/services/${record.slug}.html`;
 // Articles on this topic, so the service page and the blog support each other.
-const guides = postsForService(await getCollection('blog'), record.slug);
+const guides = postsForService(await listedPosts(), record.slug);
 const related = record.related
   .map((slug) => serviceBySlug(slug))
   .filter(Boolean);

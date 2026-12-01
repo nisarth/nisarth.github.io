@@ -3,16 +3,21 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import PostCard from '../../../components/PostCard.astro';
 import { getCollection } from 'astro:content';
+import { listedPosts, CATEGORY_TO_SERVICE } from '../../../data/topic-links';
+import { serviceBySlug } from '../../../data/services';
 import categories from '../../../data/blog-categories.json';
 import { breadcrumb, blogIndex } from '../../../schema';
 
 export async function getStaticPaths() {
-  const posts = await getCollection('blog');
+  const listed = await listedPosts();
+  const all = await getCollection('blog');
   return categories.map((c) => ({
     params: { category: c.slug },
     props: {
       meta: c,
-      posts: posts
+      // A noindex category is an archive of retired posts, so it lists them
+      // all. Every other category lists only promoted posts.
+      posts: (c.noindex ? all : listed)
         .filter((p) => p.data.categorySlug === c.slug)
         .sort((a, b) => {
           const diff = b.data.published.getTime() - a.data.published.getTime();
@@ -24,13 +29,24 @@ export async function getStaticPaths() {
 
 const { meta, posts } = Astro.props;
 const path = `/blog/category/${meta.slug}.html`;
-const others = categories.filter((c) => c.slug !== meta.slug);
+const others = categories.filter((c) => c.slug !== meta.slug && !c.noindex);
+// Where to go next from this topic: its guide (if there is one) and the
+// service page it supports.
+const GUIDE_FOR: Record<string, { slug: string; name: string }> = {
+  seo: { slug: 'seo', name: 'SEO guide' },
+  'local-business': { slug: 'seo', name: 'SEO guide' },
+  aeo: { slug: 'aeo', name: 'AEO guide' },
+  geo: { slug: 'geo', name: 'GEO guide' },
+};
+const guide = GUIDE_FOR[meta.slug];
+const service = serviceBySlug(CATEGORY_TO_SERVICE[meta.slug] || '');
 ---
 
 <BaseLayout
   title={`${meta.title} | Nisarth Patel`}
   description={meta.description}
   path={path}
+  noindex={meta.noindex === true}
   jsonLd={[
     breadcrumb([
       { name: 'Home', path: '/' },
@@ -51,7 +67,17 @@ const others = categories.filter((c) => c.slug !== meta.slug);
       />
       <p class="eyebrow">Category</p>
       <h1>{meta.heading}</h1>
-      <p class="lead cat-lead">{meta.description}</p>
+      <div class="cat-intro">
+        {meta.intro.map((para) => <p>{para}</p>)}
+      </div>
+      {
+        (guide || service) && (
+          <p class="cat-next">
+            {guide && <a href={`/guides/${guide.slug}.html`}>Read the {guide.name}</a>}
+            {service && <a href={`/services/${service.slug}.html`}>{service.name} service</a>}
+          </p>
+        )
+      }
 
       <div class="post-grid">
         {posts.map((p) => <PostCard post={p} />)}
@@ -77,8 +103,19 @@ const others = categories.filter((c) => c.slug !== meta.slug);
   h1 {
     margin: 0.6rem 0 1rem;
   }
-  .cat-lead {
-    max-width: 62ch;
+  .cat-intro {
+    max-width: 66ch;
+  }
+  .cat-intro p {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+  }
+  .cat-next {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.4rem;
+    margin: 0.4rem 0 0;
+    font-weight: 600;
   }
   .post-grid {
     display: grid;

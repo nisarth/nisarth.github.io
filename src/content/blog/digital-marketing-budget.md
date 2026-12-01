@@ -10,6 +10,7 @@ readingTime: '14 min read'
 excerpt: 'Use channel allocation frameworks, ROI benchmarks, and budget templates to distribute spend where it drives the highest return for your business.'
 emoji: '💸'
 displayDate: 'April 10, 2026'
+noindex: true
 related:
   - 'google-ads-optimization'
   - 'social-media-roi'
