@@ -10,6 +10,8 @@ readingTime: '15 min read'
 excerpt: 'A comprehensive framework covering content optimization, technical setup, entity authority, and monitoring tools to dominate AI-powered search results.'
 emoji: '📖'
 displayDate: 'April 10, 2026'
+noindex: true
+supersededBy: 'what-is-geo'
 related:
   - 'what-is-geo'
   - 'get-mentioned-by-chatgpt'

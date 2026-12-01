@@ -79,7 +79,7 @@ https://nisarth.github.io/blog/category/aeo.html
 - How to Win Featured Snippets: A Data-Driven Approach: https://nisarth.github.io/blog/featured-snippets-guide.html
 - Voice Search Optimization: Preparing Content for Spoken Queries: https://nisarth.github.io/blog/voice-search-optimization.html
 - Zero-Click Searches: How to Win When Users Never Click: https://nisarth.github.io/blog/zero-click-search-strategy.html
-- What Is AEO (Answer Engine Optimization) and Why It Matters in 2026: https://nisarth.github.io/blog/what-is-aeo.html
+- What Is AEO (Answer Engine Optimization)? A Plain Guide: https://nisarth.github.io/blog/what-is-aeo.html
 
 ### AI Automation Articles - Workflows, Tools & Guides
 https://nisarth.github.io/blog/category/ai-automation.html
@@ -107,11 +107,10 @@ https://nisarth.github.io/blog/category/geo.html
 
 - Entity SEO and the Knowledge Graph: Building Your Digital Identity: https://nisarth.github.io/blog/entity-seo-knowledge-graph.html
 - GEO for Local Businesses: Getting AI to Recommend You: https://nisarth.github.io/blog/geo-for-local-business.html
-- Google AI Overviews: How to Get Your Content Featured: https://nisarth.github.io/blog/ai-overview-optimization.html
+- Google AI Overviews and AI Mode: How to Get Your Content Cited: https://nisarth.github.io/blog/ai-overview-optimization.html
 - How to Get Your Business Mentioned by ChatGPT and Perplexity: https://nisarth.github.io/blog/get-mentioned-by-chatgpt.html
-- The Complete GEO Strategy Guide for AI-Powered Search: https://nisarth.github.io/blog/geo-strategy-guide.html
-- The llms.txt Standard: Making Your Site AI-Readable: https://nisarth.github.io/blog/llms-txt-ai-optimization.html
-- What Is GEO and Why Businesses Cannot Ignore It in 2026: https://nisarth.github.io/blog/what-is-geo.html
+- llms.txt Explained: What It Does and What It Does Not: https://nisarth.github.io/blog/llms-txt-ai-optimization.html
+- What Is GEO and Why Businesses Cannot Ignore It: https://nisarth.github.io/blog/what-is-geo.html
 
 ### Local Business Articles - Local SEO & Digital Presence
 https://nisarth.github.io/blog/category/local-business.html
