@@ -28,6 +28,8 @@ const titleOf = (html) =>
     .replace(/\s*\|\s*Nisarth Patel\s*$/, '')
     .replace(/&amp;/g, '&')
     .trim();
+// Pages that tell crawlers not to index them are left out of llms.txt too.
+const isNoindex = (html) => /<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html);
 const descOf = (html) =>
   (html.match(/<meta name="description"\s*content="([\s\S]*?)"/) || ['', ''])[1]
     .replace(/&amp;/g, '&')
@@ -103,6 +105,7 @@ if (existsSync(catDir)) {
   );
   for (const cf of readdirSync(catDir).filter((f) => f.endsWith('.html')).sort()) {
     const catHtml = read(join('blog', 'category', cf));
+    if (isNoindex(catHtml)) continue;
     const slugs = [
       ...new Set(
         [...catHtml.matchAll(/href="\/blog\/([a-z0-9-]+)\.html"/g)].map((m) => m[1])
@@ -113,6 +116,7 @@ if (existsSync(catDir)) {
     lines.push(`${BASE}/blog/category/${cf}`, '');
     for (const slug of slugs) {
       const html = read(join('blog', `${slug}.html`));
+      if (isNoindex(html)) continue;
       lines.push(`- ${titleOf(html)}: ${BASE}/blog/${slug}.html`);
     }
     lines.push('');

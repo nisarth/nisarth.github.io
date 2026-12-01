@@ -322,10 +322,10 @@ export const services: ServiceRecord[] = [
       {
         heading: 'What I need from you',
         points: [
-          'Access to Google Search Console and Google Analytics 4, or permission to set them up.',
-          'Access to the website, or a developer who can make changes.',
-          'Someone who knows the business and can answer questions about customers and services.',
-          'Honest feedback on which enquiries turned into real work, so the effort goes where it pays.',
+          'Access to Google Search Console, so I can see which questions already bring you impressions.',
+          'The questions your customers ask most, from sales calls, emails, or support tickets.',
+          'Someone who can check each answer for accuracy before it goes live.',
+          'Access to the website, or a developer who can add FAQ sections and schema.',
         ],
       },
     ],
@@ -465,10 +465,10 @@ export const services: ServiceRecord[] = [
       {
         heading: 'What I need from you',
         points: [
-          'Access to Google Search Console and Google Analytics 4, or permission to set them up.',
-          'Access to the website, or a developer who can make changes.',
-          'Someone who knows the business and can answer questions about customers and services.',
-          'Honest feedback on which enquiries turned into real work, so the effort goes where it pays.',
+          'The plain facts about the business: what you offer, where, for whom, and since when.',
+          'A list of every profile and listing you control, such as LinkedIn, directories, and review sites.',
+          'The prompts your buyers are likely to type into ChatGPT or Perplexity, or time to work them out together.',
+          'Access to the website, or a developer who can update pages and structured data.',
         ],
       },
     ],
@@ -632,12 +632,12 @@ export const services: ServiceRecord[] = [
     outcome: 'launch a fast, search-ready website that converts',
     title: 'Web Development Services: Fast, SEO-Ready Sites | Nisarth Patel',
     description:
-      'Web development services for fast, accessible, SEO-ready websites that load in under a second. Clean static builds, strong Core Web Vitals, and structured data search engines can read.',
+      'Web development services for fast, accessible, SEO-ready websites built to pass Core Web Vitals. Clean static builds, strong Core Web Vitals, and structured data search engines can read.',
     h1: 'Web development services built for speed and search',
     definition:
       'Web development here is the work of building fast, accessible websites that search engines and AI tools can read easily.',
     intro:
-      'A slow, hard-to-read site quietly costs you rankings and customers. My web development services build sites that load in under a second, work on every screen, and ship with the structured data and clean URLs search engines need. Speed and SEO are built in from the first line, not bolted on later.',
+      'A slow, hard-to-read site quietly costs you rankings and customers. My web development services build sites that load fast, work on every screen, and ship with the structured data and clean URLs search engines need. Speed and SEO are built in from the first line, not bolted on later.',
     included: [
       'Fast static and modern site builds',
       'Core Web Vitals and page speed optimization',

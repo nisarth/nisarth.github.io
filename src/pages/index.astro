@@ -115,23 +115,39 @@ const description =
 const services = [
   {
     name: 'SEO',
+    href: '/services/seo.html',
     line: 'SEO is the work of making a site rank in Google for the searches your buyers actually type.',
     detail: 'Technical audits, keyword strategy, on-page fixes, and content built to rank.',
   },
   {
-    name: 'AEO and GEO',
-    line: 'AEO and GEO are the work of getting your business quoted by AI answers and featured snippets.',
-    detail: 'FAQ schema, direct-answer content, and pages structured for ChatGPT, Perplexity, and Google AI Overviews.',
+    name: 'AEO',
+    href: '/services/aeo.html',
+    line: 'AEO is the work of making your page the answer in featured snippets and People Also Ask.',
+    detail: 'Answer-first content, question headings, and FAQ schema that answer engines can lift.',
+  },
+  {
+    name: 'GEO',
+    href: '/services/geo.html',
+    line: 'GEO is the work of getting your business named when people ask AI tools for advice.',
+    detail: 'Clear facts and entities that ChatGPT, Perplexity, and Google AI Overviews can cite.',
+  },
+  {
+    name: 'Local SEO',
+    href: '/services/local-seo.html',
+    line: 'Local SEO helps nearby customers find you in Google Maps and the local pack.',
+    detail: 'Business Profile setup, consistent listings, reviews, and pages for each area you serve.',
   },
   {
     name: 'AI automation',
+    href: '/services/ai-automation.html',
     line: 'AI automation is connecting your apps so repetitive work runs without you.',
     detail: 'n8n, Make, and Zapier workflows, AI chatbots, and lead pipelines that save hours each week.',
   },
   {
     name: 'Web development',
-    line: 'Web development here means fast, SEO-ready sites that load in under a second.',
-    detail: 'Static and modern builds, clean code, strong Core Web Vitals, and mobile-first design.',
+    href: '/services/web-development.html',
+    line: 'Web development here means fast, SEO-ready sites built to pass Core Web Vitals.',
+    detail: 'Static and modern builds, clean code, mobile-first design, and structured data built in.',
   },
 ];
 
@@ -142,6 +158,14 @@ const serviceIcons = [
   'M5 6h4v4H5V6Zm10 8h4v4h-4v-4ZM9 8h4a3 3 0 0 1 3 3v3M5 14h4v4H5v-4Z',
   'M3 5h18v14H3V5Zm0 4h18M7 7h.01M10 7h.01M8 14l-2 2 2 2m8-4 2 2-2 2m-5-5-2 6',
 ];
+// Six services, six icons: search, answer bubble, sparkle (GEO), map pin
+// (local), workflow, browser.
+serviceIcons.splice(
+  2,
+  0,
+  'M12 3v4m0 10v4M3 12h4m10 0h4M6 6l2.5 2.5m7 7L18 18M18 6l-2.5 2.5m-7 7L6 18',
+  'M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Zm0-8a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z'
+);
 
 // Hand-picked starting points, one per core topic. Most posts share a publish
 // date, so "latest" would not mean anything here.
@@ -307,7 +331,7 @@ const workTeaser = [
   <section class="section services" aria-labelledby="services-heading">
     <div class="container">
       <p class="eyebrow">What I do</p>
-      <h2 id="services-heading">Four ways I grow your business</h2>
+      <h2 id="services-heading">Six ways I help your business grow</h2>
       <div class="service-grid">
         {
           services.map((s, i) => (
@@ -320,6 +344,10 @@ const workTeaser = [
               <h3>{s.name}</h3>
               <p class="service-line">{s.line}</p>
               <p class="muted">{s.detail}</p>
+              <a class="service-more" href={s.href}>
+                About {s.name}<span class="visually-hidden"> services</span>{' '}
+                <span aria-hidden="true">&rarr;</span>
+              </a>
             </article>
           ))
         }
@@ -672,7 +700,7 @@ const workTeaser = [
   }
   .service-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.2rem;
     margin: 1.8rem 0;
   }
@@ -689,6 +717,22 @@ const workTeaser = [
   }
   .service-card:nth-child(4) {
     background: var(--tint-rose);
+  }
+  .service-card:nth-child(5) {
+    background: var(--tint-green);
+  }
+  .service-card:nth-child(6) {
+    background: var(--tint-blue);
+  }
+  .service-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .service-more {
+    margin-top: auto;
+    padding-top: 0.4rem;
+    font-weight: 600;
+    color: var(--accent);
   }
   .service-icon {
     display: grid;

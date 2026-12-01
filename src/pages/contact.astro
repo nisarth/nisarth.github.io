@@ -130,6 +130,10 @@ const faqs = [
           <p class="field-error" id="message-error" role="alert"></p>
         </div>
         <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note muted">
+          Your message is delivered to my inbox by formsubmit.co, a form service. It
+          is used only to reply to you.
+        </p>
       </form>
     </div>
   </section>
@@ -266,6 +270,10 @@ const faqs = [
   }
   .field-error:empty {
     display: none;
+  }
+  .form-note {
+    margin: 0.9rem 0 0;
+    font-size: 0.85rem;
   }
   .contact-form button {
     align-self: flex-start;

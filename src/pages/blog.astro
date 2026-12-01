@@ -85,9 +85,11 @@ const countOf = (slug: string) =>
         if (hit) shown++;
       }
       if (status) {
-        status.textContent = q
-          ? `${shown} article${shown === 1 ? '' : 's'} match "${input.value.trim()}"`
-          : '';
+        status.textContent = !q
+          ? ''
+          : shown === 0
+            ? `No articles match "${input.value.trim()}". Try a shorter word, or pick a topic above.`
+            : `${shown} article${shown === 1 ? '' : 's'} match "${input.value.trim()}"`;
       }
     });
   }
