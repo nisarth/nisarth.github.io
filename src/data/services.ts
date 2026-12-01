@@ -197,7 +197,7 @@ export const services: ServiceRecord[] = [
       'Search is shifting from a list of links to a single answer. My AEO services make your content the one that gets read aloud, shown in a featured snippet, or pulled into an AI answer. That means clear, direct answers, the right schema, and pages built the way answer engines read them.',
     included: [
       'Direct-answer content written in a definition-first style',
-      'FAQ and HowTo schema markup',
+      'Question and answer sections with matching FAQPage markup',
       'Featured snippet and People Also Ask targeting',
       'Voice search optimization',
       'Content structure and formatting for extraction',

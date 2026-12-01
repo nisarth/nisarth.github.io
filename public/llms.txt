@@ -58,8 +58,8 @@ Nisarth Patel is a freelance digital growth specialist based in Ahmedabad, Gujar
   A plain-language GEO guide. How ChatGPT, Perplexity, and Google AI Overviews choose and cite sources, and what makes a business easy for AI tools to find and name.
 - SEO Guide: How Search Engine Optimization Works: https://nisarth.github.io/guides/seo.html
   A plain-language SEO guide. How search engines crawl, index, and rank pages, and what to do about keywords, on-page SEO, site structure, links, and local search.
-- SEO, AEO, and GEO Glossary: 65 Terms in Plain Words: https://nisarth.github.io/glossary.html
-  A glossary of 65 SEO, AEO, and GEO terms, each explained in one or two plain sentences. Covers technical SEO, local search, AI answers, and analytics.
+- SEO, AEO, and GEO Glossary: 68 Terms in Plain Words: https://nisarth.github.io/glossary.html
+  A glossary of 68 SEO, AEO, and GEO terms, each explained in one or two plain sentences. Covers technical SEO, local search, AI answers, and analytics.
 - SEO Audit Checklist: 49 Checks You Can Tick Off: https://nisarth.github.io/seo-audit-checklist.html
   A free SEO audit checklist with 49 checks across crawling, on-page SEO, speed, structured data, AI answers, and local search. Tick them off and see your score.
 - AEO Checklist: 30 Checks for Answer-Ready Pages: https://nisarth.github.io/aeo-checklist.html

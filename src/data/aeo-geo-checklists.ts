@@ -54,11 +54,11 @@ export const aeoChecklist: CheckGroup[] = [
     name: 'Schema',
     intro: 'Markup removes guesswork about what is on the page. It supports the content. It does not replace it.',
     checks: [
-      { id: 'faq-schema', label: 'Question and answer sections carry FAQPage schema', why: 'It labels each question and its answer as a pair.' },
+      { id: 'faq-schema', label: 'Question and answer sections carry FAQPage schema', why: 'It labels each question and its answer as a pair. Google stopped showing FAQ rich results in May 2026, so do it for clarity, not for a special look.' },
       { id: 'schema-matches', label: 'The schema text matches the visible text exactly', why: 'Markup for content that is not on the page breaks Google rules.' },
       { id: 'article-schema', label: 'Articles carry Article schema with author and dates', why: 'It shows who wrote the piece and how current it is.' },
       { id: 'org-schema', label: 'The site has Organization or LocalBusiness schema', why: 'It ties the answers to a named, real business.' },
-      { id: 'validated', label: 'The Rich Results Test shows no errors', why: 'Broken markup is ignored.' },
+      { id: 'validated', label: 'The Schema Markup Validator shows no errors', why: 'Broken markup is ignored. The Rich Results Test only checks types Google can still show, so it no longer checks FAQ markup.' },
     ],
   },
   {
@@ -79,7 +79,7 @@ export const aeoChecklist: CheckGroup[] = [
     checks: [
       { id: 'snippets-noted', label: 'You know which featured snippets the site holds today', why: 'This is the starting point to compare against.' },
       { id: 'paa-noted', label: 'You have noted which People Also Ask questions show your pages', why: 'They show which answers engines already trust you for.' },
-      { id: 'question-queries', label: 'You watch impressions for question searches in Search Console', why: 'Impressions often rise before clicks do.' },
+      { id: 'question-queries', label: 'You watch question searches in Search Console, plus the Generative AI report for AI Overview and AI Mode impressions', why: 'Impressions often rise before clicks do. The Generative AI report shows impressions only; AI clicks stay inside the normal Web results.' },
       { id: 'recheck', label: 'The same questions are re-checked every month', why: 'Answer features change hands often.' },
     ],
   },
