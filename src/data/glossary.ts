@@ -45,7 +45,7 @@ const terms: GlossaryTerm[] = [
   { id: 'zero-click-search', term: 'Zero-click search', topic: 'AEO', def: 'A zero-click search is a search that ends on the results page because the answer was shown there, so no site gets a visit.', href: '/blog/zero-click-search-strategy.html', more: 'Zero-click article' },
   { id: 'voice-search', term: 'Voice search', topic: 'AEO', def: 'Voice search is searching by speaking to a phone or smart speaker. The assistant usually reads out a single answer.', href: '/blog/voice-search-optimization.html', more: 'Voice search article' },
   { id: 'faq-schema', term: 'FAQ schema', topic: 'AEO', def: 'FAQ schema, or FAQPage markup, is structured data that labels a set of questions and answers on a page so machines can read them as pairs.', href: '/blog/faq-schema-optimization.html', more: 'FAQ schema article' },
-  { id: 'rich-result', term: 'Rich result', topic: 'AEO', def: 'A rich result is a search result with extra detail beyond the title and description, such as star ratings, prices, or breadcrumbs. It is driven by structured data.' },
+  { id: 'rich-result', term: 'Rich result', topic: 'AEO', def: 'A rich result is a search result with extra detail beyond the title and description, such as star ratings, prices, or breadcrumbs. It is driven by structured data. Google retires types over time: HowTo results went in 2023 and FAQ results in May 2026.' },
 
   // GEO
   { id: 'geo', term: 'GEO (generative engine optimization)', topic: 'GEO', def: 'GEO is the work of making a business easy for AI tools to find, trust, and cite when they write an answer.', href: '/guides/geo.html', more: 'GEO guide' },
@@ -57,6 +57,8 @@ const terms: GlossaryTerm[] = [
   { id: 'entity', term: 'Entity', topic: 'GEO', def: 'An entity is a thing a search engine or AI tool knows as one item: a person, a business, a place, or a product. Consistent facts make an entity clear.', href: '/blog/entity-seo-knowledge-graph.html', more: 'Entity SEO article' },
   { id: 'knowledge-graph', term: 'Knowledge Graph', topic: 'GEO', def: 'The Knowledge Graph is Google\'s store of facts about entities and how they relate. It powers the information panels shown beside some results.' },
   { id: 'llms-txt', term: 'llms.txt', topic: 'GEO', def: 'llms.txt is a proposed text file that gives AI tools a short map of a site. It is a proposal, not a standard the major AI tools have committed to.', href: '/blog/llms-txt-ai-optimization.html', more: 'llms.txt article' },
+  { id: 'ai-mode', term: 'AI Mode', topic: 'GEO', def: 'AI Mode is a Google Search mode where an AI model answers the question in a longer, conversational reply with links to sources. It uses the same Google index as normal search.', href: '/blog/ai-overview-optimization.html', more: 'AI Overviews and AI Mode article' },
+  { id: 'query-fan-out', term: 'Query fan-out', topic: 'GEO', def: 'Query fan-out is how AI search tools split one question into several related searches, then combine the results into one answer. Pages that cover the subtopics clearly have more chances to be used.' },
   { id: 'ai-crawler', term: 'AI crawler', topic: 'GEO', def: 'An AI crawler is a program an AI company uses to read web pages. GPTBot and PerplexityBot are examples. They can be allowed or blocked in robots.txt.' },
 
   // Technical
@@ -64,6 +66,7 @@ const terms: GlossaryTerm[] = [
   { id: 'indexing', term: 'Indexing', topic: 'Technical', def: 'Indexing is when a search engine stores a page it has crawled so the page can appear in results. Not every crawled page is indexed.' },
   { id: 'crawl-budget', term: 'Crawl budget', topic: 'Technical', def: 'Crawl budget is how many pages a search engine will crawl on a site in a given time. It mostly matters for very large sites.' },
   { id: 'robots-txt', term: 'robots.txt', topic: 'Technical', def: 'robots.txt is a text file at the root of a site that tells crawlers which parts they may or may not read.' },
+  { id: 'indexnow', term: 'IndexNow', topic: 'Technical', def: 'IndexNow is a protocol that lets a site tell search engines such as Bing right away that a page was added or changed. Google does not use it.' },
   { id: 'xml-sitemap', term: 'XML sitemap', topic: 'Technical', def: 'An XML sitemap is a file that lists the pages you want search engines to find. It is submitted through Google Search Console.' },
   { id: 'noindex', term: 'noindex', topic: 'Technical', def: 'noindex is a tag that tells search engines not to show a page in results. It is useful for thank-you pages and harmful when left on by mistake.' },
   { id: 'canonical-tag', term: 'Canonical tag', topic: 'Technical', def: 'A canonical tag tells search engines which URL is the main version when the same content can be reached at more than one address.' },
@@ -86,7 +89,7 @@ const terms: GlossaryTerm[] = [
   { id: 'local-citation', term: 'Local citation', topic: 'Local', def: 'A local citation is any listing of a business name, address, and phone number on another site, such as a directory.', href: '/blog/local-citation-building.html', more: 'Citation building article' },
 
   // Analytics
-  { id: 'google-search-console', term: 'Google Search Console', topic: 'Analytics', def: 'Google Search Console is a free Google tool that shows how a site performs in search: which searches it appears for, which pages are indexed, and what problems Google found.' },
+  { id: 'google-search-console', term: 'Google Search Console', topic: 'Analytics', def: 'Google Search Console is a free Google tool that shows how a site performs in search: which searches it appears for, which pages are indexed, and what problems Google found. Since 2026 it also has a Generative AI report with impressions from AI Overviews and AI Mode.' },
   { id: 'ga4', term: 'Google Analytics 4 (GA4)', topic: 'Analytics', def: 'Google Analytics 4 is Google\'s free tool for measuring what visitors do on a site, including where they came from and whether they got in touch.' },
   { id: 'impressions', term: 'Impressions', topic: 'Analytics', def: 'Impressions are the number of times a page appeared in search results, whether or not anyone clicked.' },
   { id: 'ctr', term: 'CTR (click-through rate)', topic: 'Analytics', def: 'CTR is the share of impressions that turned into clicks. Ten clicks from two hundred impressions is a CTR of 5 percent.' },
