@@ -1,0 +1,294 @@
+---
+// Shared page for the small browser tools (llms.txt, robots.txt, JSON-LD).
+// Each page passes its copy and puts the tool itself in the default slot.
+// Everything runs in the visitor's browser. Nothing is fetched, stored, or sent.
+//
+// Copy and download buttons are wired here once:
+//   <button data-copy="output-id">        copies the value of #output-id
+//   <button data-download="output-id" data-filename="llms.txt">  saves it
+// Both report to the nearest [data-tool-status] live region.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Faq from './Faq.astro';
+import { breadcrumb, faqPage, personId } from '../schema';
+import { SITE } from '../consts';
+
+interface Props {
+  path: string;
+  title: string;
+  description: string;
+  /** Short name used in breadcrumbs and the WebApplication schema. */
+  name: string;
+  h1: string;
+  lead: string;
+  faqs: { q: string; a: string }[];
+  service: { href: string; label: string };
+  post: { href: string; label: string };
+}
+
+const { path, title, description, name, h1, lead, faqs, service, post } = Astro.props;
+
+const webApp = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name,
+  url: new URL(path, SITE.url).href,
+  description,
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+  creator: { '@id': personId },
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[
+    breadcrumb([
+      { name: 'Home', path: '/' },
+      { name: 'Tools', path: '/tools.html' },
+      { name, path },
+    ]),
+    webApp,
+    faqPage(faqs),
+  ]}
+>
+  <section class="section tool-shell">
+    <div class="container narrow">
+      <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Tools', href: '/tools.html' }, { name }]} />
+      <p class="eyebrow">Free tool</p>
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+      <p class="private-note">
+        This tool runs in your browser. Nothing you type is stored or sent anywhere.
+      </p>
+      <slot name="notice" />
+      <noscript>
+        <p class="tool-notice">
+          This tool needs JavaScript to build the output. Turn JavaScript on, or
+          read the "How to use it" section below to write the file by hand.
+        </p>
+      </noscript>
+
+      <slot />
+
+      <section class="how" aria-labelledby="how-heading">
+        <h2 id="how-heading">How to use it</h2>
+        <slot name="how" />
+      </section>
+
+      <div class="next card">
+        <h2>Want this done for you?</h2>
+        <p class="muted">
+          Read <a href={post.href}>{post.label}</a>, browse <a href="/tools.html">the other free tools</a>,
+          or see <a href={service.href}>{service.label}</a>.
+        </p>
+        <a href="/contact.html" class="btn btn-primary">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faqs} />
+</BaseLayout>
+
+<script>
+  const valueOf = (id: string) =>
+    (document.getElementById(id) as HTMLTextAreaElement | null)?.value ?? '';
+
+  const report = (from: Element, text: string) => {
+    const box = from.closest('[data-tool]')?.querySelector<HTMLElement>('[data-tool-status]');
+    if (box) box.textContent = text;
+  };
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const id = btn.dataset.copy || '';
+      const text = valueOf(id);
+      if (!text.trim()) return report(btn, 'Nothing to copy yet.');
+      try {
+        await navigator.clipboard.writeText(text);
+        report(btn, 'Copied to the clipboard.');
+      } catch {
+        // Older browsers or blocked clipboard: select the text instead.
+        const out = document.getElementById(id) as HTMLTextAreaElement | null;
+        out?.focus();
+        out?.select();
+        report(btn, 'Could not copy. The text is selected, so press Ctrl+C or Cmd+C.');
+      }
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-download]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const text = valueOf(btn.dataset.download || '');
+      if (!text.trim()) return report(btn, 'Nothing to download yet.');
+      const name = btn.dataset.filename || 'file.txt';
+      const url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      report(btn, `Saved as ${name}.`);
+    });
+  });
+</script>
+
+<style is:global>
+  /* Shared by every tool page. Scoped under .tool-shell so nothing leaks. */
+  .tool-shell h1 {
+    margin-bottom: 1rem;
+  }
+  .tool-shell [hidden] {
+    display: none !important;
+  }
+  .tool-shell .private-note {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .tool-shell .tool-notice {
+    margin-top: 1.4rem;
+    padding: 1rem 1.2rem;
+    background: var(--tint-amber);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    font-size: 0.95rem;
+  }
+  .tool-shell .tool-notice a {
+    color: var(--link);
+  }
+  .tool-shell .tool {
+    margin-top: 2.2rem;
+    padding: clamp(1.2rem, 3vw, 1.8rem);
+    background: var(--bg-elev);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .tool-shell .tool h2 {
+    font-size: 1.4rem;
+  }
+  .tool-shell fieldset {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    min-width: 0;
+  }
+  .tool-shell legend {
+    padding: 0 0.4rem;
+    font-weight: 700;
+    font-family: var(--font-display);
+  }
+  .tool-shell .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .tool-shell .field label,
+  .tool-shell .field-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .tool-shell .hint {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  .tool-shell input[type='text'],
+  .tool-shell input[type='url'],
+  .tool-shell input[type='tel'],
+  .tool-shell select,
+  .tool-shell textarea {
+    background: var(--bg);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    padding: 0.65rem 0.8rem;
+    font: inherit;
+    width: 100%;
+  }
+  .tool-shell textarea {
+    resize: vertical;
+  }
+  .tool-shell input:focus-visible,
+  .tool-shell select:focus-visible,
+  .tool-shell textarea:focus-visible {
+    border-color: var(--accent);
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .tool-shell .output {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    background: var(--bg-elev-2);
+    white-space: pre;
+    overflow: auto;
+  }
+  .tool-shell .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+  }
+  .tool-shell .btn-small {
+    min-height: 2.4rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+  .tool-shell .status {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    min-height: 1.4em;
+  }
+  .tool-shell .how {
+    margin-top: 3rem;
+  }
+  .tool-shell .how h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+  }
+  .tool-shell .how ol {
+    list-style: decimal;
+    padding-left: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .tool-shell .how p + p,
+  .tool-shell .how ol + p,
+  .tool-shell .how p + ol {
+    margin-top: 0.9rem;
+  }
+  .tool-shell .how a,
+  .tool-shell .tool a {
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .tool-shell code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+  }
+  .tool-shell .next {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+  }
+  .tool-shell .next h2 {
+    font-size: 1.5rem;
+  }
+</style>

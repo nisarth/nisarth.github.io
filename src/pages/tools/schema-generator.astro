@@ -1,0 +1,228 @@
+---
+import ToolShell from '../../components/ToolShell.astro';
+
+const path = '/tools/schema-generator.html';
+
+const faqs = [
+  {
+    q: 'What is JSON-LD structured data?',
+    a: 'JSON-LD is a small block of code that describes a page in a format search engines read easily, such as who runs a business, where it is, and when it is open. It sits in the page HTML and visitors do not see it.',
+  },
+  {
+    q: 'Will this schema get me rich results?',
+    a: 'Not on its own. Structured data makes a page eligible for some search features, but Google decides what to show. Valid markup is never a guarantee.',
+  },
+  {
+    q: 'Do I need special schema for AI Overviews or AI Mode?',
+    a: 'No. Google says no special markup is needed to appear in AI Overviews or AI Mode. Clear, accurate structured data still helps search engines understand who you are.',
+  },
+  {
+    q: 'Is anything I type saved or sent?',
+    a: 'No. The tool runs in your browser. Nothing is stored, and nothing is sent to any server.',
+  },
+];
+---
+
+<ToolShell
+  path={path}
+  title="Free Schema Generator: JSON-LD for Organization, LocalBusiness, Person"
+  description="A free JSON-LD structured data generator for Organization, LocalBusiness, and Person. Fill in your details and copy a ready script block. Runs in your browser."
+  name="Schema generator"
+  h1="Structured data (JSON-LD) generator"
+  lead="This tool writes JSON-LD structured data, the code that tells search engines who you are, for an Organization, a LocalBusiness, or a Person. Fill in what applies, copy the script block, and paste it into your page."
+  faqs={faqs}
+  service={{ href: '/services/seo.html', label: 'how I do SEO' }}
+  post={{ href: '/blog/schema-markup-guide.html', label: 'the full schema markup guide' }}
+>
+  <p class="tool-notice" slot="notice">
+    Always test the result in the
+    <a href="https://validator.schema.org/" rel="noopener noreferrer" target="_blank">Schema Markup Validator</a>
+    and Google's
+    <a href="https://search.google.com/test/rich-results" rel="noopener noreferrer" target="_blank">Rich Results Test</a>.
+    Structured data does not guarantee any rich result, and Google needs no special markup
+    for AI Overviews or AI Mode.
+  </p>
+
+  <div class="tool" data-tool data-schema>
+    <div class="field">
+      <label for="schema-type">Type</label>
+      <select id="schema-type">
+        <option value="Organization">Organization</option>
+        <option value="LocalBusiness">LocalBusiness (a place customers visit or a local service)</option>
+        <option value="Person">Person</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="schema-name">Name</label>
+      <input id="schema-name" type="text" />
+    </div>
+    <div class="field">
+      <label for="schema-url">Website URL</label>
+      <input id="schema-url" type="url" placeholder="https://www.example.com/" />
+    </div>
+    <div class="field">
+      <label for="schema-image" data-image-label>Logo URL</label>
+      <input id="schema-image" type="url" aria-describedby="schema-image-hint" />
+      <span class="hint" id="schema-image-hint">A full URL to an image on your site.</span>
+    </div>
+    <div class="field">
+      <label for="schema-description">Description</label>
+      <textarea id="schema-description" rows="3"></textarea>
+    </div>
+    <div class="field">
+      <label for="schema-sameas">Profile URLs (optional)</label>
+      <textarea id="schema-sameas" rows="3" spellcheck="false" aria-describedby="schema-sameas-hint"></textarea>
+      <span class="hint" id="schema-sameas-hint">One per line, such as your LinkedIn, Facebook, or Google Business Profile link.</span>
+    </div>
+
+    <fieldset data-local hidden>
+      <legend>Business address and hours</legend>
+      <div class="field">
+        <label for="schema-street">Street address</label>
+        <input id="schema-street" type="text" autocomplete="street-address" />
+      </div>
+      <div class="field">
+        <label for="schema-city">City</label>
+        <input id="schema-city" type="text" autocomplete="address-level2" />
+      </div>
+      <div class="field">
+        <label for="schema-region">State or region</label>
+        <input id="schema-region" type="text" autocomplete="address-level1" />
+      </div>
+      <div class="field">
+        <label for="schema-postal">Postal code</label>
+        <input id="schema-postal" type="text" autocomplete="postal-code" />
+      </div>
+      <div class="field">
+        <label for="schema-country">Country</label>
+        <input id="schema-country" type="text" aria-describedby="schema-country-hint" />
+        <span class="hint" id="schema-country-hint">The two-letter code is best, such as IN, US, or GB.</span>
+      </div>
+      <div class="field">
+        <label for="schema-phone">Phone</label>
+        <input id="schema-phone" type="tel" placeholder="+91 ..." />
+      </div>
+      <div class="field">
+        <label for="schema-hours">Opening hours (optional)</label>
+        <textarea id="schema-hours" rows="3" spellcheck="false" aria-describedby="schema-hours-hint"></textarea>
+        <span class="hint" id="schema-hours-hint">
+          One line per set of days, such as <code>Mo-Fr 09:00-18:00</code> or <code>Sa,Su 10:00-14:00</code>.
+        </span>
+      </div>
+    </fieldset>
+
+    <div class="field">
+      <label for="schema-output">Your JSON-LD</label>
+      <textarea id="schema-output" class="output" rows="18" readonly spellcheck="false"></textarea>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary btn-small" data-copy="schema-output">Copy</button>
+    </div>
+    <p class="status" role="status" aria-live="polite" data-tool-status></p>
+  </div>
+
+  <Fragment slot="how">
+    <ol>
+      <li>Pick the type. Use Organization for a company, LocalBusiness for a shop, clinic, or local service, and Person for a personal site.</li>
+      <li>Fill in only what is true and also shown on your page. Leave a field empty and it is left out.</li>
+      <li>Copy the script block and paste it into the <code>&lt;head&gt;</code> or <code>&lt;body&gt;</code> of the page it describes, usually the home page.</li>
+      <li>Test it in the Schema Markup Validator and the Rich Results Test, then fix any errors.</li>
+    </ol>
+    <p>
+      Keep the details the same as your Google Business Profile and your other listings.
+      Matching name, address, and phone everywhere helps search engines trust them.
+    </p>
+  </Fragment>
+</ToolShell>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-schema]');
+  if (root) {
+    const $ = <T extends HTMLElement = HTMLInputElement>(id: string) =>
+      root.querySelector<T>('#schema-' + id)!;
+    const val = (id: string) => $(id).value.trim();
+    const type = $<HTMLSelectElement>('type');
+    const local = root.querySelector<HTMLElement>('[data-local]')!;
+    const imageLabel = root.querySelector<HTMLElement>('[data-image-label]')!;
+    const out = $<HTMLTextAreaElement>('output');
+    const status = root.querySelector<HTMLElement>('[data-tool-status]')!;
+
+    const DAYS: Record<string, string> = {
+      Mo: 'Monday', Tu: 'Tuesday', We: 'Wednesday', Th: 'Thursday',
+      Fr: 'Friday', Sa: 'Saturday', Su: 'Sunday',
+    };
+    const ORDER = Object.keys(DAYS);
+
+    // "Mo-Fr 09:00-18:00" or "Sa,Su 10:00-14:00" to an OpeningHoursSpecification.
+    const parseHours = (line: string) => {
+      const m = line.match(/^([A-Za-z,\- ]+?)\s+(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})$/);
+      if (!m) return null;
+      const days: string[] = [];
+      for (const part of m[1].replace(/\s/g, '').split(',')) {
+        const [a, b] = part.split('-').map((d) => d.slice(0, 1).toUpperCase() + d.slice(1, 2).toLowerCase());
+        const from = ORDER.indexOf(a);
+        const to = b ? ORDER.indexOf(b) : from;
+        if (from < 0 || to < 0 || to < from) return null;
+        for (let i = from; i <= to; i++) days.push(DAYS[ORDER[i]]);
+      }
+      const pad = (t: string) => t.padStart(5, '0');
+      return { '@type': 'OpeningHoursSpecification', dayOfWeek: days, opens: pad(m[2]), closes: pad(m[3]) };
+    };
+
+    const render = () => {
+      const t = type.value;
+      const isLocal = t === 'LocalBusiness';
+      local.hidden = !isLocal;
+      imageLabel.textContent = t === 'Person' ? 'Photo URL' : 'Logo URL';
+
+      const data: Record<string, unknown> = { '@context': 'https://schema.org', '@type': t };
+      const set = (key: string, v: unknown) => {
+        if (Array.isArray(v) ? v.length : v) data[key] = v;
+      };
+      set('name', val('name'));
+      set('url', val('url'));
+      if (t === 'Person') set('image', val('image'));
+      else if (t === 'Organization') set('logo', val('image'));
+      else {
+        set('image', val('image'));
+        set('logo', val('image'));
+      }
+      set('description', val('description'));
+
+      let skipped = 0;
+      if (isLocal) {
+        const address: Record<string, string> = { '@type': 'PostalAddress' };
+        const parts: [string, string][] = [
+          ['streetAddress', 'street'], ['addressLocality', 'city'], ['addressRegion', 'region'],
+          ['postalCode', 'postal'], ['addressCountry', 'country'],
+        ];
+        parts.forEach(([key, id]) => {
+          if (val(id)) address[key] = val(id);
+        });
+        if (Object.keys(address).length > 1) data.address = address;
+        set('telephone', val('phone'));
+        const hours = val('hours').split('\n').map((l) => l.trim()).filter(Boolean);
+        const specs = hours.map(parseHours);
+        skipped = specs.filter((s) => !s).length;
+        set('openingHoursSpecification', specs.filter(Boolean));
+      }
+      set('sameAs', val('sameas').split('\n').map((l) => l.trim()).filter(Boolean));
+
+      // Escape "<" so no value can close the script tag early.
+      const json = JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
+      // Tags are built in pieces so this inline script never contains a
+      // literal script tag that HTML parsers or checkers could trip on.
+      const tag = 'script';
+      out.value = `<${tag} type="application/ld+json">\n${json}\n</${tag}>\n`;
+      status.textContent = skipped
+        ? `${skipped} opening hours line${skipped > 1 ? 's were' : ' was'} not understood and left out. Use a form like Mo-Fr 09:00-18:00.`
+        : '';
+    };
+
+    root.addEventListener('input', (e) => {
+      if (e.target !== out) render();
+    });
+    type.addEventListener('change', render);
+    render();
+  }
+</script>

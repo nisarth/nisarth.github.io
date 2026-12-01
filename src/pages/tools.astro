@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { breadcrumb } from '../schema';
+import { SITE } from '../consts';
+
+const path = '/tools.html';
+const title = 'Free SEO, AEO, and GEO Tools and Checklists';
+const description =
+  'Free tools that run in your browser: an llms.txt generator, robots.txt rules for AI crawlers, a JSON-LD schema generator, plus SEO, AEO, and GEO checklists and a glossary.';
+
+const tools = [
+  {
+    href: '/tools/llms-txt-generator.html',
+    name: 'llms.txt generator',
+    text: 'Build an llms.txt file that lists your key pages for AI tools.',
+  },
+  {
+    href: '/tools/robots-txt-ai-crawlers.html',
+    name: 'robots.txt rules for AI crawlers',
+    text: 'Choose which AI search and training crawlers may read your site.',
+  },
+  {
+    href: '/tools/schema-generator.html',
+    name: 'Schema generator',
+    text: 'Write JSON-LD for an Organization, a LocalBusiness, or a Person.',
+  },
+];
+
+const reference = [
+  { href: '/seo-audit-checklist.html', name: 'SEO audit checklist', text: 'Tick off the checks your site passes and see where to look next.' },
+  { href: '/aeo-checklist.html', name: 'AEO checklist', text: 'Check if a page is ready to be shown as a direct answer.' },
+  { href: '/geo-checklist.html', name: 'GEO checklist', text: 'Check if AI tools can find, read, and cite your business.' },
+  { href: '/glossary.html', name: 'Glossary', text: 'Search terms explained in one or two sentences.' },
+];
+
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Free tools by Nisarth Patel',
+  itemListElement: [...tools, ...reference].map((t, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: t.name,
+    url: new URL(t.href, SITE.url).href,
+  })),
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[breadcrumb([{ name: 'Home', path: '/' }, { name: 'Tools', path }]), itemList]}
+>
+  <section class="section">
+    <div class="container">
+      <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Tools' }]} />
+      <p class="eyebrow">Free tools</p>
+      <h1>Free tools</h1>
+      <p class="lead narrow-lead">
+        Small tools for getting found in search and in AI answers. Each one runs in your
+        browser, so nothing you type is stored or sent anywhere.
+      </p>
+
+      <h2 class="group-heading">Generators</h2>
+      <div class="tool-grid">
+        {
+          tools.map((t) => (
+            <a class="card tool-card reveal" href={t.href}>
+              <h3>{t.name}</h3>
+              <p class="muted">{t.text}</p>
+            </a>
+          ))
+        }
+      </div>
+
+      <h2 class="group-heading">Checklists and reference</h2>
+      <div class="tool-grid">
+        {
+          reference.map((t) => (
+            <a class="card tool-card reveal" href={t.href}>
+              <h3>{t.name}</h3>
+              <p class="muted">{t.text}</p>
+            </a>
+          ))
+        }
+      </div>
+
+      <p class="more muted">
+        Want to learn the ideas behind these tools? Start with <a href="/guides.html">the guides</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .narrow-lead {
+    max-width: 62ch;
+    margin: 0.8rem 0 1rem;
+  }
+  .tool-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.3rem;
+  }
+  .group-heading {
+    margin: 3rem 0 1.4rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+  .tool-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+  }
+  .tool-card:hover h3 {
+    color: var(--accent);
+  }
+  .more {
+    margin-top: 3rem;
+  }
+</style>

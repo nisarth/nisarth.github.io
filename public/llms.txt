@@ -123,6 +123,8 @@ https://nisarth.github.io/blog/category/local-business.html
 ### SEO Articles - Tips, Guides & Strategies
 https://nisarth.github.io/blog/category/seo.html
 
+- Freelance SEO Consultant vs Agency: Which Fits a Small Business?: https://nisarth.github.io/blog/freelance-seo-consultant-vs-agency.html
+- Hiring an SEO or Automation Freelancer from India: How It Works: https://nisarth.github.io/blog/hire-seo-freelancer-from-india.html
 - 15 SEO Mistakes Businesses Make and How to Fix Each One: https://nisarth.github.io/blog/seo-mistakes-businesses-make.html
 - Content Marketing Strategy for SEO: Building a System That Compounds: https://nisarth.github.io/blog/content-marketing-strategy.html
 - Core Web Vitals and Page Speed: What They Measure and How to Fix Them: https://nisarth.github.io/blog/core-web-vitals-guide.html
