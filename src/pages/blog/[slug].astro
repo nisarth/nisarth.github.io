@@ -12,11 +12,12 @@ export async function getStaticPaths() {
     params: { slug: post.id },
     props: {
       post,
+      supersededBy: post.data.supersededBy ? bySlug.get(post.data.supersededBy) : undefined,
       // Resolve the related slugs to real entries here, so the layout does not
       // need collection access.
       related: post.data.related
         .map((slug) => bySlug.get(slug))
-        .filter((p) => p !== undefined)
+        .filter((p) => p !== undefined && !p.data.noindex)
         .map((p) => ({
           slug: p.id,
           title: p.data.title,
@@ -26,7 +27,7 @@ export async function getStaticPaths() {
   }));
 }
 
-const { post, related } = Astro.props;
+const { post, related, supersededBy } = Astro.props;
 const d = post.data;
 // The service page this topic supports, so every article routes readers back
 // into the commercial pages instead of dead-ending.
@@ -51,6 +52,8 @@ const iso = (date: Date) => date.toISOString().slice(0, 10);
   speakable={d.speakable}
   related={related}
   service={service ? { slug: service.slug, name: service.name } : undefined}
+  noindex={d.noindex}
+  supersededBy={supersededBy ? { slug: supersededBy.id, title: supersededBy.data.title } : undefined}
 >
   <Content />
 </BlogLayout>

@@ -1,0 +1,73 @@
+---
+// A short set of hand-picked articles for a marketing page, so every core page
+// links into the blog and passes readers (and crawlers) to the writing that
+// backs it up. Slugs that do not exist or are marked noindex are skipped.
+import { listedPosts } from '../data/topic-links';
+
+interface Props {
+  slugs: string[];
+  heading?: string;
+  id?: string;
+}
+
+const { slugs, heading = 'Further reading', id = 'further-reading' } = Astro.props;
+const bySlug = new Map((await listedPosts()).map((p) => [p.id, p]));
+const posts = slugs.flatMap((s) => {
+  const p = bySlug.get(s);
+  return p ? [p] : [];
+});
+---
+
+{
+  posts.length > 0 && (
+    <section class="section-sm" aria-labelledby={id}>
+      <div class="container">
+        <h2 id={id} class="fr-heading">{heading}</h2>
+        <div class="fr-grid">
+          {posts.map((p) => (
+            <a class="card fr-card" href={`/blog/${p.id}.html`}>
+              <span class="fr-tag">{p.data.category}</span>
+              <span class="fr-title">{p.data.title}</span>
+              <span class="muted fr-meta">{p.data.readingTime}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .fr-heading {
+    font-size: 1.5rem;
+  }
+  .fr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1.3rem;
+  }
+  .fr-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .fr-tag {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .fr-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .fr-meta {
+    font-size: 0.85rem;
+  }
+  .fr-card:hover .fr-title {
+    color: var(--accent);
+  }
+</style>

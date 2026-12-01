@@ -10,6 +10,7 @@ readingTime: '14 min read'
 excerpt: 'Cut through the noise with platform-specific strategies, engagement-driven content formats, and measurement frameworks that track real business ROI.'
 emoji: '📱'
 displayDate: 'April 10, 2026'
+noindex: true
 related:
   - 'content-marketing-strategy'
   - 'marketing-funnel-design'

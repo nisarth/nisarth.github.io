@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import PostCard from '../components/PostCard.astro';
-import { getCollection } from 'astro:content';
+import { listedPosts } from '../data/topic-links';
 import categories from '../data/blog-categories.json';
 import { breadcrumb, blogIndex } from '../schema';
 
@@ -10,7 +10,7 @@ const title = 'Blog: SEO, AI Automation & Digital Growth | Nisarth Patel';
 const description =
   'Practical articles on SEO, AI automation, GEO, web development, and digital marketing from Nisarth Patel, a digital growth specialist in Ahmedabad, India.';
 
-const posts = (await getCollection('blog')).sort((a, b) => {
+const posts = (await listedPosts()).sort((a, b) => {
   const diff = b.data.published.getTime() - a.data.published.getTime();
   return diff !== 0 ? diff : a.data.title.localeCompare(b.data.title);
 });
@@ -48,7 +48,7 @@ const countOf = (slug: string) =>
         />
         <ul class="link-chips">
           {
-            categories.map((c) => (
+            categories.filter((c) => !c.noindex).map((c) => (
               <li>
                 <a href={`/blog/category/${c.slug}.html`}>
                   {c.heading.replace(/ Articles$/, '')} ({countOf(c.slug)})

@@ -2,7 +2,7 @@
 title: 'Core Web Vitals Explained: What They Are and How to Fix Them'
 description: 'A practical guide to Core Web Vitals - LCP, INP, and CLS diagnosis and fixes with real examples, PageSpeed Insights workflows, and field vs lab data explained.'
 heading: 'Core Web Vitals Explained: What They Are and How to Fix Them'
-category: 'Performance'
+category: 'SEO'
 categorySlug: 'seo'
 published: 2026-04-10
 modified: 2026-04-12

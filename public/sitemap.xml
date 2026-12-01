@@ -73,12 +73,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://nisarth.github.io/blog/category/digital-marketing.html</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://nisarth.github.io/blog/category/ecommerce-saas.html</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -133,12 +127,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nisarth.github.io/blog/digital-marketing-budget.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://nisarth.github.io/blog/ecommerce-conversion-optimization.html</loc>
     <lastmod>2026-04-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -146,12 +134,6 @@
   </url>
   <url>
     <loc>https://nisarth.github.io/blog/ecommerce-seo-guide.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://nisarth.github.io/blog/email-marketing-strategy.html</loc>
     <lastmod>2026-04-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -188,12 +170,6 @@
   </url>
   <url>
     <loc>https://nisarth.github.io/blog/get-mentioned-by-chatgpt.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://nisarth.github.io/blog/google-ads-optimization.html</loc>
     <lastmod>2026-04-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -259,12 +235,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://nisarth.github.io/blog/marketing-funnel-design.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://nisarth.github.io/blog/mobile-first-web-design.html</loc>
     <lastmod>2026-04-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -290,12 +260,6 @@
   </url>
   <url>
     <loc>https://nisarth.github.io/blog/product-page-optimization.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://nisarth.github.io/blog/progressive-web-apps-guide.html</loc>
     <lastmod>2026-04-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -344,12 +308,6 @@
   </url>
   <url>
     <loc>https://nisarth.github.io/blog/seo-roi-measurement.html</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://nisarth.github.io/blog/social-media-roi.html</loc>
     <lastmod>2026-04-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -428,19 +386,19 @@
   </url>
   <url>
     <loc>https://nisarth.github.io/guides/aeo.html</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nisarth.github.io/guides/geo.html</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nisarth.github.io/guides/seo.html</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

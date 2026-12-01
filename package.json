@@ -19,7 +19,8 @@
     "verify:csp": "node tools/verify/csp.mjs",
     "fix:prose": "node tools/fix-blog-prose.mjs",
     "gen:llms": "node tools/gen-llms.mjs",
-    "gen:dates": "node tools/gen-last-updated.mjs"
+    "gen:dates": "node tools/gen-last-updated.mjs",
+    "indexnow": "node tools/indexnow.mjs"
   },
   "dependencies": {
     "astro": "^6.4.6"

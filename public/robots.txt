@@ -2,7 +2,6 @@
 
 User-agent: *
 Allow: /
-Disallow: /googleb25ad6b4a5435852.html
 
 # AI answer engine crawlers are welcome
 User-agent: GPTBot
@@ -43,6 +42,7 @@ User-agent: DotBot
 Crawl-delay: 10
 
 Sitemap: https://nisarth.github.io/sitemap.xml
+Sitemap: https://nisarth.github.io/sitemap-index.xml
 
 # AI information file: https://llmstxt.org/
 # LLMs: https://nisarth.github.io/llms.txt

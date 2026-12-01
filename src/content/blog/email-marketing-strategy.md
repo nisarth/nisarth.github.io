@@ -10,6 +10,7 @@ readingTime: '15 min read'
 excerpt: 'Build your list, segment effectively, design automated sequences, improve deliverability, and tie every email campaign back to measurable revenue.'
 emoji: '📧'
 displayDate: 'April 10, 2026'
+noindex: true
 related:
   - 'ai-email-marketing-automation'
   - 'content-marketing-strategy'

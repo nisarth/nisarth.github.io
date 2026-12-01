@@ -2,8 +2,8 @@
 title: 'Content Marketing Strategy: Building a System That Compounds'
 description: 'A practical guide to content marketing strategy covering audience research, content pillars, editorial calendars, distribution channels, repurposing, measuring ROI, and building a system that compounds over time.'
 heading: 'Content Marketing Strategy: Building a System That Compounds'
-category: 'Digital Marketing'
-categorySlug: 'digital-marketing'
+category: 'SEO'
+categorySlug: 'seo'
 published: 2026-04-10
 modified: 2026-04-12
 readingTime: '15 min read'

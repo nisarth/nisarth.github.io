@@ -10,6 +10,7 @@ readingTime: '15 min read'
 excerpt: 'Design TOFU, MOFU, and BOFU content strategies with lead nurturing sequences and conversion points that guide prospects to purchase decisions.'
 emoji: '🎯'
 displayDate: 'April 10, 2026'
+noindex: true
 related:
   - 'landing-page-conversion'
   - 'google-ads-optimization'

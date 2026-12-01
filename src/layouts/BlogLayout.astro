@@ -30,12 +30,15 @@ interface Props {
   speakable: string[];
   related: RelatedPost[];
   service?: { slug: string; name: string };
+  noindex?: boolean;
+  /** The post that replaces this one, shown as a notice when set. */
+  supersededBy?: { slug: string; title: string };
 }
 
 const {
   title, description, heading, category, categorySlug, slug,
   published, modified, displayDate, readingTime, toc, faqs, speakable, related,
-  service,
+  service, noindex = false, supersededBy,
 } = Astro.props;
 
 const path = `/blog/${slug}.html`;
@@ -57,6 +60,7 @@ const shareUrl = new URL(path, SITE.url).href;
   description={description}
   path={path}
   ogType="article"
+  noindex={noindex}
   jsonLd={[
     article({
       headline: title,
@@ -95,11 +99,26 @@ const shareUrl = new URL(path, SITE.url).href;
         <span>By <a href="/about.html">{SITE.name}</a></span>
       </p>
       {
-        hub && (
+        supersededBy && (
+          <p class="post-hub">
+            This topic is now covered in more depth in{' '}
+            <a href={`/blog/${supersededBy.slug}.html`}>{supersededBy.title}</a>.
+          </p>
+        )
+      }
+      {
+        hub ? (
           <p class="post-hub">
             Part of the <a href={`/guides/${hub.slug}.html`}>{hub.name} guide</a>. New
             to a term? See the <a href="/glossary.html">glossary</a>.
           </p>
+        ) : (
+          service && (
+            <p class="post-hub">
+              Part of my <a href={`/services/${service.slug}.html`}>{service.name} work</a>.
+              New to a term? See the <a href="/glossary.html">glossary</a>.
+            </p>
+          )
         )
       }
     </header>

@@ -96,7 +96,6 @@ https://nisarth.github.io/blog/category/ai-automation.html
 ### Digital Marketing Articles - Ads, Content & Strategy
 https://nisarth.github.io/blog/category/digital-marketing.html
 
-- Content Marketing Strategy: Building a System That Compounds: https://nisarth.github.io/blog/content-marketing-strategy.html
 - Email Marketing Strategy: From List Building to Revenue: https://nisarth.github.io/blog/email-marketing-strategy.html
 - Google Ads Optimization: Reducing CPA While Increasing Conversions: https://nisarth.github.io/blog/google-ads-optimization.html
 - How to Allocate Your Digital Marketing Budget in 2026: https://nisarth.github.io/blog/digital-marketing-budget.html
@@ -136,6 +135,7 @@ https://nisarth.github.io/blog/category/local-business.html
 https://nisarth.github.io/blog/category/seo.html
 
 - 15 SEO Mistakes Businesses Make and How to Fix Each One: https://nisarth.github.io/blog/seo-mistakes-businesses-make.html
+- Content Marketing Strategy: Building a System That Compounds: https://nisarth.github.io/blog/content-marketing-strategy.html
 - Core Web Vitals Explained: What They Are and How to Fix Them: https://nisarth.github.io/blog/core-web-vitals-guide.html
 - Image SEO: How to Optimize Visual Content for Search Engines: https://nisarth.github.io/blog/image-seo-optimization.html
 - Link Building Strategies That Actually Work in 2026: https://nisarth.github.io/blog/link-building-strategies.html
@@ -153,7 +153,6 @@ https://nisarth.github.io/blog/category/web-development.html
 
 - Landing Page Design for Conversions: Principles That Work: https://nisarth.github.io/blog/landing-page-conversion.html
 - Mobile-First Web Design: Building for the 70% on Phones: https://nisarth.github.io/blog/mobile-first-web-design.html
-- Progressive Web Apps in 2026: When and Why They Make Sense: https://nisarth.github.io/blog/progressive-web-apps-guide.html
 - Web Accessibility: Building Sites That Work for Everyone: https://nisarth.github.io/blog/web-accessibility-guide.html
 - Why Static Sites Win: Performance, Security, and SEO Benefits: https://nisarth.github.io/blog/static-site-performance.html
 - Website Speed Optimization: A Guide to Sub-2-Second Load Times: https://nisarth.github.io/blog/website-speed-optimization.html

@@ -1,9 +1,14 @@
 // Generates sitemap.xml from the pages Astro actually built.
 //
-// The previous version kept its own hardcoded copies of the service and city
-// slugs, duplicating src/data/services.ts and src/data/cities.ts, and was never
-// run by the build. Reading dist/ instead means the sitemap cannot drift: if a
-// page exists it is listed, and if it does not it is not.
+// Reading dist/ means the sitemap cannot drift: if a page exists it is listed,
+// and if it does not it is not.
+//
+// Three files are written, all listing the same URLs:
+//   sitemap.xml        the main sitemap
+//   sitemap-index.xml  a sitemap index pointing at sitemap.xml
+//   sitemap.txt        one URL per line
+// The extra entry points exist because Search Console can stall on a single
+// sitemap URL ("Couldn't fetch") and a fresh URL is the known way past it.
 //
 // Run automatically by `npm run build`, after `astro build`.
 import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
@@ -55,7 +60,12 @@ function lastChanged(file) {
 const newest = (...dates) => dates.filter(Boolean).sort().pop();
 
 // Which source files decide a given URL's content.
-const DATA = [join(root, 'src/data/services.ts'), join(root, 'src/data/cities.ts')];
+const DATA = {
+  services: join(root, 'src/data/services.ts'),
+  hubs: join(root, 'src/data/hubs.ts'),
+  categories: join(root, 'src/data/blog-categories.json'),
+  glossary: join(root, 'src/data/glossary.ts'),
+};
 const LAYOUT = [
   join(root, 'src/layouts/BaseLayout.astro'),
   join(root, 'src/components/Seo.astro'),
@@ -64,17 +74,22 @@ const LAYOUT = [
 function sourcesFor(url) {
   const p = join(root, 'src', 'pages');
   if (url === '/') return [join(p, 'index.astro')];
-  if (/^\/services\/[^/]+\/[^/]+\.html$/.test(url))
-    return [join(p, 'services', '[service]', '[city].astro'), ...DATA];
   if (/^\/services\/[^/]+\.html$/.test(url))
-    return [join(p, 'services', '[service].astro'), ...DATA];
-  if (/^\/locations\/[^/]+\.html$/.test(url))
-    return [join(p, 'locations', '[city].astro'), ...DATA];
-  if (url === '/locations.html') return [join(p, 'locations', 'index.astro'), ...DATA];
+    return [join(p, 'services', '[service].astro'), DATA.services];
+  if (/^\/guides\/[^/]+\.html$/.test(url)) return [join(p, 'guides', '[hub].astro'), DATA.hubs];
+  if (/^\/blog\/category\/[^/]+\.html$/.test(url))
+    return [join(p, 'blog', 'category', '[category].astro'), DATA.categories];
+  if (/^\/work\/[^/]+\.html$/.test(url)) {
+    const slug = url.replace(/^\/work\//, '').replace(/\.html$/, '');
+    return [join(p, 'work', '[slug].astro'), join(root, 'src/content/projects', slug + '.md')];
+  }
+  if (url === '/glossary.html') return [join(p, 'glossary.astro'), DATA.glossary];
   return [join(p, url.replace(/^\//, '').replace(/\.html$/, '') + '.astro')];
 }
 
-// Legacy blog pages carry their own dates in JSON-LD. Trust those.
+// Blog posts carry their own content dates in JSON-LD (from the post's
+// `modified` front matter). Trust those: a template rebuild is not a content
+// change, and lastmod should only move when the article itself changes.
 function schemaDate(html) {
   const mod = html.match(/"dateModified"\s*:\s*"([^"]+)"/);
   const pub = html.match(/"datePublished"\s*:\s*"([^"]+)"/);
@@ -86,7 +101,6 @@ function priorityFor(url) {
   if (url === '/services.html') return '0.9';
   if (/^\/services\/[^/]+\.html$/.test(url)) return '0.8';
   if (url === '/about.html' || url === '/work.html') return '0.8';
-  if (/^\/services\/[^/]+\/[^/]+\.html$/.test(url)) return '0.6';
   if (/^\/blog\/category\//.test(url)) return '0.5';
   if (/^\/blog\//.test(url)) return '0.6';
   return '0.7';
@@ -154,7 +168,26 @@ function writeWithRetry(target, contents, attempts = 5) {
   return false;
 }
 
+const newestLastmod = urls.map((u) => u.lastmod).filter(Boolean).sort().pop();
+const index = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  '  <sitemap>',
+  `    <loc>${BASE}/sitemap.xml</loc>`,
+  `    <lastmod>${newestLastmod}</lastmod>`,
+  '  </sitemap>',
+  '</sitemapindex>',
+  '',
+].join('\n');
+const txt = urls.map((u) => u.loc).join('\n') + '\n';
+
 // public/ is the committed source of truth, dist/ is what gets deployed.
-writeWithRetry(join(pub, 'sitemap.xml'), xml);
-writeWithRetry(join(dist, 'sitemap.xml'), xml);
+for (const [name, contents] of [
+  ['sitemap.xml', xml],
+  ['sitemap-index.xml', index],
+  ['sitemap.txt', txt],
+]) {
+  writeWithRetry(join(pub, name), contents);
+  writeWithRetry(join(dist, name), contents);
+}
 console.log(`gen-sitemap: ${urls.length} URLs written (${skippedNoindex} noindex pages skipped)`);
