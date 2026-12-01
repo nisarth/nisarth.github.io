@@ -75,8 +75,8 @@ Written from client work. Grouped by topic, newest first within each group.
 https://nisarth.github.io/blog/category/aeo.html
 
 - AEO vs SEO: Understanding the Difference and Why You Need Both: https://nisarth.github.io/blog/aeo-vs-seo.html
-- FAQ Schema and People Also Ask: Owning the Answer Layer: https://nisarth.github.io/blog/faq-schema-optimization.html
-- How to Win Featured Snippets: A Data-Driven Approach: https://nisarth.github.io/blog/featured-snippets-guide.html
+- FAQ Schema and People Also Ask: What Still Works: https://nisarth.github.io/blog/faq-schema-optimization.html
+- How to Win Featured Snippets: Paragraph, List, and Table Formats: https://nisarth.github.io/blog/featured-snippets-guide.html
 - Voice Search Optimization: Preparing Content for Spoken Queries: https://nisarth.github.io/blog/voice-search-optimization.html
 - Zero-Click Searches: How to Win When Users Never Click: https://nisarth.github.io/blog/zero-click-search-strategy.html
 - What Is AEO (Answer Engine Optimization)? A Plain Guide: https://nisarth.github.io/blog/what-is-aeo.html
@@ -115,28 +115,27 @@ https://nisarth.github.io/blog/category/geo.html
 ### Local Business Articles - Local SEO & Digital Presence
 https://nisarth.github.io/blog/category/local-business.html
 
-- Building a Digital Presence for Local Businesses: https://nisarth.github.io/blog/local-business-digital-presence.html
 - Local Citation Building: Where to List Your Business and Why: https://nisarth.github.io/blog/local-citation-building.html
 - Local SEO: The Complete Guide to Ranking in Your Area: https://nisarth.github.io/blog/local-seo-guide.html
 - Online Review Management: Turning Reviews into Revenue: https://nisarth.github.io/blog/review-management-strategy.html
-- Google My Business Optimization: A Practical Guide: https://nisarth.github.io/blog/google-my-business-optimization.html
+- Google Business Profile Optimization: A Practical Guide: https://nisarth.github.io/blog/google-my-business-optimization.html
 
 ### SEO Articles - Tips, Guides & Strategies
 https://nisarth.github.io/blog/category/seo.html
 
 - 15 SEO Mistakes Businesses Make and How to Fix Each One: https://nisarth.github.io/blog/seo-mistakes-businesses-make.html
-- Content Marketing Strategy: Building a System That Compounds: https://nisarth.github.io/blog/content-marketing-strategy.html
+- Content Marketing Strategy for SEO: Building a System That Compounds: https://nisarth.github.io/blog/content-marketing-strategy.html
 - Core Web Vitals and Page Speed: What They Measure and How to Fix Them: https://nisarth.github.io/blog/core-web-vitals-guide.html
-- Image SEO: How to Optimize Visual Content for Search Engines: https://nisarth.github.io/blog/image-seo-optimization.html
-- Link Building Strategies That Actually Work in 2026: https://nisarth.github.io/blog/link-building-strategies.html
+- Image SEO: How to Optimize Images for Search: https://nisarth.github.io/blog/image-seo-optimization.html
+- Link Building Strategies That Work Without Breaking Google&#39;s Rules: https://nisarth.github.io/blog/link-building-strategies.html
 - Measuring SEO ROI: Metrics That Actually Matter to Your Business: https://nisarth.github.io/blog/seo-roi-measurement.html
 - Search Intent: How to Match Content to What Users Actually Want: https://nisarth.github.io/blog/search-intent-optimization.html
 - SEO for Startups: How to Build Organic Growth from Zero: https://nisarth.github.io/blog/seo-for-startups.html
-- Technical SEO Audit Checklist 2026: https://nisarth.github.io/blog/technical-seo-audit-checklist-2026.html
-- On-Page SEO: The Definitive Guide to Optimizing Every Element: https://nisarth.github.io/blog/on-page-seo-guide.html
-- Keyword Research in 2026: Finding Opportunities Your Competitors Miss: https://nisarth.github.io/blog/keyword-research-strategy.html
+- Technical SEO Audit: Why Each Check Matters and How to Run It: https://nisarth.github.io/blog/technical-seo-audit-checklist-2026.html
+- On-Page SEO: How to Optimize Every Element of a Page: https://nisarth.github.io/blog/on-page-seo-guide.html
+- Keyword Research: How to Find and Choose the Right Search Terms: https://nisarth.github.io/blog/keyword-research-strategy.html
 - Content Silos and Topic Clusters: Structuring Your Site for Rankings: https://nisarth.github.io/blog/content-silo-structure.html
-- Schema Markup: The Complete Guide to Structured Data for SEO: https://nisarth.github.io/blog/schema-markup-guide.html
+- Schema Markup: A Practical Guide to Structured Data for SEO: https://nisarth.github.io/blog/schema-markup-guide.html
 
 ### Web Development Articles - Performance, Design & Accessibility
 https://nisarth.github.io/blog/category/web-development.html

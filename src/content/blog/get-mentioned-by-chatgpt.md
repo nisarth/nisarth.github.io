@@ -170,7 +170,7 @@ faqs:
 
 <p><strong>Tracking tools.</strong> Tools such as Otterly.ai and Profound track how a brand appears across AI tools over time. They are still maturing, but they save time. I use Otterly.ai for ongoing tracking and add manual spot checks.</p>
 
-<p><strong>Search Console and analytics.</strong> Google <a href="https://developers.google.com/search/docs/appearance/ai-features">counts AI Overviews and AI Mode traffic</a> inside the normal Search Console Performance report, under the "Web" search type. It is not split out separately. In your analytics, watch referral traffic from chatgpt.com, perplexity.ai, and gemini.google.com.</p>
+<p><strong>Search Console and analytics.</strong> Google <a href="https://developers.google.com/search/docs/appearance/ai-features">counts AI Overviews and AI Mode traffic</a> inside the normal Search Console Performance report, under the "Web" search type. A separate <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports">Generative AI performance report</a> (added June 2026) shows how often your pages appear in those features, as impressions only. In your analytics, watch referral traffic from chatgpt.com, perplexity.ai, and gemini.google.com.</p>
 
 <h2 id="practical-step-by-step-strategy">The Step-by-Step Plan</h2>
 

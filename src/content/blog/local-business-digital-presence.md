@@ -10,6 +10,8 @@ readingTime: '14 min read'
 excerpt: 'A practical guide covering website essentials, social media, email marketing, and Google Business Profile for local businesses starting from scratch.'
 emoji: '🏪'
 displayDate: 'April 10, 2026'
+noindex: true
+supersededBy: 'local-seo-guide'
 related:
   - 'local-seo-guide'
   - 'google-my-business-optimization'

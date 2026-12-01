@@ -165,7 +165,7 @@ faqs:
 
 <p>Analytics tools count visits, so they miss value from searches that never visit. Measure impressions and actions instead.</p>
 
-<p><strong>Search Console impressions.</strong> Sort your queries by impressions and look at click-through rate. High impressions with a very low CTR (below 2 percent) usually mean a search feature answers the query. Google counts clicks and impressions from AI Overviews and AI Mode inside the normal Web search type, so they are already in these numbers, mixed with regular results.</p>
+<p><strong>Search Console impressions.</strong> Sort your queries by impressions and look at click-through rate. High impressions with a very low CTR (below 2 percent) usually mean a search feature answers the query. Google counts clicks and impressions from AI Overviews and AI Mode inside the normal Web search type, so they are already in these numbers, mixed with regular results. To see how often your pages appear in AI features on their own, use the <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports">Generative AI performance report</a>, which shows impressions only.</p>
 
 <p><strong>Query groups.</strong> I sort queries into three groups: <strong>branded</strong> (includes your business name), <strong>informational</strong> (questions and research), and <strong>transactional</strong> (ready to buy or book). A low CTR on a branded query is a problem. A low CTR on an informational query where you own the snippet is normal.</p>
 
