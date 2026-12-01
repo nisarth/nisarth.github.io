@@ -4,6 +4,9 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Faq from '../components/Faq.astro';
 import { SITE, SOCIAL } from '../consts';
 import { article, breadcrumb, faqPage } from '../schema';
+import { Picture } from 'astro:assets';
+import portrait from '../assets/nisarth.jpg';
+import { publishedCredentials } from '../data/experience';
 
 interface Toc {
   id: string;
@@ -53,6 +56,16 @@ const HUB_FOR_CATEGORY: Record<string, { slug: string; name: string }> = {
 };
 const hub = HUB_FOR_CATEGORY[categorySlug];
 const shareUrl = new URL(path, SITE.url).href;
+// Show an "Updated" date only when the article was actually revised.
+const fmt = (iso: string) =>
+  new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+const updatedLabel = modified && modified !== published ? fmt(modified) : '';
+const credential = publishedCredentials[0];
 ---
 
 <BaseLayout
@@ -93,6 +106,16 @@ const shareUrl = new URL(path, SITE.url).href;
       <h1>{heading}</h1>
       <p class="post-meta">
         <time datetime={published}>{displayDate}</time>
+        {
+          updatedLabel && (
+            <>
+              <span aria-hidden="true">/</span>
+              <span>
+                Updated <time datetime={modified}>{updatedLabel}</time>
+              </span>
+            </>
+          )
+        }
         <span aria-hidden="true">/</span>
         <span>{readingTime}</span>
         <span aria-hidden="true">/</span>
@@ -160,18 +183,29 @@ const shareUrl = new URL(path, SITE.url).href;
   <section class="section-sm" aria-labelledby="author-heading">
     <div class="container narrow">
       <div class="card author">
-        <span class="author-mark" aria-hidden="true">NP</span>
+        <Picture
+          src={portrait}
+          alt={`Portrait of ${SITE.name}`}
+          widths={[72, 144]}
+          sizes="72px"
+          formats={['avif', 'webp']}
+          class="author-photo"
+          loading="lazy"
+        />
         <div>
+          <p class="author-kicker">Written by</p>
           <h2 id="author-heading">{SITE.name}</h2>
           <p class="muted">
-            {SITE.role} from {SITE.location}. I help businesses grow through SEO, AI
-            automation, and modern web development, with {SITE.experienceYears} years of
-            hands-on experience.
+            {SITE.role} based in {SITE.location}, working with clients in India and
+            abroad. {SITE.experienceYears} years of hands-on work in SEO, answer engine
+            optimization, and AI automation.
+            {credential && ` Certified in ${credential.name} (${credential.issuer}).`}
           </p>
           <p class="author-links">
+            <a href="/about.html">About me</a>
+            <a href="/resume.html">Resume</a>
             <a href={SOCIAL.linkedin} rel="noopener noreferrer" target="_blank">LinkedIn</a>
             <a href="/contact.html">Contact</a>
-            <a href="/about.html">About</a>
           </p>
         </div>
       </div>
@@ -374,17 +408,24 @@ const shareUrl = new URL(path, SITE.url).href;
     font-size: 1.15rem;
     margin-bottom: 0.4rem;
   }
-  .author-mark {
-    display: grid;
-    place-items: center;
-    flex: 0 0 auto;
-    width: 56px;
-    height: 56px;
+  /* The <picture> wrapper is the flex item, so it needs the fixed width. */
+  .author > :global(picture) {
+    flex: 0 0 72px;
+  }
+  .author :global(.author-photo) {
+    display: block;
+    width: 72px;
+    height: 72px;
     border-radius: 12px;
-    background: var(--accent);
-    color: var(--accent-ink);
-    font-family: var(--font-display);
-    font-weight: 700;
+    object-fit: cover;
+  }
+  .author-kicker {
+    margin: 0 0 0.2rem;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
   }
   .author-links {
     display: flex;

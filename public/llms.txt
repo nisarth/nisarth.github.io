@@ -46,7 +46,7 @@ Nisarth Patel is a freelance digital growth specialist based in Ahmedabad, Gujar
 - SEO Services for Businesses: https://nisarth.github.io/services/seo.html
   SEO services that help your business rank in Google for the searches your buyers actually type. Technical audits, content, and on-page work that drives organic leads.
 - Web Development Services: Fast, SEO-Ready Sites: https://nisarth.github.io/services/web-development.html
-  Web development services for fast, accessible, SEO-ready websites that load in under a second. Clean static builds, strong Core Web Vitals, and structured data search engines can read.
+  Web development services for fast, accessible, SEO-ready websites built to pass Core Web Vitals. Clean static builds, strong Core Web Vitals, and structured data search engines can read.
 
 ## Guides and reference
 
@@ -92,15 +92,6 @@ https://nisarth.github.io/blog/category/ai-automation.html
 - Make.com Automation: Visual Workflows for Non-Technical Teams: https://nisarth.github.io/blog/make-com-automation-guide.html
 - n8n vs Zapier: Which Automation Tool Is Right for Your Business: https://nisarth.github.io/blog/n8n-vs-zapier.html
 - n8n Automation: The Complete Guide for Business Workflows: https://nisarth.github.io/blog/n8n-automation-guide.html
-
-### Digital Marketing Articles - Ads, Content & Strategy
-https://nisarth.github.io/blog/category/digital-marketing.html
-
-- Email Marketing Strategy: From List Building to Revenue: https://nisarth.github.io/blog/email-marketing-strategy.html
-- Google Ads Optimization: Reducing CPA While Increasing Conversions: https://nisarth.github.io/blog/google-ads-optimization.html
-- How to Allocate Your Digital Marketing Budget in 2026: https://nisarth.github.io/blog/digital-marketing-budget.html
-- Marketing Funnel Design: Moving Prospects from Awareness to Purchase: https://nisarth.github.io/blog/marketing-funnel-design.html
-- Social Media Marketing ROI: What Actually Works in 2026: https://nisarth.github.io/blog/social-media-roi.html
 
 ### E-commerce & SaaS Articles - SEO, Conversions & Growth
 https://nisarth.github.io/blog/category/ecommerce-saas.html
