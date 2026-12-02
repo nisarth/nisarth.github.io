@@ -73,15 +73,9 @@ const monthYear = (value: string) => {
                   <strong>{e.qualification}</strong>
                   <span class="muted">
                     {' '}
-                    {e.institutionUrl ? (
-                      <a href={e.institutionUrl} rel="noopener noreferrer" target="_blank">
-                        {e.institution}
-                      </a>
-                    ) : (
-                      e.institution
-                    )}
-                    {', '}
-                    {e.years}
+                    {/* Kept on one line: Astro 7 keeps line breaks between
+                        expressions as spaces, which put a space before the comma. */}
+                    {e.institutionUrl ? (<a href={e.institutionUrl} rel="noopener noreferrer" target="_blank">{e.institution}</a>) : e.institution}{`, ${e.years}`}
                   </span>
                 </li>
               ))}
