@@ -12,6 +12,13 @@ const pages = [
   '/blog/aeo-vs-seo.html',
   '/blog/category/seo.html',
   '/services/seo.html',
+  '/glossary.html',
+  '/seo-audit-checklist.html',
+  '/aeo-checklist.html',
+  '/geo-checklist.html',
+  '/tools/llms-txt-generator.html',
+  '/tools/robots-txt-ai-crawlers.html',
+  '/tools/schema-generator.html',
 ];
 
 const browser = await chromium.launch();
