@@ -25,11 +25,13 @@ interface Props {
   toolsIntro?: string;
   nextHeading: string;
   nextCta: string;
+  /** Printable copy in public/downloads/, made by tools/gen-checklist-pdfs.mjs. */
+  pdf?: string;
 }
 
 const {
   path, title, description, name, h1, lead, how, groups, storageKey, faqs,
-  tools = [], toolsIntro, nextHeading, nextCta,
+  tools = [], toolsIntro, nextHeading, nextCta, pdf,
 } = Astro.props;
 
 const totalChecks = groups.reduce((sum, g) => sum + g.checks.length, 0);
@@ -64,6 +66,14 @@ const itemList = {
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
       <p class="muted how">{how}</p>
+      {
+        pdf && (
+          <p class="pdf-link">
+            <a href={pdf} download>Download the printable PDF</a>{' '}
+            <span class="muted">(free, no sign-up)</span>
+          </p>
+        )
+      }
 
       <nav class="jump" aria-label="Checklist groups">
         <ul>
@@ -230,6 +240,10 @@ const itemList = {
   }
   .how {
     margin-top: 1rem;
+  }
+  .pdf-link {
+    margin-top: 0.8rem;
+    font-weight: 600;
   }
   .jump ul {
     display: flex;

@@ -20,7 +20,8 @@
     "fix:prose": "node tools/fix-blog-prose.mjs",
     "gen:llms": "node tools/gen-llms.mjs",
     "gen:dates": "node tools/gen-last-updated.mjs",
-    "indexnow": "node tools/indexnow.mjs"
+    "indexnow": "node tools/indexnow.mjs",
+    "gen:pdfs": "node tools/gen-checklist-pdfs.mjs"
   },
   "dependencies": {
     "astro": "^6.4.6"
