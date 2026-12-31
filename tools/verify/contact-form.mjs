@@ -1,4 +1,5 @@
 import { chromium } from 'playwright';
+import { SITE_URL } from '../lib/site.mjs';
 
 const BASE = process.argv[2] || 'http://127.0.0.1:4322';
 const browser = await chromium.launch();
@@ -9,7 +10,7 @@ const ok = (label, cond) => console.log(`${cond ? 'PASS' : 'FAIL'}  ${label}`);
 
 // The redirect target must be set, or formsubmit keeps the visitor off site.
 const next = await page.locator('input[name="_next"]').getAttribute('value');
-ok(`_next points at the thank-you page (${next})`, next === 'https://nisarth.github.io/thank-you.html');
+ok(`_next points at the thank-you page (${next})`, next === `${SITE_URL}/thank-you.html`);
 
 // Submitting empty must be blocked, announced, and focused.
 await page.locator('button[type="submit"]').click();

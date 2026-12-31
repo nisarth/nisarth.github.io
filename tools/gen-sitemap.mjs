@@ -14,8 +14,9 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { SITE_URL } from './lib/site.mjs';
 
-const BASE = 'https://nisarth.github.io';
+const BASE = SITE_URL;
 const root = process.cwd();
 const dist = join(root, 'dist');
 const pub = join(root, 'public');

@@ -1,6 +1,6 @@
 # Nisarth Patel: Digital Growth Specialist
 
-> This file helps AI tools understand this website. For more, visit https://nisarth.github.io/
+> This file helps AI tools understand this website. For more, visit {{SITE_URL}}/
 
 ## About
 

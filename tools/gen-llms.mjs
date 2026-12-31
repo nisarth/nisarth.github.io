@@ -9,8 +9,9 @@
 // kept pointing at location pages for a while after they were deleted.
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { SITE_URL } from './lib/site.mjs';
 
-const BASE = 'https://nisarth.github.io';
+const BASE = SITE_URL;
 const root = process.cwd();
 const dist = join(root, 'dist');
 const pub = join(root, 'public');
@@ -20,7 +21,9 @@ if (!existsSync(dist)) {
   process.exit(1);
 }
 
-const intro = readFileSync(join(root, 'tools', 'llms-intro.md'), 'utf8').trimEnd();
+const intro = readFileSync(join(root, 'tools', 'llms-intro.md'), 'utf8')
+  .replaceAll('{{SITE_URL}}', SITE_URL)
+  .trimEnd();
 
 const read = (rel) => readFileSync(join(dist, rel), 'utf8');
 const titleOf = (html) =>
@@ -143,5 +146,5 @@ function writeWithRetry(target, contents, attempts = 5) {
 writeWithRetry(join(pub, 'llms.txt'), out);
 writeWithRetry(join(dist, 'llms.txt'), out);
 
-const urls = (out.match(/https:\/\/nisarth\.github\.io\S*/g) || []).length;
+const urls = out.split(BASE).length - 1;
 console.log(`gen-llms: ${urls} URLs written`);

@@ -1,10 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { SITE_URL } from './tools/lib/site.mjs';
 
 // Output .html files (about.html, services.html, ...) so the new pages keep
 // the exact same URLs the old site used. This protects existing rankings.
 export default defineConfig({
-  site: 'https://nisarth.github.io',
+  // The address lives in src/data/site.json.
+  site: SITE_URL,
   build: {
     format: 'file',
   },

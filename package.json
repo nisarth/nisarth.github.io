@@ -21,7 +21,9 @@
     "gen:llms": "node tools/gen-llms.mjs",
     "gen:dates": "node tools/gen-last-updated.mjs",
     "indexnow": "node tools/indexnow.mjs",
-    "gen:pdfs": "node tools/gen-checklist-pdfs.mjs"
+    "gen:pdfs": "node tools/gen-checklist-pdfs.mjs",
+    "verify:mobile": "node tools/verify/mobile-layout.mjs",
+    "verify:domain": "node tools/verify/domain.mjs"
   },
   "dependencies": {
     "astro": "^7.4.14"

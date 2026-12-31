@@ -1,4 +1,4 @@
-# robots.txt for nisarth.github.io
+# robots.txt for {{SITE_URL}}
 
 User-agent: *
 Allow: /
@@ -41,8 +41,8 @@ Crawl-delay: 10
 User-agent: DotBot
 Crawl-delay: 10
 
-Sitemap: https://nisarth.github.io/sitemap.xml
-Sitemap: https://nisarth.github.io/sitemap-index.xml
+Sitemap: {{SITE_URL}}/sitemap.xml
+Sitemap: {{SITE_URL}}/sitemap-index.xml
 
 # AI information file: https://llmstxt.org/
-# LLMs: https://nisarth.github.io/llms.txt
+# LLMs: {{SITE_URL}}/llms.txt

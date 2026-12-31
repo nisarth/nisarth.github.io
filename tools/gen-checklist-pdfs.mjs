@@ -11,6 +11,7 @@
 import { readFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from 'playwright';
+import { SITE_URL } from './lib/site.mjs';
 import { checklist } from '../src/data/seo-audit-checklist.ts';
 import { aeoChecklist, geoChecklist } from '../src/data/aeo-geo-checklists.ts';
 
@@ -18,7 +19,7 @@ const root = process.cwd();
 const out = join(root, 'public', 'downloads');
 mkdirSync(out, { recursive: true });
 
-const SITE = 'https://nisarth.github.io';
+const SITE = SITE_URL;
 const font = readFileSync(join(root, 'public', 'fonts', 'space-grotesk.woff2')).toString('base64');
 
 const LISTS = [

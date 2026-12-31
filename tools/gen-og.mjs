@@ -6,6 +6,7 @@
 // changes.
 import sharp from 'sharp';
 import { join } from 'node:path';
+import { SITE_HOST } from './lib/site.mjs';
 
 const root = process.cwd();
 const source = join(root, 'src', 'assets', 'nisarth.jpg');
@@ -36,7 +37,7 @@ const backdrop = `
     <text x="70" y="330" font-size="82" font-weight="700" fill="${TEXT}">Nisarth Patel</text>
     <text x="70" y="396" font-size="36" font-weight="500" fill="${ACCENT}">Digital Growth Specialist</text>
     <text x="70" y="456" font-size="27" font-weight="400" fill="${MUTED}">SEO, AEO, GEO, and AI automation</text>
-    <text x="70" y="524" font-size="24" font-weight="400" fill="${MUTED}">nisarth.github.io</text>
+    <text x="70" y="524" font-size="24" font-weight="400" fill="${MUTED}">${SITE_HOST}</text>
   </g>
 </svg>`;
 
