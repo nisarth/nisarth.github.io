@@ -335,7 +335,9 @@ const credential = publishedCredentials[0];
 
   @media (max-width: 1000px) {
     .post-layout {
-      grid-template-columns: 1fr;
+      /* minmax(0, ...) lets the column shrink, so a wide table or code block
+         scrolls inside itself instead of widening the whole page. */
+      grid-template-columns: minmax(0, 1fr);
     }
     .post-toc {
       position: static;
@@ -408,6 +410,21 @@ const credential = publishedCredentials[0];
     border: 1px solid var(--border);
     border-radius: 4px;
     padding: 0.1em 0.35em;
+  }
+  /* Long code lines scroll inside their own box on a phone. */
+  .prose :global(pre) {
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: var(--bg-elev-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  .prose :global(pre code) {
+    padding: 0;
+    border: 0;
+    background: none;
   }
   .prose :global(.article-callout) {
     display: flex;

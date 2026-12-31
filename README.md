@@ -37,6 +37,16 @@ npm run build                          # em-dash check, build, sitemap, llms.txt
 | `npm run verify` | Structured data, internal links, nav and form checks (the last two need a Playwright browser) |
 | `npm run indexnow` | Dry run of an IndexNow ping. Add `-- --send` after a deploy is live |
 
+## Site address
+
+The address is set once, in `src/data/site.json`. The build, sitemaps,
+robots.txt, llms.txt, IndexNow, PDFs, and tests all read it from there. After
+changing it, run `npm run build`, `npm run verify:domain`, `npm run gen:pdfs`,
+and `npm run gen:og`.
+
+`npm run verify:mobile` opens every built page at phone width and reports
+sideways scrolling and console errors.
+
 ## Blog posts
 
 - New posts are Markdown files in `src/content/blog/`. The front matter schema

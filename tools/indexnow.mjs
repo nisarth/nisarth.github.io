@@ -13,9 +13,10 @@
 // site owner sent the request. It is not a secret or a password.
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { SITE_HOST, SITE_URL } from './lib/site.mjs';
 
-const HOST = 'nisarth.github.io';
-const BASE = `https://${HOST}`;
+const HOST = SITE_HOST;
+const BASE = SITE_URL;
 const root = process.cwd();
 const pub = join(root, 'public');
 

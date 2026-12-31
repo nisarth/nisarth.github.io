@@ -92,7 +92,11 @@ const period = [d.started, d.finished]
               <div>
                 <dt>Client</dt>
                 <dd>
-                  <a href={d.clientUrl} rel="noopener noreferrer nofollow" target="_blank">
+                  <a
+                    href={d.clientUrl}
+                    rel={d.clientUrl.startsWith('/') ? undefined : 'noopener noreferrer nofollow'}
+                    target={d.clientUrl.startsWith('/') ? undefined : '_blank'}
+                  >
                     Visit the site
                   </a>
                 </dd>

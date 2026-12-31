@@ -109,7 +109,7 @@ faqs:
 
 <p><strong>Step 5: publish and check.</strong> Save the file as <code>llms.txt</code> at your site root, so it loads at <code>https://yoursite.com/llms.txt</code>. Open it in a browser and confirm it shows as plain text.</p>
 
-<p>A short example for this site:</p>
+<p>A short example based on this site, with <code>yoursite.com</code> in place of the real address:</p>
 
 <pre><code># Nisarth Patel
 
@@ -117,12 +117,12 @@ faqs:
 
 ## Services
 
-- [Services](https://nisarth.github.io/services.html): All services, with what each includes.
-- [GEO services](https://nisarth.github.io/services/geo.html): Getting a business cited in AI search answers.
+- [Services](https://yoursite.com/services.html): All services, with what each includes.
+- [GEO services](https://yoursite.com/services/geo.html): Getting a business cited in AI search answers.
 
 ## Guides
 
-- [What Is GEO](https://nisarth.github.io/blog/what-is-geo.html): What Generative Engine Optimization is and how it differs from SEO.
+- [What Is GEO](https://yoursite.com/blog/what-is-geo.html): What Generative Engine Optimization is and how it differs from SEO.
 </code></pre>
 
 <p>Keep the real file short, factual, and focused on your best pages.</p>

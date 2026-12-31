@@ -4,7 +4,8 @@
 // Nisarth as one clear entity.
 
 export const SITE = {
-  url: 'https://nisarth.github.io',
+  // Set in src/data/site.json and passed through astro.config.mjs.
+  url: new URL(import.meta.env.SITE).origin,
   name: 'Nisarth Patel',
   // One consistent role wording sitewide.
   role: 'Digital Growth Specialist',

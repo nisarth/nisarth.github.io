@@ -40,10 +40,12 @@ jobs:
         # the deployed sitemap can never drift from the pages that exist.
         run: npm run build
       - name: Check structured data and internal links
-        # Fails the deploy on invalid JSON-LD or any broken internal link.
+        # Fails the deploy on invalid JSON-LD, a broken internal link, or a
+        # page pointing at an address other than the one in site.json.
         run: |
           node tools/verify/jsonld.mjs
           node tools/verify/internal-links.mjs
+          node tools/verify/domain.mjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

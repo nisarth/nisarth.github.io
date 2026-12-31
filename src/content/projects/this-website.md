@@ -1,7 +1,7 @@
 ---
 title: 'Rebuilding my own site for search and AI answers'
 client: 'This website'
-clientUrl: 'https://nisarth.github.io'
+clientUrl: '/'
 summary: 'A thin portfolio site rebuilt as a fast static site with guides, a glossary, and checklists. Lighthouse on mobile: 97 for performance, 100 for SEO.'
 service: 'web-development'
 finished: 2026-10-04
